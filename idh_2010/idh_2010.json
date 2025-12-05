@@ -1,0 +1,462 @@
+[
+    {
+    "Ente": "ANGRA DOS REIS",
+    "IDH": "0,724",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "APERIBE",
+    "IDH": "0,692",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "ARARUAMA",
+    "IDH": "0,718",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "AREAL",
+    "IDH": "0,684",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "IDH": "0,728",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "ARRAIAL DO CABO",
+    "IDH": "0,733",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "BARRA DO PIRAI",
+    "IDH": "0,733",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "BARRA MANSA",
+    "IDH": "0,729",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "BELFORD ROXO",
+    "IDH": "0,684",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "BOM JARDIM",
+    "IDH": "0,66",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "IDH": "0,732",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "CABO FRIO",
+    "IDH": "0,735",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "IDH": "0,7",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "CAMBUCI",
+    "IDH": "0,691",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "IDH": "0,716",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "CANTAGALO",
+    "IDH": "0,709",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "CARAPEBUS",
+    "IDH": "0,713",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "CARDOSO MOREIRA",
+    "IDH": "0,648",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "CARMO",
+    "IDH": "0,696",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "CASIMIRO DE ABREU",
+    "IDH": "0,726",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "IDH": "0,685",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "CONCEICAO DE MACABU",
+    "IDH": "0,712",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "CORDEIRO",
+    "IDH": "0,729",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "DUAS BARRAS",
+    "IDH": "0,659",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "DUQUE DE CAXIAS",
+    "IDH": "0,711",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "IDH": "0,722",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "GUAPIMIRIM",
+    "IDH": "0,698",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "IGUABA GRANDE",
+    "IDH": "0,761",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "ITABORAI",
+    "IDH": "0,693",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "ITAGUAI",
+    "IDH": "0,715",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "ITALVA",
+    "IDH": "0,688",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "ITAOCARA",
+    "IDH": "0,713",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "ITAPERUNA",
+    "IDH": "0,73",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "ITATIAIA",
+    "IDH": "0,737",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "JAPERI",
+    "IDH": "0,659",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "LAJE DO MURIAE",
+    "IDH": "0,668",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "MACAE",
+    "IDH": "0,764",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "MACUCO",
+    "IDH": "0,703",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "MAGE",
+    "IDH": "0,709",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "MANGARATIBA",
+    "IDH": "0,753",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "MARICA",
+    "IDH": "0,765",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "MENDES",
+    "IDH": "0,736",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "MESQUITA",
+    "IDH": "0,737",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "MIGUEL PEREIRA",
+    "IDH": "0,745",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "MIRACEMA",
+    "IDH": "0,713",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "NATIVIDADE",
+    "IDH": "0,73",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "NILOPOLIS",
+    "IDH": "0,753",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "NITEROI",
+    "IDH": "0,837",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "NOVA FRIBURGO",
+    "IDH": "0,745",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "NOVA IGUACU",
+    "IDH": "0,713",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "PARACAMBI",
+    "IDH": "0,72",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "PARAIBA DO SUL",
+    "IDH": "0,702",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "PARATY",
+    "IDH": "0,693",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "PATY DO ALFERES",
+    "IDH": "0,671",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "PETROPOLIS",
+    "IDH": "0,745",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "PINHEIRAL",
+    "IDH": "0,715",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "PIRAI",
+    "IDH": "0,708",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "PORCIUNCULA",
+    "IDH": "0,697",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "PORTO REAL",
+    "IDH": "0,713",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "QUATIS",
+    "IDH": "0,69",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "QUEIMADOS",
+    "IDH": "0,68",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "QUISSAMA",
+    "IDH": "0,704",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "RESENDE",
+    "IDH": "0,768",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "RIO BONITO",
+    "IDH": "0,71",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "RIO CLARO",
+    "IDH": "0,683",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "RIO DAS FLORES",
+    "IDH": "0,68",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "RIO DAS OSTRAS",
+    "IDH": "0,773",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "RIO DE JANEIRO",
+    "IDH": "0,799",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SANTA MARIA MADALENA",
+    "IDH": "0,668",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "IDH": "0,718",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SAO FIDELIS",
+    "IDH": "0,691",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "IDH": "0,639",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SAO GONCALO",
+    "IDH": "0,739",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SAO JOAO DA BARRA",
+    "IDH": "0,671",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SAO JOAO DE MERITI",
+    "IDH": "0,719",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SAO JOSE DE UBA",
+    "IDH": "0,652",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "IDH": "0,66",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "IDH": "0,712",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "IDH": "0,646",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SAPUCAIA",
+    "IDH": "0,675",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SAQUAREMA",
+    "IDH": "0,709",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SEROPEDICA",
+    "IDH": "0,713",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SILVA JARDIM",
+    "IDH": "0,654",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "SUMIDOURO",
+    "IDH": "0,611",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "TANGUA",
+    "IDH": "0,654",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "TERESOPOLIS",
+    "IDH": "0,73",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "TRAJANO DE MORAES",
+    "IDH": "0,667",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "TRES RIOS",
+    "IDH": "0,725",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "VALENCA",
+    "IDH": "0,738",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "VARRE-SAI",
+    "IDH": "0,659",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "VASSOURAS",
+    "IDH": "0,714",
+    "Exercicio": 2010
+    },
+    {
+    "Ente": "VOLTA REDONDA",
+    "IDH": "0,771",
+    "Exercicio": 2010
+    }
+]   

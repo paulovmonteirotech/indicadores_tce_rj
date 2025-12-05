@@ -1,0 +1,5098 @@
+[
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207841-8/2019",
+    "Responsavel": "FERNANDO ANTONIO CECILIANO JORDAO"
+  },
+  {
+    "Ente": "APERIBE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207965-0/2019",
+    "Responsavel": "VANDELAR DIAS DA SILVA"
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207066-0/2019",
+    "Responsavel": "LIVIA SOARES BELLO DA SILVA"
+  },
+  {
+    "Ente": "AREAL",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207745-8/2019",
+    "Responsavel": "FLAVIO MAGDALENA BRAVO"
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208910-2/2019",
+    "Responsavel": "ANDRE GRANADO NOGUEIRA DA GAMA"
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208270-0/2019",
+    "Responsavel": "RENATO MARTINS VIANNA"
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207832-7/2019",
+    "Responsavel": "MARIO REIS ESTEVES"
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "207608-4/2019",
+    "Responsavel": "RODRIGO DRABLE COSTA"
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207834-5/2019",
+    "Responsavel": "WAGNER DOS SANTOS CARNEIRO"
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Regiao": "Serrana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207065-6/2019",
+    "Responsavel": "ANTONIO CLARET GONCALVES FIGUEIRA"
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207045-6/2019",
+    "Responsavel": "ROBERTO ELIAS FIGUEIREDO SALIM FILHO"
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "213294-3/2019",
+    "Responsavel": "ADRIANO GUILHERME DE TEVES MORENO"
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "208559-4/2019",
+    "Responsavel": "MAURO CEZAR DE CASTRO SOARES"
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "207892-7/2019",
+    "Responsavel": "AGNALDO VIEIRA MELLO"
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207831-3/2019",
+    "Responsavel": "RAFAEL PAES BARBOSA DINIZ NOGUEIRA"
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Regiao": "Serrana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "206503-1/2019",
+    "Responsavel": "JOAQUIM AUGUSTO CARVALHO DE PAULA"
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209298-9/2019",
+    "Responsavel": "CHRISTIANE MIRANDA DE ANDRADE CORDEIRO"
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207814-5/2019",
+    "Responsavel": "GILSON NUNES SIQUEIRA"
+  },
+  {
+    "Ente": "CARMO",
+    "Regiao": "Serrana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208019-4/2019",
+    "Responsavel": "PAULO CESAR GONCALVES LADEIRA"
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207061-0/2019",
+    "Responsavel": "PAULO CEZAR DAMES PASSOS"
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "214305-5/2019",
+    "Responsavel": "VALTER LUIZ LAVINAS RIBEIRO"
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207761-2/2019",
+    "Responsavel": "CLAUDIO EDUARDO BARBOSA LINHARES"
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Regiao": "Serrana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207722-6/2019",
+    "Responsavel": "LUCIANO RAMOS PINTO"
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Regiao": "Serrana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207839-5/2019",
+    "Responsavel": "LUIZ CARLOS BOTELHO LUTTERBACH"
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212815-6/2019",
+    "Responsavel": "WASHINGTON REIS DE OLIVEIRA"
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "207883-6/2019",
+    "Responsavel": "JAULDO DE SOUZA BALTHAZAR FERREIRA"
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207813-1/2019",
+    "Responsavel": "JOCELITO PEREIRA DE OLIVEIRA"
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207487-8/2019",
+    "Responsavel": "BALLIESTER WERNECK DE PRAGUER"
+  },
+  {
+    "Ente": "ITABORAI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "207756-7/2019",
+    "Responsavel": "SADINOEL OLIVEIRA GOMES SOUZA"
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "206886-1/2019",
+    "Responsavel": "CARLO BUSATTO JUNIOR"
+  },
+  {
+    "Ente": "ITALVA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "206819-8/2019",
+    "Responsavel": "MARGARETH DE SOUZA RODRIGUES SOARES"
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "207070-1/2019",
+    "Responsavel": "MANOEL QUEIROZ FARIA"
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209385-8/2019",
+    "Responsavel": "PAULO ROGERIO BANDOLE BOECHAT"
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207069-2/2019",
+    "Responsavel": "EDUARDO GUEDES DA SILVA"
+  },
+  {
+    "Ente": "JAPERI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207833-1/2019",
+    "Responsavel": "CEZAR DE MELO"
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207838-1/2019",
+    "Responsavel": "JOSE ELIEZER TOSTES PINTO"
+  },
+  {
+    "Ente": "MACAE",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207279-9/2019",
+    "Responsavel": "ALUIZIO DOS SANTOS JUNIOR"
+  },
+  {
+    "Ente": "MACUCO",
+    "Regiao": "Serrana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207837-7/2019",
+    "Responsavel": "BRUNO ALVES BOARETTO"
+  },
+  {
+    "Ente": "MAGE",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "207621-6/2019",
+    "Responsavel": "RAFAEL SANTOS DE SOUZA"
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "214534-8/2019",
+    "Responsavel": "ALAN CAMPOS DA COSTA"
+  },
+  {
+    "Ente": "MARICA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207835-9/2019",
+    "Responsavel": "FABIANO TAQUES HORTA"
+  },
+  {
+    "Ente": "MENDES",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207798-5/2019",
+    "Responsavel": "ROGERIO RIENTE"
+  },
+  {
+    "Ente": "MESQUITA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210128-7/2019",
+    "Responsavel": "JORGE LUCIO FERREIRA MIRANDA"
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207616-1/2019",
+    "Responsavel": "ANDRE PINTO DE AFONSECA"
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207010-1/2019",
+    "Responsavel": "CLOVIS TOSTES DE BARROS"
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207000-6/2019",
+    "Responsavel": "SEVERIANO ANTONIO DOS SANTOS REZENDE"
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208022-1/2019",
+    "Responsavel": "FARID ABRAO DAVID"
+  },
+  {
+    "Ente": "NITEROI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207550-1/2019",
+    "Responsavel": "RODRIGO NEVES BARRETO"
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Regiao": "Serrana",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "215623-2/2019",
+    "Responsavel": "RENATO PINHEIRO BRAVO"
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207884-0/2019",
+    "Responsavel": "ROGERIO MARTINS LISBOA"
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "206779-2/2019",
+    "Responsavel": "LUCIMAR CRISTINA DA SILVA FERREIRA"
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "215195-5/2019",
+    "Responsavel": "ALESSANDRO CRONGE BOUZADA"
+  },
+  {
+    "Ente": "PARATY",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207740-8/2019",
+    "Responsavel": "CARLOS JOSE GAMA MIRANDA"
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208258-2/2019",
+    "Responsavel": "EURICO PINHEIRO BERNARDES NETO"
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208901-1/2019",
+    "Responsavel": "BERNARDO CHIM ROSSI"
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212839-2/2019",
+    "Responsavel": "EDNARDO BARBOSA OLIVEIRA"
+  },
+  {
+    "Ente": "PIRAI",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210486-7/2019",
+    "Responsavel": "LUIZ ANTONIO DA SILVA NEVES"
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211172-5/2019",
+    "Responsavel": "LEONARDO PAES BARRETO COUTINHO"
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213881-2/2019",
+    "Responsavel": "AILTON BASILIO MARQUES"
+  },
+  {
+    "Ente": "QUATIS",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "206966-7/2019",
+    "Responsavel": "RAIMUNDO DE SOUZA"
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207778-5/2019",
+    "Responsavel": "CARLOS DE FRANCA VILELA"
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207054-7/2019",
+    "Responsavel": "MARIA DE FATIMA PACHECO"
+  },
+  {
+    "Ente": "RESENDE",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "206684-1/2019",
+    "Responsavel": "DIOGO GONCALVES BALIEIRO DINIZ"
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207893-1/2019",
+    "Responsavel": "JOSE LUIZ ALVES ANTUNES"
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "207823-6/2019",
+    "Responsavel": "JOSE OSMAR DE ALMEIDA"
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208797-8/2019",
+    "Responsavel": "VICENTE DE PAULA DE SOUZA GUEDES"
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210954-4/2019",
+    "Responsavel": "MARCELINO CARLOS DIAS BORBA"
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Regiao": "Serrana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "206991-2/2019",
+    "Responsavel": "CARLOS ALBERTO DE MATOS BOTELHO"
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207836-3/2019",
+    "Responsavel": "JOSIAS QUINTAL DE OLIVEIRA"
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "206903-5/2019",
+    "Responsavel": "AMARILDO HENRIQUE ALCANTARA"
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207882-2/2019",
+    "Responsavel": "FRANCIMARA AZEVEDO DA S. BARBOSA LEMOS"
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "215212-9/2019",
+    "Responsavel": "JOSE LUIZ NANCI"
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "215862-0/2019",
+    "Responsavel": "CARLA MARIA MACHADO DOS SANTOS"
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "215997-1/2019",
+    "Responsavel": "JOAO FERREIRA NETO"
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "214889-1/2019",
+    "Responsavel": "MARCIONILIO BOTELHO MOREIRA"
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Regiao": "Serrana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207887-2/2019",
+    "Responsavel": "GILBERTO MARTINS ESTEVES"
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207153-9/2019",
+    "Responsavel": "CLAUDIO VASQUE CHUMBINHO DOS SANTOS"
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Regiao": "Serrana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207186-6/2019",
+    "Responsavel": "CARLOS OTAVIO DA SILVA RODRIGUES"
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "206804-3/2019",
+    "Responsavel": "FABRICIO DOS SANTOS BAIAO"
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207894-5/2019",
+    "Responsavel": "MANOELA RAMOS DE SOUZA GOMES ALVES"
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207489-6/2019",
+    "Responsavel": "ANABAL BARBOSA DE SOUZA"
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "207881-8/2019",
+    "Responsavel": "MARIA DALVA SILVA DO NASCIMENTO"
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Regiao": "Serrana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207064-2/2019",
+    "Responsavel": "ELIESIO PERES DA SILVA"
+  },
+  {
+    "Ente": "TANGUA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207840-4/2019",
+    "Responsavel": "VALBER LUIZ MARCELO DE CARVALHO"
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207888-6/2019",
+    "Responsavel": "VINICIUS CARDOSO CLAUSSEN DA SILVA"
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "206613-2/2019",
+    "Responsavel": "RODRIGO FREIRE VIANA"
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "216612-0/2019",
+    "Responsavel": "JOSIMAR SALES MAIA"
+  },
+  {
+    "Ente": "VALENCA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "208908-9/2019",
+    "Responsavel": "LUIZ FERNANDO FURTADO DA GRACA"
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "206622-3/2019",
+    "Responsavel": "SILVESTRE JOSE GORINI"
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2018,
+    "Indicador": "FAVORAVEL",
+    "Processo": "206482-1/2019",
+    "Responsavel": "SEVERINO ANANIAS DIAS FILHO"
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2018,
+    "Indicador": "CONTRARIO",
+    "Processo": "214719-0/2019",
+    "Responsavel": "ELDERSON FERREIRA DA SILVA"
+  },
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210854-3/2020",
+    "Responsavel": "FERNANDO ANTONIO CECILIANO JORDAO"
+  },
+  {
+    "Ente": "APERIBE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "211073-8/2020",
+    "Responsavel": "VANDELAR DIAS DA SILVA"
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211115-2/2020",
+    "Responsavel": "LIVIA SOARES BELLO DA SILVA"
+  },
+  {
+    "Ente": "AREAL",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "210187-8/2020",
+    "Responsavel": "FLAVIO MAGDALENA BRAVO"
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "211172-0/2020",
+    "Responsavel": "ANDRE GRANADO NOGUEIRA DA GAMA"
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211071-0/2020",
+    "Responsavel": "RENATO MARTINS VIANNA"
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211127-5/2020",
+    "Responsavel": "MARIO REIS ESTEVES"
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211154-8/2020",
+    "Responsavel": "RODRIGO DRABLE COSTA"
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "218904-0/2020",
+    "Responsavel": "WAGNER DOS SANTOS CARNEIRO"
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Regiao": "Serrana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211114-8/2020",
+    "Responsavel": "ANTONIO CLARET GONCALVES FIGUEIRA"
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211106-1/2020",
+    "Responsavel": "ROBERTO ELIAS FIGUEIREDO SALIM FILHO"
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "214728-6/2020",
+    "Responsavel": "ADRIANO GUILHERME DE TEVES MORENO"
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "218879-9/2020",
+    "Responsavel": "MAURO CEZAR DE CASTRO SOARES"
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211148-9/2020",
+    "Responsavel": "AGNALDO VIEIRA MELLO"
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211146-1/2020",
+    "Responsavel": "RAFAEL PAES BARBOSA DINIZ NOGUEIRA"
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Regiao": "Serrana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210908-0/2020",
+    "Responsavel": "JOAQUIM AUGUSTO CARVALHO DE PAULA"
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "211062-9/2020",
+    "Responsavel": "CHRISTIANE MIRANDA DE ANDRADE CORDEIRO"
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210811-1/2020",
+    "Responsavel": "GILSON NUNES SIQUEIRA"
+  },
+  {
+    "Ente": "CARMO",
+    "Regiao": "Serrana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211120-7/2020",
+    "Responsavel": "PAULO CESAR GONCALVES LADEIRA"
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210915-3/2020",
+    "Responsavel": "PAULO CEZAR DAMES PASSOS"
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "217423-9/2020",
+    "Responsavel": "VALTER LUIZ LAVINAS RIBEIRO"
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211059-2/2020",
+    "Responsavel": "CLAUDIO EDUARDO BARBOSA LINHARES"
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Regiao": "Serrana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "218062-8/2020",
+    "Responsavel": "LUCIANO RAMOS PINTO"
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Regiao": "Serrana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211147-5/2020",
+    "Responsavel": "LUIZ CARLOS BOTELHO LUTTERBACH"
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "218296-1/2020",
+    "Responsavel": "WASHINGTON REIS DE OLIVEIRA"
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210904-4/2020",
+    "Responsavel": "JAULDO DE SOUZA BALTHAZAR FERREIRA"
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "210913-5/2020",
+    "Responsavel": "JOCELITO PEREIRA DE OLIVEIRA"
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211080-1/2020",
+    "Responsavel": "VANTOIL MEDEIROS MARTINS"
+  },
+  {
+    "Ente": "ITABORAI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211108-9/2020",
+    "Responsavel": "SADINOEL OLIVEIRA GOMES SOUZA"
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "211110-2/2020",
+    "Responsavel": "CARLO BUSATTO JUNIOR"
+  },
+  {
+    "Ente": "ITALVA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210618-7/2020",
+    "Responsavel": "ALCIRLEY DE CAMPOS LIMA"
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "211076-0/2020",
+    "Responsavel": "MANOEL QUEIROZ FARIA"
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "211068-3/2020",
+    "Responsavel": "MARCUS VINICIUS DE OLIVEIRA PINTO"
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208040-8/2020",
+    "Responsavel": "EDUARDO GUEDES DA SILVA"
+  },
+  {
+    "Ente": "JAPERI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "211074-2/2020",
+    "Responsavel": "CEZAR DE MELO"
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210885-2/2020",
+    "Responsavel": "JOSE ELIEZER TOSTES PINTO"
+  },
+  {
+    "Ente": "MACAE",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "210882-0/2020",
+    "Responsavel": "ALUIZIO DOS SANTOS JUNIOR"
+  },
+  {
+    "Ente": "MACUCO",
+    "Regiao": "Serrana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210751-5/2020",
+    "Responsavel": "BRUNO ALVES BOARETTO"
+  },
+  {
+    "Ente": "MAGE",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "218727-0/2020",
+    "Responsavel": "RAFAEL SANTOS DE SOUZA"
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "218792-5/2020",
+    "Responsavel": "ALAN CAMPOS DA COSTA"
+  },
+  {
+    "Ente": "MARICA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210900-8/2020",
+    "Responsavel": "FABIANO TAQUES HORTA"
+  },
+  {
+    "Ente": "MENDES",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "211123-9/2020",
+    "Responsavel": "ROGERIO RIENTE"
+  },
+  {
+    "Ente": "MESQUITA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "218903-6/2020",
+    "Responsavel": "JORGE LUCIO FERREIRA MIRANDA"
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211117-0/2020",
+    "Responsavel": "ANDRE PINTO DE AFONSECA"
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "210976-7/2020",
+    "Responsavel": "CLOVIS TOSTES DE BARROS"
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210866-6/2020",
+    "Responsavel": "SEVERIANO ANTONIO DOS SANTOS REZENDE"
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211116-6/2020",
+    "Responsavel": "FARID ABRAO DAVID"
+  },
+  {
+    "Ente": "NITEROI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211151-6/2020",
+    "Responsavel": "RODRIGO NEVES BARRETO"
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Regiao": "Serrana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "218693-3/2020",
+    "Responsavel": "RENATO PINHEIRO BRAVO"
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211085-1/2020",
+    "Responsavel": "ROGERIO MARTINS LISBOA"
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210911-7/2020",
+    "Responsavel": "LUCIMAR CRISTINA DA SILVA FERREIRA"
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "211128-9/2020",
+    "Responsavel": "ALESSANDRO CRONGE BOUZADA"
+  },
+  {
+    "Ente": "PARATY",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210907-6/2020",
+    "Responsavel": "LUCIANO DE OLIVEIRA VIDAL"
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210707-4/2020",
+    "Responsavel": "EURICO PINHEIRO BERNARDES NETO"
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "211090-6/2020",
+    "Responsavel": "BERNARDO CHIM ROSSI"
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "214690-3/2020",
+    "Responsavel": "EDNARDO BARBOSA OLIVEIRA"
+  },
+  {
+    "Ente": "PIRAI",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212531-7/2020",
+    "Responsavel": "LUIZ ANTONIO DA SILVA NEVES"
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211070-6/2020",
+    "Responsavel": "LEONARDO PAES BARRETO COUTINHO"
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "215636-4/2020",
+    "Responsavel": "AILTON BASILIO MARQUES"
+  },
+  {
+    "Ente": "QUATIS",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210888-4/2020",
+    "Responsavel": "RAIMUNDO DE SOUZA"
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "210906-2/2020",
+    "Responsavel": "CARLOS DE FRANCA VILELA"
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210887-0/2020",
+    "Responsavel": "MARIA DE FATIMA PACHECO"
+  },
+  {
+    "Ente": "RESENDE",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210703-8/2020",
+    "Responsavel": "DIOGO GONCALVES BALIEIRO DINIZ"
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210902-6/2020",
+    "Responsavel": "JOSE LUIZ ALVES ANTUNES"
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "211096-0/2020",
+    "Responsavel": "JOSE OSMAR DE ALMEIDA"
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211069-7/2020",
+    "Responsavel": "VICENTE DE PAULA DE SOUZA GUEDES"
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "218861-2/2020",
+    "Responsavel": "MARCELINO CARLOS DIAS BORBA"
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Regiao": "Serrana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211113-4/2020",
+    "Responsavel": "CARLOS ALBERTO DE MATOS BOTELHO"
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211067-9/2020",
+    "Responsavel": "JOSIAS QUINTAL DE OLIVEIRA"
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210896-1/2020",
+    "Responsavel": "AMARILDO HENRIQUE ALCANTARA"
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211167-5/2020",
+    "Responsavel": "FRANCIMARA AZEREDO DA SILVA BARBOSA LEMOS"
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "218894-9/2020",
+    "Responsavel": "JOSE LUIZ NANCI"
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "217935-2/2020",
+    "Responsavel": "CARLA MARIA MACHADO DOS SANTOS"
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "218905-4/2020",
+    "Responsavel": "JOAO FERREIRA NETO"
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "216995-5/2020",
+    "Responsavel": "MARCIONILIO BOTELHO MOREIRA"
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Regiao": "Serrana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211084-7/2020",
+    "Responsavel": "GILBERTO MARTINS ESTEVES"
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211099-2/2020",
+    "Responsavel": "CLAUDIO VASQUE CHUMBINHO DOS SANTOS"
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Regiao": "Serrana",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "210903-0/2020",
+    "Responsavel": "CARLOS OTAVIO DA SILVA RODRIGUES"
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "210883-4/2020",
+    "Responsavel": "FABRICIO DOS SANTOS BAIAO"
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210914-9/2020",
+    "Responsavel": "MANOELA RAMOS DE SOUZA GOMES ALVES"
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209664-7/2020",
+    "Responsavel": "ANABAL BARBOSA DE SOUZA"
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "211091-0/2020",
+    "Responsavel": "MARIA DALVA SILVA DO NASCIMENTO"
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Regiao": "Serrana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211126-1/2020",
+    "Responsavel": "ELIESIO PERES DA SILVA"
+  },
+  {
+    "Ente": "TANGUA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211121-1/2020",
+    "Responsavel": "VALBER LUIZ MARCELO DE CARVALHO"
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211170-2/2020",
+    "Responsavel": "VINICIUS CARDOSO CLAUSSEN DA SILVA"
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "217637-2/2020",
+    "Responsavel": "RODRIGO FREIRE VIANA"
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "221594-4/2020",
+    "Responsavel": "JOSIMAR SALES MAIA"
+  },
+  {
+    "Ente": "VALENCA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211083-3/2020",
+    "Responsavel": "LUIZ FERNANDO FURTADO DA GRACA"
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207211-2/2020",
+    "Responsavel": "SILVESTRE JOSE GORINI"
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2019,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207646-1/2020",
+    "Responsavel": "SEVERINO ANANIAS DIAS FILHO"
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2019,
+    "Indicador": "CONTRARIO",
+    "Processo": "216697-5/2020",
+    "Responsavel": "ELDERSON FERREIRA DA SILVA"
+  },
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209599-8/2021",
+    "Responsavel": "FERNANDO ANTONIO CECILIANO JORDAO"
+  },
+  {
+    "Ente": "APERIBE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "210694-3/2021",
+    "Responsavel": "RONALD CASSIO DAIBES MOREIRA"
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207889-7/2021",
+    "Responsavel": "LIVIA SOARES BELLO DA SILVA"
+  },
+  {
+    "Ente": "AREAL",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210101-6/2021",
+    "Responsavel": "FLAVIO MAGDALENA BRAVO"
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "212361-2/2021",
+    "Responsavel": "ANDRE GRANADO NOGUEIRA DA GAMA"
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "210645-2/2021",
+    "Responsavel": "RENATO MARTINS VIANNA"
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "218750-9/2021",
+    "Responsavel": "MARIO REIS ESTEVES"
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209387-3/2021",
+    "Responsavel": "RODRIGO DRABLE COSTA"
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "217622-9/2021",
+    "Responsavel": "WAGNER DOS SANTOS CARNEIRO"
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Regiao": "Serrana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207973-4/2021",
+    "Responsavel": "ANTONIO CLARET GONCALVES FIGUEIRA"
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "207977-0/2021",
+    "Responsavel": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO"
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "213068-9/2021",
+    "Responsavel": "ADRIANO GUILHERME DE TEVES MORENO"
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "210080-6/2021",
+    "Responsavel": "PREFEITURA CACHOEIRA DE MACACU"
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210639-3/2021",
+    "Responsavel": "MAXWELL VIEIGAS GUIMARAES"
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "210804-0/2021",
+    "Responsavel": "RAFAEL PAES BARBOSA DINIZ NOGUEIRA"
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Regiao": "Serrana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210592-9/2021",
+    "Responsavel": "JOAQUIM AUGUSTO CARVALHO DE PAULA"
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "210498-7/2021",
+    "Responsavel": "CHRISTIANE MIRANDA DE ANDRADE CORDEIRO"
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209886-9/2021",
+    "Responsavel": "GEANE CORDEIRO VINCLER"
+  },
+  {
+    "Ente": "CARMO",
+    "Regiao": "Serrana",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "209696-2/2021",
+    "Responsavel": "PAULO CESAR GONCALVES LADEIRA"
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207892-4/2021",
+    "Responsavel": "RAMON DIAS GIDALTE"
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207972-0/2021",
+    "Responsavel": "VALTER LUIZ LAVINAS RIBEIRO"
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209692-6/2021",
+    "Responsavel": "VALMIR TAVARES LESSA"
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Regiao": "Serrana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "215050-6/2021",
+    "Responsavel": "LUCIANO RAMOS PINTO"
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Regiao": "Serrana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209694-4/2021",
+    "Responsavel": "LUIZ CARLOS BOTELHO LUTTERBACH   ******  FALECIDO  *******"
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "221550-0/2021",
+    "Responsavel": "WASHINGTON REIS DE OLIVEIRA"
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210459-1/2021",
+    "Responsavel": "JAULDO DE SOUZA BALTHAZAR FERREIRA"
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "209506-1/2021",
+    "Responsavel": "MARINA PEREIRA DA ROCHA FERNANDEZ"
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "221583-7/2021",
+    "Responsavel": "VANTOIL MEDEIROS MARTINS"
+  },
+  {
+    "Ente": "ITABORAI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210692-5/2021",
+    "Responsavel": "MARCELO JANDRE DELAROLI"
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207868-3/2021",
+    "Responsavel": "RUBEM VIEIRA DE SOUZA"
+  },
+  {
+    "Ente": "ITALVA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208237-5/2021",
+    "Responsavel": "ALCIRLEY DE CAMPOS LIMA"
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211777-8/2021",
+    "Responsavel": "MANOEL QUEIROZ FARIA"
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "212257-5/2021",
+    "Responsavel": "ALFREDO PAULO MARQUES RODRIGUES"
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207863-3/2021",
+    "Responsavel": "IMBERE MOREIRA ALVES"
+  },
+  {
+    "Ente": "JAPERI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "216537-1/2021",
+    "Responsavel": "CEZAR DE MELO"
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210805-4/2021",
+    "Responsavel": "JOSE ELIEZER TOSTES PINTO"
+  },
+  {
+    "Ente": "MACAE",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207821-5/2021",
+    "Responsavel": "WELBWERTH PORTO REZENDE"
+  },
+  {
+    "Ente": "MACUCO",
+    "Regiao": "Serrana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209517-0/2021",
+    "Responsavel": "BRUNO ALVES BOARETTO"
+  },
+  {
+    "Ente": "MAGE",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "209518-4/2021",
+    "Responsavel": "RENATO COZZOLINO HARB"
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "219491-2/2021",
+    "Responsavel": "ALAN CAMPOS DA COSTA"
+  },
+  {
+    "Ente": "MARICA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210602-0/2021",
+    "Responsavel": "FABIANO TAQUES HORTA"
+  },
+  {
+    "Ente": "MENDES",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "209519-8/2021",
+    "Responsavel": "ROGERIO RIENTE"
+  },
+  {
+    "Ente": "MESQUITA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213490-6/2021",
+    "Responsavel": "JORGE LUCIO FERREIRA MIRANDA"
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209289-5/2021",
+    "Responsavel": "ANDRE PINTO DE AFONSECA"
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "207864-7/2021",
+    "Responsavel": "CLOVIS TOSTES DE BARROS"
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207738-2/2021",
+    "Responsavel": "SEVERIANO ANTONIO DOS SANTOS REZENDE"
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "209333-2/2021",
+    "Responsavel": "FARID ABRAO DAVID - FALECIDO !!!!!!!!!!!"
+  },
+  {
+    "Ente": "NITEROI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "206489-6/2021",
+    "Responsavel": "RODRIGO NEVES BARRETO"
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Regiao": "Serrana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "221576-4/2021",
+    "Responsavel": "JOHNNY MAYCON CORDEIRO RIBEIRO"
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210537-9/2021",
+    "Responsavel": "ROGERIO MARTINS LISBOA"
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "217623-3/2021",
+    "Responsavel": "LUCIMAR CRISTINA DA SILVA FERREIRA"
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "209354-6/2021",
+    "Responsavel": "ALESSANDRO CRONGE BOUZADA"
+  },
+  {
+    "Ente": "PARATY",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209269-5/2021",
+    "Responsavel": "LUCIANO DE OLIVEIRA VIDAL"
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212194-7/2021",
+    "Responsavel": "EURICO PINHEIRO BERNARDES NETO"
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "212357-1/2021",
+    "Responsavel": "BERNARDO CHIM ROSSI"
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "214854-3/2021",
+    "Responsavel": "EDNARDO BARBOSA OLIVEIRA"
+  },
+  {
+    "Ente": "PIRAI",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213774-0/2021",
+    "Responsavel": "LUIZ ANTONIO DA SILVA NEVES"
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209388-7/2021",
+    "Responsavel": "LEONARDO PAES BARRETO COUTINHO"
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "217228-9/2021",
+    "Responsavel": "AILTON BASILIO MARQUES"
+  },
+  {
+    "Ente": "QUATIS",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207976-6/2021",
+    "Responsavel": "RAIMUNDO DE SOUZA"
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "210748-0/2021",
+    "Responsavel": "CARLOS DE FRANCA VILELA"
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207897-4/2021",
+    "Responsavel": "MARIA DE FATIMA PACHECO"
+  },
+  {
+    "Ente": "RESENDE",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207887-9/2021",
+    "Responsavel": "DIOGO GONCALVES BALIEIRO DINIZ"
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210566-0/2021",
+    "Responsavel": "JOSE LUIZ ALVES ANTUNES"
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "219405-3/2021",
+    "Responsavel": "JOSE OSMAR DE ALMEIDA"
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "212249-8/2021",
+    "Responsavel": "VICENTE DE PAULA DE SOUZA GUEDES"
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "214104-6/2021",
+    "Responsavel": "MARCELINO CARLOS DIAS BORBA"
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Regiao": "Serrana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207940-7/2021",
+    "Responsavel": "CARLOS ALBERTO DE MATOS BOTELHO"
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209389-1/2021",
+    "Responsavel": "JOSIAS QUINTAL DE OLIVEIRA"
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207895-6/2021",
+    "Responsavel": "AMARILDO HENRIQUE ALCANTARA"
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210711-7/2021",
+    "Responsavel": "FRANCIMARA AZEREDO DA SILVA BARBOSA LEMOS"
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "221411-8/2021",
+    "Responsavel": "JOSE LUIZ NANCI"
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220992-5/2021",
+    "Responsavel": "CARLA MARIA MACHADO DOS SANTOS"
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "221419-0/2021",
+    "Responsavel": "JOAO FERREIRA NETO"
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "221379-4/2021",
+    "Responsavel": "GEAN MARCOS PEREIRA DA SILVA"
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Regiao": "Serrana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209557-0/2021",
+    "Responsavel": "GILBERTO MARTINS ESTEVES"
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207953-4/2021",
+    "Responsavel": "CARLOS FABIO DA SILVA"
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Regiao": "Serrana",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "208426-8/2021",
+    "Responsavel": "CARLOS OTAVIO DA SILVA RODRIGUES"
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "208345-8/2021",
+    "Responsavel": "BRENO JOSE DE SOUZA JUNQUEIRA"
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209439-2/2021",
+    "Responsavel": "MANOELA RAMOS DE SOUZA GOMES ALVES"
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210629-8/2021",
+    "Responsavel": "ANABAL BARBOSA DE SOUZA"
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210555-1/2021",
+    "Responsavel": "JAIME FIGUEIREDO LIMA"
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Regiao": "Serrana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208695-1/2021",
+    "Responsavel": "ELIESIO PERES DA SILVA"
+  },
+  {
+    "Ente": "TANGUA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210627-0/2021",
+    "Responsavel": "VALBER LUIZ MARCELO DE CARVALHO"
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "209695-8/2021",
+    "Responsavel": "VINICIUS CARDOSO CLAUSSEN DA SILVA"
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "214866-6/2021",
+    "Responsavel": "RODRIGO FREIRE VIANA"
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "217609-7/2021",
+    "Responsavel": "JOACIR BARBAGLIO PEREIRA"
+  },
+  {
+    "Ente": "VALENCA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212354-9/2021",
+    "Responsavel": "LUIZ FERNANDO FURTADO DA GRACA"
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207528-5/2021",
+    "Responsavel": "SILVESTRE JOSE GORINI"
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2020,
+    "Indicador": "FAVORAVEL",
+    "Processo": "207689-5/2021",
+    "Responsavel": "SEVERINO ANANIAS DIAS FILHO"
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2020,
+    "Indicador": "CONTRARIO",
+    "Processo": "220802-4/2021",
+    "Responsavel": "ELDERSON FERREIRA DA SILVA"
+  },
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210928-4/2022",
+    "Responsavel": "FERNANDO ANTONIO CECILIANO JORDAO"
+  },
+  {
+    "Ente": "APERIBE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210514-9/2022",
+    "Responsavel": "RONALD CASSIO DAIBES MOREIRA"
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208710-9/2022",
+    "Responsavel": "LIVIA SOARES BELLO DA SILVA"
+  },
+  {
+    "Ente": "AREAL",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210563-0/2022",
+    "Responsavel": "ELIS VERONICA FONTAINE DOS REIS"
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208779-5/2022",
+    "Responsavel": "ALEXANDRE DE OLIVEIRA MARTINS"
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210158-1/2022",
+    "Responsavel": "MARCELO MAGNO FELIX DOS SANTOS"
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210734-1/2022",
+    "Responsavel": "MARIO REIS ESTEVES"
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208798-1/2022",
+    "Responsavel": "RODRIGO DRABLE COSTA"
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "CONTRARIO",
+    "Processo": "210945-2/2022",
+    "Responsavel": "WAGNER DOS SANTOS CARNEIRO"
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Regiao": "Serrana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208801-4/2022",
+    "Responsavel": "PAULO VIEIRA DE BARROS"
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208802-8/2022",
+    "Responsavel": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO"
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208708-6/2022",
+    "Responsavel": "JOSE BONIFACIO FERREIRA NOVELLINO"
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210272-3/2022",
+    "Responsavel": "RAFAEL MUZZI DE MIRANDA"
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210943-4/2022",
+    "Responsavel": "MAXWELL VIEIGA GUIMARAES"
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210580-8/2022",
+    "Responsavel": "WLADIMIR BARROS ASSED MATHEUS DE OLIVEIRA"
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Regiao": "Serrana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208701-8/2022",
+    "Responsavel": "JOAQUIM AUGUSTO CARVALHO DE PAULA"
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210680-4/2022",
+    "Responsavel": "BERNARD TAVARES DIDIMO"
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210410-7/2022",
+    "Responsavel": "GEANE CORDEIRO VINCLER"
+  },
+  {
+    "Ente": "CARMO",
+    "Regiao": "Serrana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210932-5/2022",
+    "Responsavel": "SERGIO LUIZ PERES SOARES"
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208712-7/2022",
+    "Responsavel": "RAMON DIAS GIDALTE"
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208761-8/2022",
+    "Responsavel": "CLAUDIO MANNARINO"
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210939-3/2022",
+    "Responsavel": "ROBSON NUNES PAULO"
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Regiao": "Serrana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213003-1/2022",
+    "Responsavel": "LEONAN LOPES MELHORANCE"
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Regiao": "Serrana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210937-5/2022",
+    "Responsavel": "FABRICIO LUIZ LIMA AYRES"
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208353-7/2022",
+    "Responsavel": "WASHINGTON REIS DE OLIVEIRA"
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211221-1/2022",
+    "Responsavel": "JOSE EMMANOEL RODRIGUES ARTEMENKO"
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210353-3/2022",
+    "Responsavel": "MARINA PEREIRA DA ROCHA"
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208704-0/2022",
+    "Responsavel": "VANTOIL MEDEIROS MARTINS"
+  },
+  {
+    "Ente": "ITABORAI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211590-0/2022",
+    "Responsavel": "MARCELO JANDRE DELAROLI"
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "CONTRARIO",
+    "Processo": "208458-3/2022",
+    "Responsavel": "SIMONE LUCIA DOS SANTOS"
+  },
+  {
+    "Ente": "ITALVA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208888-2/2022",
+    "Responsavel": "LEONARDO ORATO RANGEL"
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209257-4/2022",
+    "Responsavel": "GEYVES MAIA VIEIRA"
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "CONTRARIO",
+    "Processo": "208682-6/2022",
+    "Responsavel": "ALFREDO PAULO MARQUES RODRIGUES"
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208497-9/2022",
+    "Responsavel": "THIAGO RODRIGUES MOREIRA"
+  },
+  {
+    "Ente": "JAPERI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210806-0/2022",
+    "Responsavel": "FERNANDA MACHADO ONTIVEROS"
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210564-4/2022",
+    "Responsavel": "EUDOCIO MOREIRA CARDOSO"
+  },
+  {
+    "Ente": "MACAE",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208558-9/2022",
+    "Responsavel": "WELBWERTH PORTO REZENDE"
+  },
+  {
+    "Ente": "MACUCO",
+    "Regiao": "Serrana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210733-7/2022",
+    "Responsavel": "MICHELLE BIANCHINI BISCACIO"
+  },
+  {
+    "Ente": "MAGE",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210941-6/2022",
+    "Responsavel": "MARCOS ROBERTO MOREIRA VICENTE"
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210736-9/2022",
+    "Responsavel": "JEFERSON TEIXEIRA TERRA"
+  },
+  {
+    "Ente": "MARICA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210561-2/2022",
+    "Responsavel": "FABIANO TAQUES HORTA"
+  },
+  {
+    "Ente": "MENDES",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210944-8/2022",
+    "Responsavel": "JORGE HENRIQUE COSTA DE OLIVEIRA"
+  },
+  {
+    "Ente": "MESQUITA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "215398-8/2022",
+    "Responsavel": "JORGE LUCIO FERREIRA MIRANDA"
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210940-2/2022",
+    "Responsavel": "ANDRE PINTO DE AFONSECA"
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208800-0/2022",
+    "Responsavel": "CLOVIS TOSTES DE BARROS"
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208967-4/2022",
+    "Responsavel": "SEVERIANO ANTONIO DOS SANTOS REZENDE"
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210404-8/2022",
+    "Responsavel": "ABRAAO DAVID NETO"
+  },
+  {
+    "Ente": "NITEROI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210946-6/2022",
+    "Responsavel": "FERNANDA RODRIGUES DE OLIVEIRA"
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Regiao": "Serrana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208705-4/2022",
+    "Responsavel": "JOHNNY MAYCON CORDEIRO RIBEIRO"
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211190-6/2022",
+    "Responsavel": "ROGERIO MARTINS LISBOA"
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208711-3/2022",
+    "Responsavel": "LUCIMAR CRISTINA DA SILVA FERREIRA"
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210934-3/2022",
+    "Responsavel": "DAYSE DEBORAH ALEXANDRA NEVES"
+  },
+  {
+    "Ente": "PARATY",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211474-0/2022",
+    "Responsavel": "LUCIANO DE OLIVEIRA VIDAL"
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208345-0/2022",
+    "Responsavel": "EURICO PINHEIRO BERNARDES NETO"
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211413-6/2022",
+    "Responsavel": "RUBENS  JOSE FRANCA BOMTEMPO"
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209202-9/2022",
+    "Responsavel": "EDNARDO BARBOSA OLIVEIRA"
+  },
+  {
+    "Ente": "PIRAI",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209064-5/2022",
+    "Responsavel": "ARTHUR HENRIQUE GONCALVES FERREIRA"
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210942-0/2022",
+    "Responsavel": "LEONARDO PAES BARRETO COUTINHO"
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209962-1/2022",
+    "Responsavel": "ALEXANDRE AUGUSTUS SERFIOTIS"
+  },
+  {
+    "Ente": "QUATIS",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208803-2/2022",
+    "Responsavel": "ALUISIO MAX ALVES D ELIAS"
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210402-0/2022",
+    "Responsavel": "MARCELO NEVES FERREIRA"
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208706-8/2022",
+    "Responsavel": "MARIA DE FATIMA PACHECO"
+  },
+  {
+    "Ente": "RESENDE",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208709-0/2022",
+    "Responsavel": "DIOGO GONCALVES BALIEIRO DINIZ"
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210737-3/2022",
+    "Responsavel": "LEANDRO PEREIRA NETTO"
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210777-3/2022",
+    "Responsavel": "JOSE OSMAR DE ALMEIDA"
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210476-1/2022",
+    "Responsavel": "VICENTE DE PAULA DE SOUZA GUESES"
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208707-2/2022",
+    "Responsavel": "MARCELINO CARLOS DIAS BORBA"
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Regiao": "Serrana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209376-6/2022",
+    "Responsavel": "NILSON JOSE PERDOMO COSTA"
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211410-4/2022",
+    "Responsavel": "PAULO ROBERTO PINHEIRO PINTO"
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208748-6/2022",
+    "Responsavel": "AMARILDO HENRIQUE ALCANTARA"
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213267-9/2022",
+    "Responsavel": "FRANCIMARA AZEVEDO DA S. BARBOSA LEMOS"
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210562-6/2022",
+    "Responsavel": "NELSON RUAS DOS SANTOS"
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210735-5/2022",
+    "Responsavel": "CARLA CHAGAS MAIA"
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210933-9/2022",
+    "Responsavel": "JOAO FERREIRA NETO"
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209222-9/2022",
+    "Responsavel": "GEAN MARCOS PEREIRA DA SILVA"
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Regiao": "Serrana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210741-4/2022",
+    "Responsavel": "GILBERTO MARTINS ESTEVES"
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208756-3/2022",
+    "Responsavel": "CARLOS FABIO DA SILVA"
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Regiao": "Serrana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209153-2/2022",
+    "Responsavel": "ALIF RODRIGUES DA SILVA"
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209213-8/2022",
+    "Responsavel": "BRENO JOSE DE SOUZA JUNQUEIRA"
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210647-2/2022",
+    "Responsavel": "MANOELA RAMOS DE SOUZA GOMES ALVES"
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210740-0/2022",
+    "Responsavel": "LUCAS DUTRA DOS SANTOS"
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210447-0/2022",
+    "Responsavel": "MAIRA BRANCO MONTEIRO"
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Regiao": "Serrana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "209419-4/2022",
+    "Responsavel": "ELIESIO PERES DA SILVA"
+  },
+  {
+    "Ente": "TANGUA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210738-7/2022",
+    "Responsavel": "RODRIGO DA COSTA MEDEIROS"
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210732-3/2022",
+    "Responsavel": "VINICIUS CARDOSO CLAUSSEN DA SILVA"
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210427-0/2022",
+    "Responsavel": "RODRIGO FREIRE VIANA"
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219543-3/2022",
+    "Responsavel": "JOACIR BARBAGLIO PEREIRA"
+  },
+  {
+    "Ente": "VALENCA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208759-5/2022",
+    "Responsavel": "LUIZ FERNANDO FURTADO DA GRACA"
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "208535-7/2022",
+    "Responsavel": "SILVESTRE JOSE GORINI"
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2021,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210523-0/2022",
+    "Responsavel": "SEVERINO ANANIAS DIAS FILHO"
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2021,
+    "Indicador": "CONTRARIO",
+    "Processo": "210710-5/2022",
+    "Responsavel": "PAULO CESAR COUTINHO DA SILVA"
+  },
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222682-0/2023",
+    "Responsavel": "FERNANDO ANTONIO CECILIANO JORDAO"
+  },
+  {
+    "Ente": "APERIBE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220865-0/2023",
+    "Responsavel": "RONALD CASSIO DAIBES MOREIRA"
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219528-5/2023",
+    "Responsavel": "LIVIA SOARES BELLO DA SILVA"
+  },
+  {
+    "Ente": "AREAL",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222690-7/2023",
+    "Responsavel": "JOSE AUGUSTO BERNARDES LIMA"
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219778-2/2023",
+    "Responsavel": "ALEXANDRE DE OLIVEIRA MARTINS"
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222686-6/2023",
+    "Responsavel": "MARCELO MAGNO FELIX DOS SANTOS"
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2022,
+    "Indicador": "CONTRARIO",
+    "Processo": "223496-6/2023",
+    "Responsavel": "MARIO REIS ESTEVES"
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219786-9/2023",
+    "Responsavel": "RODRIGO DRABLE COSTA"
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "CONTRARIO",
+    "Processo": "222693-9/2023",
+    "Responsavel": "WAGNER DOS SANTOS CARNEIRO"
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Regiao": "Serrana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219780-5/2023",
+    "Responsavel": "PAULO VIEIRA DE BARROS"
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219522-1/2023",
+    "Responsavel": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO"
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219527-1/2023",
+    "Responsavel": "JOSE BONIFACIO FERREIRA NOVELLINO"
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "225270-4/2023",
+    "Responsavel": "RAFAEL MUZZI DE MIRANDA"
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "225533-4/2023",
+    "Responsavel": "MAXWELL VIEIGA GUIMAES"
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222688-4/2023",
+    "Responsavel": "WLADIMIR BARROS ASSED MATHEUS DE OLIVEIRA"
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Regiao": "Serrana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "217792-4/2023",
+    "Responsavel": "JOAQUIM AUGUSTO CARVALHO DE PAULA"
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "223879-2/2023",
+    "Responsavel": "BERNARD TAVARES DIDIMO"
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222353-1/2023",
+    "Responsavel": "GEANE CORDEIRO VINCLER"
+  },
+  {
+    "Ente": "CARMO",
+    "Regiao": "Serrana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "223044-9/2023",
+    "Responsavel": "SERGIO LUIZ PERES SOARES"
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220782-2/2023",
+    "Responsavel": "RAMON DIAS GIDALTE"
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220805-0/2023",
+    "Responsavel": "CLAUDIO MANNARINO"
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222994-1/2023",
+    "Responsavel": "VALMIR TAVARES LESSA"
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Regiao": "Serrana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "221778-8/2023",
+    "Responsavel": "LEONAN LOPES MELHORANCE"
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Regiao": "Serrana",
+    "Exercicio": 2022,
+    "Indicador": "CONTRARIO",
+    "Processo": "223070-8/2023",
+    "Responsavel": "FABRICIO LUIZ LIMA AYRES"
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219758-2/2023",
+    "Responsavel": "WILSON MIGUEL DOS REIS"
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "224106-0/2023",
+    "Responsavel": "JOSE EMMANOEL RODRIGUES ARTEMENKO"
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "224103-8/2023",
+    "Responsavel": "MARINA PEREIRA DA ROCHA FERNANDEZ"
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220820-0/2023",
+    "Responsavel": "VANTOIL MEDEIROS MARTINS"
+  },
+  {
+    "Ente": "ITABORAI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "225268-1/2023",
+    "Responsavel": "MARCELO JANDRE DELAROLI"
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219472-0/2023",
+    "Responsavel": "RUBEM VIEIRA DE SOUZA"
+  },
+  {
+    "Ente": "ITALVA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "218007-4/2023",
+    "Responsavel": "LEONARDO ORATO RANGEL"
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219775-0/2023",
+    "Responsavel": "GEYVES MAIA VIEIRA"
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "CONTRARIO",
+    "Processo": "220404-2/2023",
+    "Responsavel": "ALFREDO PAULO MARQUES RODRIGUES"
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220121-2/2023",
+    "Responsavel": "IRINEU NOGUEIRA COELHO"
+  },
+  {
+    "Ente": "JAPERI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222696-1/2023",
+    "Responsavel": "FERNANDA MACHADO ONTIVEROS"
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "225479-2/2023",
+    "Responsavel": "EUDOCIO MOREIRA CARDOZO"
+  },
+  {
+    "Ente": "MACAE",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222368-6/2023",
+    "Responsavel": "WELBERTH PORTO DE REZENDE"
+  },
+  {
+    "Ente": "MACUCO",
+    "Regiao": "Serrana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "223041-7/2023",
+    "Responsavel": "MICHELLE BIANCHINI BISCACIO"
+  },
+  {
+    "Ente": "MAGE",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "223037-6/2023",
+    "Responsavel": "MARCOS R M VICENTE"
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "224985-4/2023",
+    "Responsavel": "ALAN CAMPOS DA COSTA"
+  },
+  {
+    "Ente": "MARICA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "223045-3/2023",
+    "Responsavel": "FABIANO TAQUES HORTA"
+  },
+  {
+    "Ente": "MENDES",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222692-5/2023",
+    "Responsavel": "JORGE HENRIQUE COSTA DE OLIVEIRA"
+  },
+  {
+    "Ente": "MESQUITA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222680-2/2023",
+    "Responsavel": "JORGE LUCIO FERREIRA MIRANDA"
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "223038-0/2023",
+    "Responsavel": "ANDRE PINTO DE AFONSECA"
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219782-3/2023",
+    "Responsavel": "CLOVIS TOSTES DE BARROS"
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220268-6/2023",
+    "Responsavel": "SEVERIANO ANTONIO DOS SANTOS REZENDE"
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222343-6/2023",
+    "Responsavel": "ABRAAO DAVID NETO"
+  },
+  {
+    "Ente": "NITEROI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "223071-2/2023",
+    "Responsavel": "AXEL SCHMIDT GRAEL"
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Regiao": "Serrana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219131-8/2023",
+    "Responsavel": "JOHNNY MYCON CORDEIRO RIBEIRO"
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222687-0/2023",
+    "Responsavel": "ROGERIO MARTINS LISBOA"
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220161-2/2023",
+    "Responsavel": "LUCIMAR CRISTINA DA SILVA FERREIRA"
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "223018-0/2023",
+    "Responsavel": "DAYSE DEBORAH ALEXANDRA NEVES"
+  },
+  {
+    "Ente": "PARATY",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "223042-1/2023",
+    "Responsavel": "LUCIANO DE OLIVEIRA VIDAL"
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "218178-9/2023",
+    "Responsavel": "EURICO PINHEIRO BERNARDES NETO"
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "215144-7/2023",
+    "Responsavel": "RUBENS JOSE FRANCA BOMTEMPO"
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219776-4/2023",
+    "Responsavel": "EDNARDO BARBOSA OLIVEIRA"
+  },
+  {
+    "Ente": "PIRAI",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220003-4/2023",
+    "Responsavel": "RICARDO CAMPOS PASSOS"
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "224342-6/2023",
+    "Responsavel": "JESSICA VIEIRA RIBEIRO DE FREITAS FONTE"
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222335-9/2023",
+    "Responsavel": "ALEXANDRE AUGUSTUS SERFIOTIS"
+  },
+  {
+    "Ente": "QUATIS",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219791-4/2023",
+    "Responsavel": "ALUISIO MAX ALVES D'ELIAS"
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222371-3/2023",
+    "Responsavel": "GLAUCO BARBOSA HOFFMAN KAIZER"
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220552-5/2023",
+    "Responsavel": "MARIA DE FATIMA PACHECO"
+  },
+  {
+    "Ente": "RESENDE",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220895-5/2023",
+    "Responsavel": "DIOGO GONCALVES BALIEIRO DINIZ"
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "223046-7/2023",
+    "Responsavel": "LEANDRO PEREIRA NETTO"
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "223023-5/2023",
+    "Responsavel": "JOSE OSMAR DE ALMEIDA"
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222361-8/2023",
+    "Responsavel": "VICENTE DE PAULA DE SOUZA GUEDES"
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219490-2/2023",
+    "Responsavel": "MARCELINO CARLOS DIAS BORBA"
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Regiao": "Serrana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220419-7/2023",
+    "Responsavel": "NILSON JOSE PERDOMO COSTA"
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222653-9/2023",
+    "Responsavel": "PAULO ROBERTO PINHEIRO PINTO"
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220838-7/2023",
+    "Responsavel": "AMARILDO HENRIQUE ALCANTARA"
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "225476-0/2023",
+    "Responsavel": "FRANCIMARA AZEREDO DA SILVA BARBOSA LEMOS"
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222661-6/2023",
+    "Responsavel": "NELSON RUAS DOS SANTOS"
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222590-1/2023",
+    "Responsavel": "KARLA CHAGAS MAIA"
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "CONTRARIO",
+    "Processo": "223047-1/2023",
+    "Responsavel": "FABRICIA HELENA DE SOUZA"
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220553-9/2023",
+    "Responsavel": "GEAN MARCOS PEREIRA DA SILVA"
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Regiao": "Serrana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222694-3/2023",
+    "Responsavel": "GILBERTO MARTINS ESTEVES"
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219745-5/2023",
+    "Responsavel": "CARLOS FABIO DA SILVA"
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Regiao": "Serrana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "221141-9/2023",
+    "Responsavel": "ALIF RODRIGUES DA SILVA"
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "220555-7/2023",
+    "Responsavel": "BRENO JOSE DE SOUZA JUNQUEIRA"
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222490-5/2023",
+    "Responsavel": "MANOELA RAMOS DE SOUZA GOMES ALVES"
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "223039-4/2023",
+    "Responsavel": "LUCAS DUTRA DOS SANTOS"
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222689-8/2023",
+    "Responsavel": "MAIRA BRANCO MONTEIRO"
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Regiao": "Serrana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "243360-5/2023",
+    "Responsavel": "ELIESIO PERES DA SILVA"
+  },
+  {
+    "Ente": "TANGUA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "223072-6/2023",
+    "Responsavel": "RODRIGO DA COSTA MEDEIROS"
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222691-1/2023",
+    "Responsavel": "VINICIUS CARDOSO CLAUSSEN DA SILVA"
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "223852-4/2023",
+    "Responsavel": "RODRIGO FREIRE VIANA"
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "227497-8/2023",
+    "Responsavel": "JOACIR BARBAGLIO PEREIRA"
+  },
+  {
+    "Ente": "VALENCA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "219781-9/2023",
+    "Responsavel": "LUIZ FERNANDO FURTADO DA GRACA"
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "216367-8/2023",
+    "Responsavel": "SILVESTRE JOSE GORINI"
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2022,
+    "Indicador": "FAVORAVEL",
+    "Processo": "222647-0/2023",
+    "Responsavel": "SEVERINO ANANIAS DIAS FILHO"
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2022,
+    "Indicador": "CONTRARIO",
+    "Processo": "223040-3/2023",
+    "Responsavel": "ANTONIO FRANCISCO NETO"
+  },
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212080-6/2024",
+    "Responsavel": "FERNANDO ANTONIO CECILIANO JORDAO"
+  },
+  {
+    "Ente": "APERIBE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213142-7/2024",
+    "Responsavel": "RONALD DE CASSIO DAIBES MOREIRA"
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "211530-4/2024",
+    "Responsavel": "LIVIA SOARES BELLO DA SILVA"
+  },
+  {
+    "Ente": "AREAL",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212707-6/2024",
+    "Responsavel": "JOSE AUGUSTO BERNARDES LIMA"
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211524-5/2024",
+    "Responsavel": "RAFAEL AGUIAR PEREIRA DE SOUZA"
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212950-5/2024",
+    "Responsavel": "MARCELO MAGNO FELIX DOS SANTOS"
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "212439-1/2024",
+    "Responsavel": "MARIO REIS ESTEVES"
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210884-6/2024",
+    "Responsavel": "RODRIGO DRABLE COSTA"
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213107-7/2024",
+    "Responsavel": "WAGNER DOS SANTOS CARNEIRO"
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Regiao": "Serrana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210883-2/2024",
+    "Responsavel": "PAULO VIEIRA DE BARROS"
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211372-0/2024",
+    "Responsavel": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO"
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210576-1/2024",
+    "Responsavel": "MAGDALA FURTADO"
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213548-5/2024",
+    "Responsavel": "RAFAEL MUZZI DE MIRANDA"
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213103-1/2024",
+    "Responsavel": "MAXWELL VIEIGA GUIMAES"
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213106-3/2024",
+    "Responsavel": "WLADIMIR BARROS ASSED MATHEUS DE OLIVEIRA"
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Regiao": "Serrana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210039-3/2024",
+    "Responsavel": "JOAQUIM AUGUSTO CARVALHO DE PAULA"
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "213671-8/2024",
+    "Responsavel": "BERNARD TAVARES DIDIMO"
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212871-3/2024",
+    "Responsavel": "GEANE CORDEIRO VINCLER"
+  },
+  {
+    "Ente": "CARMO",
+    "Regiao": "Serrana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213108-1/2024",
+    "Responsavel": "SAMUEL SOARES DE LIMA"
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211534-0/2024",
+    "Responsavel": "RAMON DIAS GIDALTE"
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211528-1/2024",
+    "Responsavel": "CLAUDO MANNARINO"
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212765-8/2024",
+    "Responsavel": "VALMIR TAVARES LESSA"
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Regiao": "Serrana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212470-5/2024",
+    "Responsavel": "LEONAN LOPES MELHORANCE"
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Regiao": "Serrana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213109-5/2024",
+    "Responsavel": "FABRICIO LUIZ LIMA AYRES"
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "EM ANALISE",
+    "Processo": "210842-8/2024",
+    "Responsavel": "ROSANGELA PEREIRA DE LIMA"
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "211019-0/2024",
+    "Responsavel": "JOSE EMMANOEL RODRIGUES ARTEMENKO"
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212568-8/2024",
+    "Responsavel": "MARINA PEREIRA DA ROCHA FERNANDEZ"
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211367-5/2024",
+    "Responsavel": "VANTOIL MEDEIROS MARTINS"
+  },
+  {
+    "Ente": "ITABORAI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213104-5/2024",
+    "Responsavel": "MARCELO JANDRE DELAROLI"
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "211024-5/2024",
+    "Responsavel": "RUBEM VIEIRA DE SOUZA"
+  },
+  {
+    "Ente": "ITALVA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212570-1/2024",
+    "Responsavel": "LEONARDO ORATO RANGEL"
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211487-1/2024",
+    "Responsavel": "HERIBERTO PEREIRA DE OLIVEIRA"
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "211848-9/2024",
+    "Responsavel": "ALFREDO PAULO MARQUES RODRIGUES"
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "211214-2/2024",
+    "Responsavel": "IRINEU NOGUEIRA COELHO"
+  },
+  {
+    "Ente": "JAPERI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212434-1/2024",
+    "Responsavel": "FERNANDA MACHADO ONTIVEROS"
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213102-7/2024",
+    "Responsavel": "EUDOCIO MOREIRA CARDOZO"
+  },
+  {
+    "Ente": "MACAE",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212882-2/2024",
+    "Responsavel": "WELBERTH PORTO DE REZENDE"
+  },
+  {
+    "Ente": "MACUCO",
+    "Regiao": "Serrana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211525-9/2024",
+    "Responsavel": "MICHELLE BIANCHINI BISCACIO"
+  },
+  {
+    "Ente": "MAGE",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213052-6/2024",
+    "Responsavel": "MARCOS ROBERTO MOREIRA VICENTE"
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212841-8/2024",
+    "Responsavel": "ALAN CAMPOS DA COSTA"
+  },
+  {
+    "Ente": "MARICA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212893-1/2024",
+    "Responsavel": "FABIANO TAQUES HORTA"
+  },
+  {
+    "Ente": "MENDES",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212437-3/2024",
+    "Responsavel": "JORGE HENRIQUE COSTA DE OLIVEIRA"
+  },
+  {
+    "Ente": "MESQUITA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213101-3/2024",
+    "Responsavel": "JORGE LUCIO FERREIRA MIRANDA"
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212435-5/2024",
+    "Responsavel": "ANDRE PINTO DE AFONSECA"
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210886-4/2024",
+    "Responsavel": "CLOVIS TOSTES DE BARROS"
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211267-9/2024",
+    "Responsavel": "SEVERIANO ANTONIO DOS SANTOS REZENDE"
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212078-3/2024",
+    "Responsavel": "ABRAAO DAVID NETO"
+  },
+  {
+    "Ente": "NITEROI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212438-7/2024",
+    "Responsavel": "AXEL SCHMIDT GRAEL"
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Regiao": "Serrana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211364-3/2024",
+    "Responsavel": "JOHNNY MAYCON CORDEIRO RIBEIRO"
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213046-7/2024",
+    "Responsavel": "ROGERIO MARTINS LISBOA"
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211716-0/2024",
+    "Responsavel": "LUCIMAR CRISTINA DA SILVA FERREIRA"
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212079-7/2024",
+    "Responsavel": "DAYSE DEBORAH ALEXANDRA NEVES"
+  },
+  {
+    "Ente": "PARATY",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212854-5/2024",
+    "Responsavel": "LUCIANO DE OLIVEIRA VIDAL"
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210331-9/2024",
+    "Responsavel": "EURICO PINHEIRO BERNARDES NETO"
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210251-3/2024",
+    "Responsavel": "RUBENS JOSE FRANCA BOMTEMPO"
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2023,
+    "Indicador": "EM ANALISE",
+    "Processo": "211050-4/2024",
+    "Responsavel": "EDNARDO BARBOSA OLIVEIRA"
+  },
+  {
+    "Ente": "PIRAI",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211105-5/2024",
+    "Responsavel": "RICARDO CAMPOS PASSOS"
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212575-1/2024",
+    "Responsavel": "LEONARDO PAES BARRETO COUTINHO"
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212007-4/2024",
+    "Responsavel": "ALEXANDRE AUGUSTUS SERFIOTIS"
+  },
+  {
+    "Ente": "QUATIS",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210882-8/2024",
+    "Responsavel": "ALUISIO MAX ALVES DELIAS"
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "212901-4/2024",
+    "Responsavel": "GLAUCO BARBOSA HOFFMAN KAIZER"
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211527-7/2024",
+    "Responsavel": "MARIA DE FATIMA PACHECO"
+  },
+  {
+    "Ente": "RESENDE",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211532-2/2024",
+    "Responsavel": "DIOGO GONCALVES BALIEIRO DINIZ"
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "212082-4/2024",
+    "Responsavel": "LEANDRO PEREIRA NETTO"
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "212420-0/2024",
+    "Responsavel": "BABTON DA SILVA BIONDI"
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "212433-7/2024",
+    "Responsavel": "VICENTE DE PAULA DE SOUZA GUEDES"
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211523-1/2024",
+    "Responsavel": "MARCELINO CARLOS DIAS BORBA"
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Regiao": "Serrana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212846-8/2024",
+    "Responsavel": "NILSON JOSE PERDOMO COSTA"
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213069-9/2024",
+    "Responsavel": "PAULO ROBERTO PINHEIRO PINTO"
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211619-6/2024",
+    "Responsavel": "AMARILDO HENRIQUE ALCANTARA"
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213096-2/2024",
+    "Responsavel": "FRANCIMARA AZEREDO DA SILVA BARBOSA LEMOS"
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212065-6/2024",
+    "Responsavel": "NELSON RUAS DOS SANTOS"
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213105-9/2024",
+    "Responsavel": "KARLA CHAGAS MAIA"
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "211529-5/2024",
+    "Responsavel": "FABRICIA HELENA DE SOUZA"
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "211371-6/2024",
+    "Responsavel": "GEAN MARCOS PEREIRA DA SILVA"
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Regiao": "Serrana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212440-0/2024",
+    "Responsavel": "VANDERLEI PEREIRA DA SILVA"
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211606-9/2024",
+    "Responsavel": "CARLOS FABIO DA SILVA"
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Regiao": "Serrana",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "212465-0/2024",
+    "Responsavel": "ALIF RODRIGUES DA SILVA"
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211375-2/2024",
+    "Responsavel": "BRENO JOSE DE SOUZA JUNQUEIRA"
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212278-5/2024",
+    "Responsavel": "MANOELA RAMOS DE SOUZA GOMES ALVES"
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "212567-4/2024",
+    "Responsavel": "LUCAS DUTRA DOS SANTOS"
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212081-0/2024",
+    "Responsavel": "MAIRA BRANCO MONTEIRO"
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Regiao": "Serrana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "211531-8/2024",
+    "Responsavel": "ELIESIO PERES DA SILVA"
+  },
+  {
+    "Ente": "TANGUA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213110-4/2024",
+    "Responsavel": "RODRIGO DA COSTA MEDEIROS"
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "212441-4/2024",
+    "Responsavel": "VINICIUS CARDOSO CLAUSSEN DA SILVA"
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "214630-1/2024",
+    "Responsavel": "RODRIGO FREIRE VIANA"
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213952-0/2024",
+    "Responsavel": "JOACIR BARBAGLIO PEREIRA"
+  },
+  {
+    "Ente": "VALENCA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "233332-8/2024",
+    "Responsavel": "LUIZ FERNANDO FURTADO DA GRACA"
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "FAVORAVEL",
+    "Processo": "210999-7/2024",
+    "Responsavel": "SILVESTRE JOSE GORINI"
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "212026-0/2024",
+    "Responsavel": "SEVERINO ANANIAS DIAS FILHO"
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2023,
+    "Indicador": "CONTRARIO",
+    "Processo": "212436-9/2024",
+    "Responsavel": "ANTONIO FRANCISCO NETO"
+  },
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2024,
+    "Indicador": "FAVORAVEL",
+    "Processo": "214004-8/2025",
+    "Responsavel": "CLAUDIO DE LIMA SIRIO"
+  },
+  {
+    "Ente": "APERIBE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213857-6/2025",
+    "Responsavel": "RONALD DE CASSIO DAIBES MOREIRA"
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212558-5/2025",
+    "Responsavel": "LEONARDO BARROS DA FONSECA"
+  },
+  {
+    "Ente": "AREAL",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213920-9/2025",
+    "Responsavel": "JOSE AUGUSTO BERNARDES LIMA"
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212721-4/2025",
+    "Responsavel": "ALEXANDRE DE OLIVEIRA MARTINS"
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "214001-6/2025",
+    "Responsavel": "MARCELO MAGNO FELIX DOS SANTOS"
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212548-0/2025",
+    "Responsavel": "MARIO REIS ESTEVES"
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212557-1/2025",
+    "Responsavel": "RODRIGO DRABLE COSTA"
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213863-5/2025",
+    "Responsavel": "MARCIO CORREIA DE OLIVEIRA"
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Regiao": "Serrana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212552-1/2025",
+    "Responsavel": "AFFONSO HENRIQUES MONNERAT ALVES DA CRUZ"
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212336-5/2025",
+    "Responsavel": "PAULO SERGIO TRAVASSOS DO CARMO CYRILLO"
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "209485-9/2025",
+    "Responsavel": "SERGIO LUIZ COSTA AZEVEDO FILHO"
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213999-0/2025",
+    "Responsavel": "RAFAEL MUZZI DE MIRANDA"
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "214009-8/2025",
+    "Responsavel": "MURILLO SILVA DEFANTI"
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213858-0/2025",
+    "Responsavel": "WLADIMIR BARROS ASSED MATHEUS DE OLIVEIRA"
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Regiao": "Serrana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "211801-3/2025",
+    "Responsavel": "EMANUELA TEIXEIRA SILVA"
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213998-6/2025",
+    "Responsavel": "BERNARD TAVARES DIDIMO"
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213658-8/2025",
+    "Responsavel": "GEANE CORDEIRO VINCLER"
+  },
+  {
+    "Ente": "CARMO",
+    "Regiao": "Serrana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "214182-6/2025",
+    "Responsavel": "SAMUEL SOARES DE LIMA"
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2024,
+    "Indicador": "FAVORAVEL",
+    "Processo": "212554-9/2025",
+    "Responsavel": "RAMON DIAS GIDALTE"
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212510-3/2025",
+    "Responsavel": "CLAUDIO MANNARINO"
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "215117-8/2025",
+    "Responsavel": "VALMIR TAVARES LESSA"
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Regiao": "Serrana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "214102-6/2025",
+    "Responsavel": "LEONAN LOPES MELHORANCE"
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Regiao": "Serrana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "221286-9/2025",
+    "Responsavel": "ARMANDO ROSEMBERTO MATTOS TEIXEIRA"
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "211895-4/2025",
+    "Responsavel": "JONATHAS REGO MONTEIRO PORTO NETO"
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212094-9/2025",
+    "Responsavel": "JOSE EMMANOEL RODRIGUES ARTEMENKO"
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213836-2/2025",
+    "Responsavel": "MARINA PEREIRA DA ROCHA FERNANDEZ"
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "214454-7/2025",
+    "Responsavel": "VANTOIL MEDEIROS MARTINS"
+  },
+  {
+    "Ente": "ITABORAI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213859-4/2025",
+    "Responsavel": "MARCELO JANDRE DELAROLI"
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212389-2/2025",
+    "Responsavel": "HAROLDO RODRIGUES JESUS NETO"
+  },
+  {
+    "Ente": "ITALVA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212933-9/2025",
+    "Responsavel": "LEONARDO ORATO RANGEL"
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212704-6/2025",
+    "Responsavel": "HERIBERTO PEREIRA DE OLIVEIRA"
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212494-3/2025",
+    "Responsavel": "EMANUEL MEDEIROS DA SILVA"
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212407-0/2025",
+    "Responsavel": "KAIO MARCIO RESENDE DE PAIVA"
+  },
+  {
+    "Ente": "JAPERI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "214181-2/2025",
+    "Responsavel": "FERNANDA MACHADO ONTIVEROS"
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "214332-3/2025",
+    "Responsavel": "EUDOCIO MOREIRA CARDOZO"
+  },
+  {
+    "Ente": "MACAE",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213996-8/2025",
+    "Responsavel": "WELBERTH PORTO DE REZENDE"
+  },
+  {
+    "Ente": "MACUCO",
+    "Regiao": "Serrana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212518-5/2025",
+    "Responsavel": "MICHELLE BIANCHINI BISCACIO"
+  },
+  {
+    "Ente": "MAGE",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213931-8/2025",
+    "Responsavel": "MARCOS ROBERTO MOREIRA VICENTE"
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213974-0/2025",
+    "Responsavel": "LUIZ CLAUDIO DE SOUZA RIBEIRO"
+  },
+  {
+    "Ente": "MARICA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213844-9/2025",
+    "Responsavel": "WASHINGTON LUIZ CARDOSO SIQUEIRA"
+  },
+  {
+    "Ente": "MENDES",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213977-2/2025",
+    "Responsavel": "JORGE HENRIQUE COSTA DE OLIVEIRA"
+  },
+  {
+    "Ente": "MESQUITA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213984-5/2025",
+    "Responsavel": "ALEX MAROTO DE OLIVEIRA"
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "214180-8/2025",
+    "Responsavel": "PEDRO PAULO SAD COELHO"
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212497-5/2025",
+    "Responsavel": "MARIA ALESSANDRALEITE FREIRE"
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212060-8/2025",
+    "Responsavel": "FABRICIO LIMA COUTINHO"
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213812-6/2025",
+    "Responsavel": "ABRAAO DAVID NETO"
+  },
+  {
+    "Ente": "NITEROI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "214002-0/2025",
+    "Responsavel": "RODRIGO NEVES BARRETO"
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Regiao": "Serrana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212384-2/2025",
+    "Responsavel": "JOHNNY MAYCON CORDEIRO RIBEIRO"
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213803-5/2025",
+    "Responsavel": "EDUARDO REINA GOMES DE OLIVEIRA"
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212719-1/2025",
+    "Responsavel": "ANDRE LUIZ RAMALHO CECILIANO"
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213983-1/2025",
+    "Responsavel": "JULIO DE SOUZA BERNANDES"
+  },
+  {
+    "Ente": "PARATY",
+    "Regiao": "Costa Verde",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "214127-6/2025",
+    "Responsavel": "LUCIANO DE OLIVEIRA VIDAL"
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "211480-5/2025",
+    "Responsavel": "JULIO AVELINO DE OLIVEIRA DE MOURA JUNIOR"
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "211155-2/2025",
+    "Responsavel": "HINGO HAMMES"
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212408-4/2025",
+    "Responsavel": "LUCIANO MUNIZ FERNANDES"
+  },
+  {
+    "Ente": "PIRAI",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212354-7/2025",
+    "Responsavel": "LUIZ FERNANDO DE SOUZA"
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213683-3/2025",
+    "Responsavel": "GUILHERME FONSECA CARDOSO"
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213795-2/2025",
+    "Responsavel": "ALEXANDRE AUGUSTUS SERFIOTIS"
+  },
+  {
+    "Ente": "QUATIS",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "217971-6/2025",
+    "Responsavel": "ALUISIO MAX ALVES DELIAS"
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213862-1/2025",
+    "Responsavel": "GLAUCO BARBOSA HOFFMAN KAIZER"
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212492-5/2025",
+    "Responsavel": "MARCELO DE SOUZA BATISTA"
+  },
+  {
+    "Ente": "RESENDE",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212365-6/2025",
+    "Responsavel": "ALEXANDRE SERGIO ALVES VIEIRA"
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213985-9/2025",
+    "Responsavel": "LEANDRO PEREIRA NETTO"
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213902-7/2025",
+    "Responsavel": "BABTON DA SILVA BIONDI"
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213704-3/2025",
+    "Responsavel": "RODRIGO SANTANA DE ALMEIDA"
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212527-6/2025",
+    "Responsavel": "CARLOS AUGUSTO CARVALHO BALTHAZAR"
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Regiao": "Serrana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212379-7/2025",
+    "Responsavel": "NILSON JOSE PERDOMO COSTA"
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213826-7/2025",
+    "Responsavel": "Paulo Roberto Pinheiro Pinto"
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212546-2/2025",
+    "Responsavel": "JOSE WILLIAM RIBEIRO DE OLIVEIRA"
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "214335-5/2025",
+    "Responsavel": "YARA CINTHIA ROCHA NOGUEIRA"
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213638-8/2025",
+    "Responsavel": "NELSON RUAS DOS SANTOS"
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Regiao": "Norte Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213860-3/2025",
+    "Responsavel": "KARLA CHAGAS MAIA"
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212722-8/2025",
+    "Responsavel": "LEONARDO VIEIRA MENDES"
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212409-8/2025",
+    "Responsavel": "GEAN MARCOS PEREIRA DA SILVA"
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Regiao": "Serrana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213762-5/2025",
+    "Responsavel": "GILBERTO MARTNS ESTEVES"
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212542-6/2025",
+    "Responsavel": "CARLOS FABIO DA SILVA"
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Regiao": "Serrana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213738-4/2025",
+    "Responsavel": "CLAUDIANE DOS SANTOS PIETRANI RODRIGUES"
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212523-0/2025",
+    "Responsavel": "BRENO JOSE DE SOUZA JUNQUEIRA"
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2024,
+    "Indicador": "FAVORAVEL",
+    "Processo": "213861-7/2025",
+    "Responsavel": "LUCIMAR PEREIRA VIDAL DA COSTA"
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213918-6/2025",
+    "Responsavel": "LUCAS DUTRA DOS SANTOS"
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Regiao": "Baixada Litorânea",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213641-5/2025",
+    "Responsavel": "MAIRA BRANCO MONTEIRO"
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Regiao": "Serrana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212556-7/2025",
+    "Responsavel": "GALILEU DE FREITAS"
+  },
+  {
+    "Ente": "TANGUA",
+    "Regiao": "Metropolitana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "214008-4/2025",
+    "Responsavel": "RODRIGO DA COSTA MEDEIROS"
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213988-1/2025",
+    "Responsavel": "JOSE LEONARDO VASCONCELLOS DE ANDRADE"
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Regiao": "Serrana",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "215534-0/2025",
+    "Responsavel": "RILDO GONCALVES NEVES"
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "216382-2/2025",
+    "Responsavel": "JOACIR BARBAGLIO PEREIRA"
+  },
+  {
+    "Ente": "VALENCA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212544-4/2025",
+    "Responsavel": "SAULO DE TARSO PEREIRA CORREA DA SILVA"
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Regiao": "Noroeste Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "212066-2/2025",
+    "Responsavel": "LAURO ABIB FABRI"
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Regiao": "Centro-Sul Fluminense",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213994-0/2025",
+    "Responsavel": "ROSILANE PIVETI SILVA"
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Regiao": "Médio Paraíba",
+    "Exercicio": 2024,
+    "Indicador": "EM ANALISE",
+    "Processo": "213995-4/2025",
+    "Responsavel": "ANTONIO FRANCISCO NETO"
+  }
+]

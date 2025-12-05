@@ -1,0 +1,143 @@
+    
+        :root {
+            --color-primary: #1e3a8a; /* Azul escuro */
+            --color-secondary: #3b82f6; /* Azul claro */
+            --color-background: #f3f4f6;
+            --color-white: #ffffff;
+            --color-border: #e5e7eb;
+            --color-success: #10b981;
+            --color-failure: #ef4444;
+            --color-analysis: #f59e0b;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--color-background);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        .filters-panel {
+            background-color: var(--color-white);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .filter-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: var(--color-primary);
+        }
+
+        .filter-group select {
+            padding: 10px;
+            border: 1px solid var(--color-border);
+            border-radius: 4px;
+            width: 250px;
+        }
+
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .kpi-card {
+            background-color: var(--color-white);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+            border-left: 5px solid var(--color-secondary);
+            cursor: pointer; /* Indica que o card pode ser interativo */
+        }
+
+        .kpi-card h4 {
+            margin-top: 0;
+            font-size: 14px;
+            color: #6b7280;
+        }
+
+        .kpi-card p {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 5px 0 0 0;
+        }
+
+        /* Estilos condicional de KPI */
+        .kpi-result-FAVORAVEL { border-left-color: var(--color-success); }
+        .kpi-result-CONTRARIO { border-left-color: var(--color-failure); }
+        .kpi-result-ANALISE { border-left-color: var(--color-analysis); }
+        .kpi-result-N/D { border-left-color: #9ca3af; }
+
+        .charts-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .chart-card {
+            max-height: 300px;
+            background-color: var(--color-white);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--color-white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+        }
+
+        .data-table th, .data-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid var(--color-border);
+            font-size: 14px;
+        }
+
+        .data-table th {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        .data-table tr:hover {
+            background-color: #f9fafb;
+        }
+        
+        /* Estilos de responsividade */
+        @media (max-width: 1024px) {
+            .charts-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    

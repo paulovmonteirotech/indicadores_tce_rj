@@ -1,0 +1,92 @@
+AngrA Dos REis: 0,724
+ApEriBE: 0,692
+ArAruAmA: 0,718
+ArEAl: 0,684
+ArmACAo Dos Búzios: 0,728
+ArrAiAl Do CABo: 0,733
+BArrA Do PirAI: 0,733
+BArrA MAnsA: 0,729
+BElforD Roxo: 0,684
+Bom JArDim: 0,66
+Bom JEsus Do ItABApoAnA: 0,732
+CABo Frio: 0,735
+CAChoEirAs DE MACACu: 0,7
+CAmBuCi: 0,691
+CAmpos Dos GoytACAzEs: 0,716
+CAntAgAlo: 0,709
+CArApEBus: 0,713
+CArDoso MorEirA: 0,648
+CArmo: 0,696
+CAsimiro DE ABrEu: 0,726
+ComEnDADor LEvy GAspAriAn: 0,685
+ConCEiCAo DE MACABu: 0,712
+CorDEiro: 0,729
+DuAs BArrAs: 0,659
+DuquE DE CAxiAs: 0,711
+EngEnhEiro PAulo DE Frontin: 0,722
+GuApimirim: 0,698
+IguABA GrAnDE: 0,761
+ItABorAI: 0,693
+ItAguAI: 0,715
+ItAlvA: 0,688
+ItAoCArA: 0,713
+ItApErunA: 0,73
+ItAtiAiA: 0,737
+JApEri: 0,659
+LAjE Do MuriAE: 0,668
+MACAE: 0,764
+MACuCo: 0,703
+MAgE: 0,709
+MAngArAtiBA: 0,753
+MAriCA: 0,765
+MEnDEs: 0,736
+MEsquitA: 0,737
+MiguEl PErEirA: 0,745
+MirACEmA: 0,713
+NAtiviDADE: 0,73
+NilOpolis: 0,753
+NitErOi: 0,837
+NovA FriBurgo: 0,745
+NovA IguACu: 0,713
+PArACAmBi: 0,72
+PArAIBA Do Sul: 0,702
+PArAty: 0,693
+PAty Do AlfErEs: 0,671
+PEtrOpolis: 0,745
+PinhEirAl: 0,715
+PirAI: 0,708
+PorCiúnCulA: 0,697
+Porto REAl: 0,713
+QuAtis: 0,69
+QuEimADos: 0,68
+QuissAmA: 0,704
+REsEnDE: 0,768
+Rio Bonito: 0,71
+Rio ClAro: 0,683
+Rio DAs FlorEs: 0,68
+Rio DAs OstrAs: 0,773
+Rio DE JAnEiro: 0,799
+SAntA MAriA MADAlEnA: 0,668
+SAnto AntOnio DE PADuA: 0,718
+SAo FiDElis: 0,691
+SAo FrAnCisCo DE ItABApoAnA: 0,639
+SAo GonCAlo: 0,739
+SAo JoAo DA BArrA: 0,671
+SAo JoAo DE MEriti: 0,719
+SAo JosE DE UBA: 0,652
+SAo JosE Do VAlE Do Rio PrEto: 0,66
+SAo PEDro DA AlDEiA: 0,712
+SAo SEBAstiAo Do Alto: 0,646
+SApuCAiA: 0,675
+SAquArEmA: 0,709
+SEropEDiCA: 0,713
+SilvA JArDim: 0,654
+SumiDouro: 0,611
+TAnguA: 0,654
+TErEsOpolis: 0,73
+TrAjAno DE MorAEs: 0,667
+TrEs Rios: 0,725
+VAlEnCA: 0,738
+VArrE-SAi: 0,659
+VAssourAs: 0,714
+VoltA REDonDA: 0,771

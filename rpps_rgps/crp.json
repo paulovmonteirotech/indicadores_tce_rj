@@ -1,0 +1,754 @@
+[
+  {
+    "ENTE": "Angra dos Reis",
+    "NR CRP": "985801-246021",
+    "DATA DE VALIDADE": "31/01/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "AperibE",
+    "NR CRP": "982919-244589",
+    "DATA DE VALIDADE": "13/12/2025",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Araruama",
+    "NR CRP": "985803-243630",
+    "DATA DE VALIDADE": "15/11/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Areal",
+    "NR CRP": "982925-167136",
+    "DATA DE VALIDADE": "21/01/2019",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "ArmaCAo dos BUzios",
+    "NR CRP": "980770-243529",
+    "DATA DE VALIDADE": "05/11/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Arraial do Cabo",
+    "NR CRP": "985927-245606",
+    "DATA DE VALIDADE": "17/01/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Barra do PiraI",
+    "NR CRP": "985805-247856",
+    "DATA DE VALIDADE": "02/04/2026",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Barra Mansa",
+    "NR CRP": "985807-244151",
+    "DATA DE VALIDADE": "28/11/2025",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Belford Roxo",
+    "NR CRP": "982909-99748",
+    "DATA DE VALIDADE": "25/03/2012",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Bom Jardim",
+    "NR CRP": "985809-244825",
+    "DATA DE VALIDADE": "23/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Bom Jesus do Itabapoana",
+    "NR CRP": "985811-243768",
+    "DATA DE VALIDADE": "16/11/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RGPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Cabo Frio",
+    "NR CRP": "985813-241950",
+    "DATA DE VALIDADE": "15/09/2025",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Cachoeiras de Macacu",
+    "NR CRP": "985815-247357",
+    "DATA DE VALIDADE": "19/03/2026",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Cambuci",
+    "NR CRP": "985817-246422",
+    "DATA DE VALIDADE": "21/02/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Campos dos Goytacazes",
+    "NR CRP": "985819-244349",
+    "DATA DE VALIDADE": "06/12/2025",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Campos dos Goytacazes",
+    "NR CRP": "985819-244349",
+    "DATA DE VALIDADE": "06/12/2025",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Cantagalo",
+    "NR CRP": "985821-246454",
+    "DATA DE VALIDADE": "24/02/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Carapebus",
+    "NR CRP": "980772-167992",
+    "DATA DE VALIDADE": "24/02/2019",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Cardoso Moreira",
+    "NR CRP": "982915-244362",
+    "DATA DE VALIDADE": "07/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Carmo",
+    "NR CRP": "985823-244805",
+    "DATA DE VALIDADE": "21/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Casimiro de Abreu",
+    "NR CRP": "985825-248867",
+    "DATA DE VALIDADE": "11/05/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Comendador Levy Gasparian",
+    "NR CRP": "982927-243673",
+    "DATA DE VALIDADE": "16/11/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "ConceiCAo de Macabu",
+    "NR CRP": "985827-245419",
+    "DATA DE VALIDADE": "13/01/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Cordeiro",
+    "NR CRP": "985829-244793",
+    "DATA DE VALIDADE": "20/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Duas Barras",
+    "NR CRP": "985831-244617",
+    "DATA DE VALIDADE": "14/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Duque de Caxias",
+    "NR CRP": "985833-248052",
+    "DATA DE VALIDADE": "11/04/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Engenheiro Paulo de Frontin",
+    "NR CRP": "985835-246576",
+    "DATA DE VALIDADE": "28/02/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RGPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Governo do Estado do Rio de Janeiro",
+    "NR CRP": "953001-242556",
+    "DATA DE VALIDADE": "05/10/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Guapimirim",
+    "NR CRP": "982907-245438",
+    "DATA DE VALIDADE": "16/01/2026",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS em extincao",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Iguaba Grande",
+    "NR CRP": "980774-47771",
+    "DATA DE VALIDADE": "14/11/2007",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "ItaboraI",
+    "NR CRP": "985837-247725",
+    "DATA DE VALIDADE": "28/03/2026",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "ItaguaI",
+    "NR CRP": "985839-244940",
+    "DATA DE VALIDADE": "31/12/2025",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Italva",
+    "NR CRP": "985929-148284",
+    "DATA DE VALIDADE": "02/05/2017",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Itaocara",
+    "NR CRP": "985841-88200",
+    "DATA DE VALIDADE": "24/01/2011",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Itaperuna",
+    "NR CRP": "985843-124648",
+    "DATA DE VALIDADE": "24/01/2015",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Itatiaia",
+    "NR CRP": "986003-244023",
+    "DATA DE VALIDADE": "25/11/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Japeri",
+    "NR CRP": "982913-245091",
+    "DATA DE VALIDADE": "04/01/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Laje do MuriaE",
+    "NR CRP": "985845-244125",
+    "DATA DE VALIDADE": "27/11/2025",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "MacaE",
+    "NR CRP": "985847-244861",
+    "DATA DE VALIDADE": "25/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Macuco",
+    "NR CRP": "980776-245959",
+    "DATA DE VALIDADE": "30/01/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RGPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "MagE",
+    "NR CRP": "985849-248540",
+    "DATA DE VALIDADE": "26/04/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Mangaratiba",
+    "NR CRP": "985851-247447",
+    "DATA DE VALIDADE": "19/03/2026",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "MaricA",
+    "NR CRP": "985853-245127",
+    "DATA DE VALIDADE": "08/01/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Mendes",
+    "NR CRP": "985855-244881",
+    "DATA DE VALIDADE": "27/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Mesquita",
+    "NR CRP": "981116-241953",
+    "DATA DE VALIDADE": "15/09/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Miguel Pereira",
+    "NR CRP": "985857-244195",
+    "DATA DE VALIDADE": "04/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Miracema",
+    "NR CRP": "985859-246130",
+    "DATA DE VALIDADE": "03/02/2026",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Natividade",
+    "NR CRP": "985861-244635",
+    "DATA DE VALIDADE": "15/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "NilOpolis",
+    "NR CRP": "985863-244673",
+    "DATA DE VALIDADE": "18/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "NiterOi",
+    "NR CRP": "985865-244196",
+    "DATA DE VALIDADE": "04/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Nova Friburgo",
+    "NR CRP": "985867-244137",
+    "DATA DE VALIDADE": "27/11/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Nova IguaCu",
+    "NR CRP": "985869-245797",
+    "DATA DE VALIDADE": "25/01/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Paracambi",
+    "NR CRP": "985871-246907",
+    "DATA DE VALIDADE": "02/03/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RGPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "ParaIba do Sul",
+    "NR CRP": "985873-246273",
+    "DATA DE VALIDADE": "10/02/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Parati",
+    "NR CRP": "985875-244051",
+    "DATA DE VALIDADE": "25/11/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RGPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Paty do Alferes",
+    "NR CRP": "986005-248607",
+    "DATA DE VALIDADE": "01/05/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "PetrOpolis",
+    "NR CRP": "985877-233862",
+    "DATA DE VALIDADE": "18/12/2024",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Pinheiral",
+    "NR CRP": "980778-245041",
+    "DATA DE VALIDADE": "02/01/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "PiraI",
+    "NR CRP": "985879-244632",
+    "DATA DE VALIDADE": "15/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "PorciUncula",
+    "NR CRP": "985881-248012",
+    "DATA DE VALIDADE": "06/04/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Porto Real",
+    "NR CRP": "980780-245460",
+    "DATA DE VALIDADE": "16/01/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RGPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Quatis",
+    "NR CRP": "982923-248056",
+    "DATA DE VALIDADE": "11/04/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Queimados",
+    "NR CRP": "982911-234241",
+    "DATA DE VALIDADE": "31/12/2024",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "QuissamA",
+    "NR CRP": "986007-248128",
+    "DATA DE VALIDADE": "16/04/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Resende",
+    "NR CRP": "985883-244880",
+    "DATA DE VALIDADE": "27/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Rio Bonito",
+    "NR CRP": "985885-245812",
+    "DATA DE VALIDADE": "25/01/2026",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Rio Claro",
+    "NR CRP": "985887-226937",
+    "DATA DE VALIDADE": "26/05/2024",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Rio das Flores",
+    "NR CRP": "985889-246899",
+    "DATA DE VALIDADE": "02/03/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RGPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Rio das Ostras",
+    "NR CRP": "982921-248531",
+    "DATA DE VALIDADE": "25/04/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Rio de Janeiro",
+    "NR CRP": "986001-247835",
+    "DATA DE VALIDADE": "01/04/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Santa Maria Madalena",
+    "NR CRP": "985891-247103",
+    "DATA DE VALIDADE": "05/03/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RGPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Santo AntOnio de PAdua",
+    "NR CRP": "985893-248787",
+    "DATA DE VALIDADE": "04/05/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "SAo FidElis",
+    "NR CRP": "985895-247737",
+    "DATA DE VALIDADE": "28/03/2026",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "SAo Francisco de Itabapoana",
+    "NR CRP": "980782-247118",
+    "DATA DE VALIDADE": "05/03/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RGPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "SAo GonCalo",
+    "NR CRP": "985897-245520",
+    "DATA DE VALIDADE": "16/01/2026",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "SAo JoAo da Barra",
+    "NR CRP": "985899-244194",
+    "DATA DE VALIDADE": "03/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "SAo JoAo de Meriti",
+    "NR CRP": "985901-173895",
+    "DATA DE VALIDADE": "24/09/2019",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "SAo JosE de UbA",
+    "NR CRP": "980784-243523",
+    "DATA DE VALIDADE": "04/11/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "SAo JosE do Vale do Rio Preto",
+    "NR CRP": "986009-247030",
+    "DATA DE VALIDADE": "02/03/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RGPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "SAo Pedro da Aldeia",
+    "NR CRP": "985903-247061",
+    "DATA DE VALIDADE": "03/03/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "SAo SebastiAo do Alto",
+    "NR CRP": "985905-133815",
+    "DATA DE VALIDADE": "16/01/2016",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Sapucaia",
+    "NR CRP": "985907-245612",
+    "DATA DE VALIDADE": "18/01/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Saquarema",
+    "NR CRP": "985909-244680",
+    "DATA DE VALIDADE": "19/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "SeropEdica",
+    "NR CRP": "980786-248541",
+    "DATA DE VALIDADE": "26/04/2026",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Silva Jardim",
+    "NR CRP": "985911-247308",
+    "DATA DE VALIDADE": "16/03/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Sumidouro",
+    "NR CRP": "985913-239222",
+    "DATA DE VALIDADE": "16/06/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "TanguA",
+    "NR CRP": "980788-246291",
+    "DATA DE VALIDADE": "14/02/2026",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RGPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "TeresOpolis",
+    "NR CRP": "985915-246377",
+    "DATA DE VALIDADE": "19/02/2026",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "Trajano de Moraes",
+    "NR CRP": "985917-248065",
+    "DATA DE VALIDADE": "13/04/2026",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "TrEs Rios",
+    "NR CRP": "985919-244734",
+    "DATA DE VALIDADE": "20/12/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RGPS",
+    "SITUACAO DO CRP": "VALIDO"
+  },
+  {
+    "ENTE": "ValenCa",
+    "NR CRP": "985921-239565",
+    "DATA DE VALIDADE": "29/06/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Varre-Sai",
+    "NR CRP": "982917-244086",
+    "DATA DE VALIDADE": "25/11/2025",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Vassouras",
+    "NR CRP": "985923-208174",
+    "DATA DE VALIDADE": "21/09/2022",
+    "CRP JUDICIAL": "NAO",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VENCIDO"
+  },
+  {
+    "ENTE": "Volta Redonda",
+    "NR CRP": "985925-248823",
+    "DATA DE VALIDADE": "06/05/2026",
+    "CRP JUDICIAL": "SIM",
+    "TIPO DE REGIME": "RPPS",
+    "SITUACAO DO CRP": "VALIDO"
+  }
+]

@@ -1,0 +1,4080 @@
+
+[
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.69,
+    "IndicadorEducacaoApurado": 22.02,
+    "DespesaEducacaoApurado": 212341599.79
+  },
+  {
+    "Ente": "APERIBE",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.35,
+    "IndicadorEducacaoApurado": 23.81,
+    "DespesaEducacaoApurado": 9441542.59
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.08,
+    "IndicadorEducacaoApurado": 32.79,
+    "DespesaEducacaoApurado": 80456651.98
+  },
+  {
+    "Ente": "AREAL",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.51,
+    "IndicadorEducacaoApurado": 22.74,
+    "DespesaEducacaoApurado": 11949463.86
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.01,
+    "IndicadorEducacaoApurado": 24.39,
+    "DespesaEducacaoApurado": 41263002.85
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.61,
+    "IndicadorEducacaoApurado": 27.53,
+    "DespesaEducacaoApurado": 28918011.88
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.24,
+    "IndicadorEducacaoApurado": 32.96,
+    "DespesaEducacaoApurado": 44075135.84
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.43,
+    "IndicadorEducacaoApurado": 23.3,
+    "DespesaEducacaoApurado": 63184370.26
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.78,
+    "IndicadorEducacaoApurado": 25.37,
+    "DespesaEducacaoApurado": 93601373.07
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.15,
+    "IndicadorEducacaoApurado": 28.85,
+    "DespesaEducacaoApurado": 19980647.03
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.64,
+    "IndicadorEducacaoApurado": 27.7,
+    "DespesaEducacaoApurado": 20934376.22
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.85,
+    "IndicadorEducacaoApurado": 24.8,
+    "DespesaEducacaoApurado": 106177951.01
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 35.81,
+    "IndicadorEducacaoApurado": 34.91,
+    "DespesaEducacaoApurado": 40322973.76
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.32,
+    "IndicadorEducacaoApurado": 25.33,
+    "DespesaEducacaoApurado": 12351471.96
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.07,
+    "IndicadorEducacaoApurado": 16.64,
+    "DespesaEducacaoApurado": 139846740.18
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.84,
+    "IndicadorEducacaoApurado": 25.67,
+    "DespesaEducacaoApurado": 18884284.74
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.38,
+    "IndicadorEducacaoApurado": 26.7,
+    "DespesaEducacaoApurado": 17765309.97
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.4,
+    "IndicadorEducacaoApurado": 27.43,
+    "DespesaEducacaoApurado": 12942699.86
+  },
+  {
+    "Ente": "CARMO",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.01,
+    "IndicadorEducacaoApurado": 23.56,
+    "DespesaEducacaoApurado": 14642801.7
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.8,
+    "IndicadorEducacaoApurado": 45.09,
+    "DespesaEducacaoApurado": 45062364.13
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.73,
+    "IndicadorEducacaoApurado": 28.43,
+    "DespesaEducacaoApurado": 12093828.39
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.86,
+    "IndicadorEducacaoApurado": 26.87,
+    "DespesaEducacaoApurado": 15463879.87
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.59,
+    "IndicadorEducacaoApurado": 31.88,
+    "DespesaEducacaoApurado": 18292250.68
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.9,
+    "IndicadorEducacaoApurado": 28.97,
+    "DespesaEducacaoApurado": 13220383.76
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.25,
+    "IndicadorEducacaoApurado": 26.55,
+    "DespesaEducacaoApurado": 542582671.71
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.24,
+    "IndicadorEducacaoApurado": 30.67,
+    "DespesaEducacaoApurado": 14843292.5
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.78,
+    "IndicadorEducacaoApurado": 25.47,
+    "DespesaEducacaoApurado": 27253945.44
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.01,
+    "IndicadorEducacaoApurado": 22.06,
+    "DespesaEducacaoApurado": 16375610.51
+  },
+  {
+    "Ente": "ITABORAI",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.65,
+    "IndicadorEducacaoApurado": 23.18,
+    "DespesaEducacaoApurado": 71965613.86
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.02,
+    "IndicadorEducacaoApurado": 20.91,
+    "DespesaEducacaoApurado": 89272134.91
+  },
+  {
+    "Ente": "ITALVA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26,
+    "IndicadorEducacaoApurado": 25.82,
+    "DespesaEducacaoApurado": 12003556.5
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.56,
+    "IndicadorEducacaoApurado": 24.88,
+    "DespesaEducacaoApurado": 13730555.67
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.23,
+    "IndicadorEducacaoApurado": 26,
+    "DespesaEducacaoApurado": 48103143.13
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.7,
+    "IndicadorEducacaoApurado": 25.02,
+    "DespesaEducacaoApurado": 58935845.92
+  },
+  {
+    "Ente": "JAPERI",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.74,
+    "IndicadorEducacaoApurado": 29.34,
+    "DespesaEducacaoApurado": 34205917.76
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.52,
+    "IndicadorEducacaoApurado": 31.17,
+    "DespesaEducacaoApurado": 10425599.96
+  },
+  {
+    "Ente": "MACAE",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.71,
+    "IndicadorEducacaoApurado": 22.45,
+    "DespesaEducacaoApurado": 308423712.21
+  },
+  {
+    "Ente": "MACUCO",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.4,
+    "IndicadorEducacaoApurado": 28.23,
+    "DespesaEducacaoApurado": 10894293.09
+  },
+  {
+    "Ente": "MAGE",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.79,
+    "IndicadorEducacaoApurado": 15.44,
+    "DespesaEducacaoApurado": 32567957.41
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.3,
+    "IndicadorEducacaoApurado": 24.1,
+    "DespesaEducacaoApurado": 58770385.26
+  },
+  {
+    "Ente": "MARICA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.85,
+    "IndicadorEducacaoApurado": 26.78,
+    "DespesaEducacaoApurado": 270066929.23
+  },
+  {
+    "Ente": "MENDES",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.76,
+    "IndicadorEducacaoApurado": 29.96,
+    "DespesaEducacaoApurado": 15601134.23
+  },
+  {
+    "Ente": "MESQUITA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.84,
+    "IndicadorEducacaoApurado": 25.91,
+    "DespesaEducacaoApurado": 47710901.02
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.15,
+    "IndicadorEducacaoApurado": 29.81,
+    "DespesaEducacaoApurado": 24662479.03
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.5,
+    "IndicadorEducacaoApurado": 25.95,
+    "DespesaEducacaoApurado": 17079260.66
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.77,
+    "IndicadorEducacaoApurado": 34.41,
+    "DespesaEducacaoApurado": 16803938.54
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.78,
+    "IndicadorEducacaoApurado": 25.72,
+    "DespesaEducacaoApurado": 50554997.97
+  },
+  {
+    "Ente": "NITEROI",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.8,
+    "IndicadorEducacaoApurado": 26.5,
+    "DespesaEducacaoApurado": 532838891.71
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.84,
+    "IndicadorEducacaoApurado": 28.95,
+    "DespesaEducacaoApurado": 100031902.5
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.16,
+    "IndicadorEducacaoApurado": 23.3,
+    "DespesaEducacaoApurado": 157535699.12
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.04,
+    "IndicadorEducacaoApurado": 26.37,
+    "DespesaEducacaoApurado": 24053590.47
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.71,
+    "IndicadorEducacaoApurado": 29.92,
+    "DespesaEducacaoApurado": 28570966.93
+  },
+  {
+    "Ente": "PARATY",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.11,
+    "IndicadorEducacaoApurado": 24.83,
+    "DespesaEducacaoApurado": 40593467.75
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.24,
+    "IndicadorEducacaoApurado": 27.9,
+    "DespesaEducacaoApurado": 20259811.61
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.91,
+    "IndicadorEducacaoApurado": 18.48,
+    "DespesaEducacaoApurado": 134852843
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.5,
+    "IndicadorEducacaoApurado": 22.62,
+    "DespesaEducacaoApurado": 13078871.87
+  },
+  {
+    "Ente": "PIRAI",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.28,
+    "IndicadorEducacaoApurado": 26.98,
+    "DespesaEducacaoApurado": 42557719.1
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.6,
+    "IndicadorEducacaoApurado": 25.54,
+    "DespesaEducacaoApurado": 13139209.26
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.3,
+    "IndicadorEducacaoApurado": 26.13,
+    "DespesaEducacaoApurado": 40580777.49
+  },
+  {
+    "Ente": "QUATIS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 107.96,
+    "IndicadorEducacaoApurado": 31.14,
+    "DespesaEducacaoApurado": 14355175.29
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.82,
+    "IndicadorEducacaoApurado": 26.99,
+    "DespesaEducacaoApurado": 53766648.45
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 37.94,
+    "IndicadorEducacaoApurado": 34.74,
+    "DespesaEducacaoApurado": 51907392.98
+  },
+  {
+    "Ente": "RESENDE",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.02,
+    "IndicadorEducacaoApurado": 28.1,
+    "DespesaEducacaoApurado": 137668701.05
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 37.39,
+    "IndicadorEducacaoApurado": 30.38,
+    "DespesaEducacaoApurado": 35711093.07
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.68,
+    "IndicadorEducacaoApurado": 22.31,
+    "DespesaEducacaoApurado": 17205970.1
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 36.22,
+    "IndicadorEducacaoApurado": 35.57,
+    "DespesaEducacaoApurado": 14618817.38
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.62,
+    "IndicadorEducacaoApurado": 18.81,
+    "DespesaEducacaoApurado": 75133693.37
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.09,
+    "IndicadorEducacaoApurado": 30.33,
+    "DespesaEducacaoApurado": 17885697.71
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.21,
+    "IndicadorEducacaoApurado": 25.47,
+    "DespesaEducacaoApurado": 23213765.21
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.69,
+    "IndicadorEducacaoApurado": 25.11,
+    "DespesaEducacaoApurado": 19594679.82
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.28,
+    "IndicadorEducacaoApurado": 28.33,
+    "DespesaEducacaoApurado": 26029723.58
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.72,
+    "IndicadorEducacaoApurado": 25.88,
+    "DespesaEducacaoApurado": 166903576.45
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.32,
+    "IndicadorEducacaoApurado": 23.46,
+    "DespesaEducacaoApurado": 66691361.01
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 13.7,
+    "IndicadorEducacaoApurado": 10.76,
+    "DespesaEducacaoApurado": 38335782.17
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.38,
+    "IndicadorEducacaoApurado": 26.18,
+    "DespesaEducacaoApurado": 9690837.94
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.3,
+    "IndicadorEducacaoApurado": 33.89,
+    "DespesaEducacaoApurado": 17065695.72
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.72,
+    "IndicadorEducacaoApurado": 22.37,
+    "DespesaEducacaoApurado": 35950764.96
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.82,
+    "IndicadorEducacaoApurado": 25.67,
+    "DespesaEducacaoApurado": 11732775.92
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.22,
+    "IndicadorEducacaoApurado": 24.5,
+    "DespesaEducacaoApurado": 18220025.88
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 36.22,
+    "IndicadorEducacaoApurado": 34.67,
+    "DespesaEducacaoApurado": 90950315.07
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 39.96,
+    "IndicadorEducacaoApurado": 39.64,
+    "DespesaEducacaoApurado": 86631579.93
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.07,
+    "IndicadorEducacaoApurado": 20.7,
+    "DespesaEducacaoApurado": 17237772.13
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.86,
+    "IndicadorEducacaoApurado": 25,
+    "DespesaEducacaoApurado": 14074786.24
+  },
+  {
+    "Ente": "TANGUA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.31,
+    "IndicadorEducacaoApurado": 18.5,
+    "DespesaEducacaoApurado": 12056000.22
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.53,
+    "IndicadorEducacaoApurado": 17.77,
+    "DespesaEducacaoApurado": 63232649.24
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.16,
+    "IndicadorEducacaoApurado": 31.25,
+    "DespesaEducacaoApurado": 15600847.55
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.86,
+    "IndicadorEducacaoApurado": 24.77,
+    "DespesaEducacaoApurado": 47261103.99
+  },
+  {
+    "Ente": "VALENCA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.16,
+    "IndicadorEducacaoApurado": 22.15,
+    "DespesaEducacaoApurado": 28657787.75
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.05,
+    "IndicadorEducacaoApurado": 28.55,
+    "DespesaEducacaoApurado": 11114560.11
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.69,
+    "IndicadorEducacaoApurado": 26.1,
+    "DespesaEducacaoApurado": 22463104.03
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Exercicio": 2021,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 4.68,
+    "IndicadorEducacaoApurado": 12.14,
+    "DespesaEducacaoApurado": 77987479.18
+  },
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.44,
+    "IndicadorEducacaoApurado": 26.54,
+    "DespesaEducacaoApurado": 348104569.28
+  },
+  {
+    "Ente": "APERIBE",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.32,
+    "IndicadorEducacaoApurado": 28.36,
+    "DespesaEducacaoApurado": 12129882.09
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.44,
+    "IndicadorEducacaoApurado": 28.01,
+    "DespesaEducacaoApurado": 75635633.87
+  },
+  {
+    "Ente": "AREAL",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.94,
+    "IndicadorEducacaoApurado": 30.59,
+    "DespesaEducacaoApurado": 17737709.76
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.95,
+    "IndicadorEducacaoApurado": 30.57,
+    "DespesaEducacaoApurado": 59297156.33
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.39,
+    "IndicadorEducacaoApurado": 35.05,
+    "DespesaEducacaoApurado": 43701569.67
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.57,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.12,
+    "IndicadorEducacaoApurado": 26.54,
+    "DespesaEducacaoApurado": 81358274.02
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 49.35,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.53,
+    "IndicadorEducacaoApurado": 32.36,
+    "DespesaEducacaoApurado": 24807713.55
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.74,
+    "IndicadorEducacaoApurado": 34.52,
+    "DespesaEducacaoApurado": 30657673.5
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.39,
+    "IndicadorEducacaoApurado": 27.02,
+    "DespesaEducacaoApurado": 129702549.38
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.8,
+    "IndicadorEducacaoApurado": 38.5,
+    "DespesaEducacaoApurado": 50427604.02
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.36,
+    "IndicadorEducacaoApurado": 31.13,
+    "DespesaEducacaoApurado": 16563039.59
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 37.77,
+    "IndicadorEducacaoApurado": 35.55,
+    "DespesaEducacaoApurado": 301274445.64
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.21,
+    "IndicadorEducacaoApurado": 28.29,
+    "DespesaEducacaoApurado": 22999005.28
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 36.52,
+    "IndicadorEducacaoApurado": 33.41,
+    "DespesaEducacaoApurado": 22219708.04
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.71,
+    "IndicadorEducacaoApurado": 36.17,
+    "DespesaEducacaoApurado": 18236456
+  },
+  {
+    "Ente": "CARMO",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.23,
+    "IndicadorEducacaoApurado": 32.5,
+    "DespesaEducacaoApurado": 21648478.32
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.89,
+    "IndicadorEducacaoApurado": 30.65,
+    "DespesaEducacaoApurado": 41664393.3
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.78,
+    "IndicadorEducacaoApurado": 25.52,
+    "DespesaEducacaoApurado": 11244574.46
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.48,
+    "IndicadorEducacaoApurado": 29.1,
+    "DespesaEducacaoApurado": 17956442.59
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.66,
+    "IndicadorEducacaoApurado": 29.75,
+    "DespesaEducacaoApurado": 19393844.8
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.19,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.22,
+    "IndicadorEducacaoApurado": 34.4,
+    "DespesaEducacaoApurado": 668525756.79
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.66,
+    "IndicadorEducacaoApurado": 35.08,
+    "DespesaEducacaoApurado": 43045087.91
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.21,
+    "IndicadorEducacaoApurado": 32.22,
+    "DespesaEducacaoApurado": 28918410.48
+  },
+  {
+    "Ente": "ITABORAI",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.28,
+    "IndicadorEducacaoApurado": 31.17,
+    "DespesaEducacaoApurado": 111201643.95
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.27,
+    "IndicadorEducacaoApurado": 28.33,
+    "DespesaEducacaoApurado": 140767623.73
+  },
+  {
+    "Ente": "ITALVA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.05,
+    "IndicadorEducacaoApurado": 26.93,
+    "DespesaEducacaoApurado": 13560772.52
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.48,
+    "IndicadorEducacaoApurado": 33.03,
+    "DespesaEducacaoApurado": 21114649.2
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.07,
+    "IndicadorEducacaoApurado": 29.4,
+    "DespesaEducacaoApurado": 60083044.4
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.34,
+    "IndicadorEducacaoApurado": 31.09,
+    "DespesaEducacaoApurado": 69542486.76
+  },
+  {
+    "Ente": "JAPERI",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.24,
+    "IndicadorEducacaoApurado": 49.26,
+    "DespesaEducacaoApurado": 64987219.91
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.78,
+    "IndicadorEducacaoApurado": 33.35,
+    "DespesaEducacaoApurado": 11787067.07
+  },
+  {
+    "Ente": "MACAE",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.24,
+    "IndicadorEducacaoApurado": 31.05,
+    "DespesaEducacaoApurado": 439388517.3
+  },
+  {
+    "Ente": "MACUCO",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.15,
+    "IndicadorEducacaoApurado": 30.98,
+    "DespesaEducacaoApurado": 12286266.39
+  },
+  {
+    "Ente": "MAGE",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.57,
+    "IndicadorEducacaoApurado": 30.46,
+    "DespesaEducacaoApurado": 78650616.66
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.16,
+    "IndicadorEducacaoApurado": 25.55,
+    "DespesaEducacaoApurado": 68535061.02
+  },
+  {
+    "Ente": "MARICA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.58,
+    "IndicadorEducacaoApurado": 28.7,
+    "DespesaEducacaoApurado": 311196180.8
+  },
+  {
+    "Ente": "MENDES",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.77,
+    "IndicadorEducacaoApurado": 30.8,
+    "DespesaEducacaoApurado": 17755848.68
+  },
+  {
+    "Ente": "MESQUITA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 47.31,
+    "IndicadorEducacaoApurado": 39.3,
+    "DespesaEducacaoApurado": 85195594.29
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.44,
+    "IndicadorEducacaoApurado": 28.22,
+    "DespesaEducacaoApurado": 23911538.47
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.09,
+    "IndicadorEducacaoApurado": 30.17,
+    "DespesaEducacaoApurado": 21062927.17
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.31,
+    "IndicadorEducacaoApurado": 31.16,
+    "DespesaEducacaoApurado": 16319459
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.35,
+    "IndicadorEducacaoApurado": 29.16,
+    "DespesaEducacaoApurado": 65007239.43
+  },
+  {
+    "Ente": "NITEROI",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.37,
+    "IndicadorEducacaoApurado": 29.19,
+    "DespesaEducacaoApurado": 612800697.04
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.56,
+    "IndicadorEducacaoApurado": 28.49,
+    "DespesaEducacaoApurado": 113089550.87
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.74,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.81,
+    "IndicadorEducacaoApurado": 28.66,
+    "DespesaEducacaoApurado": 29415258.03
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.31,
+    "IndicadorEducacaoApurado": 32.38,
+    "DespesaEducacaoApurado": 35004869.74
+  },
+  {
+    "Ente": "PARATY",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.51,
+    "IndicadorEducacaoApurado": 28.25,
+    "DespesaEducacaoApurado": 50020645.39
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.19,
+    "IndicadorEducacaoApurado": 29.89,
+    "DespesaEducacaoApurado": 22468652.78
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.24,
+    "IndicadorEducacaoApurado": 28.25,
+    "DespesaEducacaoApurado": 231970341.62
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.71,
+    "IndicadorEducacaoApurado": 28.55,
+    "DespesaEducacaoApurado": 18192485.05
+  },
+  {
+    "Ente": "PIRAI",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.29,
+    "IndicadorEducacaoApurado": 30.39,
+    "DespesaEducacaoApurado": 51602541.47
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.41,
+    "IndicadorEducacaoApurado": 27.25,
+    "DespesaEducacaoApurado": 15549736.65
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.27,
+    "IndicadorEducacaoApurado": 27.72,
+    "DespesaEducacaoApurado": 38596105.67
+  },
+  {
+    "Ente": "QUATIS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 44.61,
+    "IndicadorEducacaoApurado": 43.76,
+    "DespesaEducacaoApurado": 21936220.67
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.36,
+    "IndicadorEducacaoApurado": 33.31,
+    "DespesaEducacaoApurado": 73777212.95
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.09,
+    "IndicadorEducacaoApurado": 33.17,
+    "DespesaEducacaoApurado": 50773765.58
+  },
+  {
+    "Ente": "RESENDE",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.4,
+    "IndicadorEducacaoApurado": 35.36,
+    "DespesaEducacaoApurado": 176296022.43
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 40.24,
+    "IndicadorEducacaoApurado": 31.87,
+    "DespesaEducacaoApurado": 42538577.45
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.63,
+    "IndicadorEducacaoApurado": 25.64,
+    "DespesaEducacaoApurado": 22131761.33
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 42.74,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.6,
+    "IndicadorEducacaoApurado": 25.62,
+    "DespesaEducacaoApurado": 112256384.67
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.14,
+    "IndicadorEducacaoApurado": 27.58,
+    "DespesaEducacaoApurado": 16493277.08
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.56,
+    "IndicadorEducacaoApurado": 28.32,
+    "DespesaEducacaoApurado": 28678474.81
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.63,
+    "IndicadorEducacaoApurado": 32.64,
+    "DespesaEducacaoApurado": 28132065.62
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.06,
+    "IndicadorEducacaoApurado": 35.16,
+    "DespesaEducacaoApurado": 34365535.9
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.34,
+    "IndicadorEducacaoApurado": 27.91,
+    "DespesaEducacaoApurado": 201386880.57
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.03,
+    "IndicadorEducacaoApurado": 29.03,
+    "DespesaEducacaoApurado": 83131984.17
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.2,
+    "IndicadorEducacaoApurado": 18.84,
+    "DespesaEducacaoApurado": 74923511.72
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.78,
+    "IndicadorEducacaoApurado": 32.6,
+    "DespesaEducacaoApurado": 12424726.47
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.32,
+    "IndicadorEducacaoApurado": 32.4,
+    "DespesaEducacaoApurado": 21440809.27
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.89,
+    "IndicadorEducacaoApurado": 31.71,
+    "DespesaEducacaoApurado": 57876528.71
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.42,
+    "IndicadorEducacaoApurado": 28.2,
+    "DespesaEducacaoApurado": 22477402.72
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.67,
+    "IndicadorEducacaoApurado": 31.38,
+    "DespesaEducacaoApurado": 128677754.83
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 40.22,
+    "IndicadorEducacaoApurado": 33.53,
+    "DespesaEducacaoApurado": 69693443.62
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.94,
+    "IndicadorEducacaoApurado": 27.21,
+    "DespesaEducacaoApurado": 24584784.66
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.83,
+    "IndicadorEducacaoApurado": 29.88,
+    "DespesaEducacaoApurado": 18260324.63
+  },
+  {
+    "Ente": "TANGUA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.64,
+    "IndicadorEducacaoApurado": 37,
+    "DespesaEducacaoApurado": 27691712.05
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.86,
+    "IndicadorEducacaoApurado": 25.16,
+    "DespesaEducacaoApurado": 98202385.12
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.33,
+    "IndicadorEducacaoApurado": 33.18,
+    "DespesaEducacaoApurado": 18187546.73
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.15,
+    "IndicadorEducacaoApurado": 25.6,
+    "DespesaEducacaoApurado": 54111114.28
+  },
+  {
+    "Ente": "VALENCA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.64,
+    "IndicadorEducacaoApurado": 28.2,
+    "DespesaEducacaoApurado": 41068331.33
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.97,
+    "IndicadorEducacaoApurado": 33.66,
+    "DespesaEducacaoApurado": 14224324.23
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.9,
+    "IndicadorEducacaoApurado": 25.25,
+    "DespesaEducacaoApurado": 24011496.09
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Exercicio": 2022,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 8.91,
+    "IndicadorEducacaoApurado": 11.96,
+    "DespesaEducacaoApurado": 84241951.28
+  },
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.7,
+    "IndicadorEducacaoApurado": 28.84,
+    "DespesaEducacaoApurado": 403589559.69
+  },
+  {
+    "Ente": "APERIBE",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 14,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30,
+    "IndicadorEducacaoApurado": 29.38,
+    "DespesaEducacaoApurado": 84942862.62
+  },
+  {
+    "Ente": "AREAL",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.6,
+    "IndicadorEducacaoApurado": 25.52,
+    "DespesaEducacaoApurado": 16198217.25
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.3,
+    "IndicadorEducacaoApurado": 29.02,
+    "DespesaEducacaoApurado": 61782753.52
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.7,
+    "IndicadorEducacaoApurado": 28.91,
+    "DespesaEducacaoApurado": 39626461.63
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.2,
+    "IndicadorEducacaoApurado": 27.1,
+    "DespesaEducacaoApurado": 93969132.49
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 35.2,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29,
+    "IndicadorEducacaoApurado": 27.58,
+    "DespesaEducacaoApurado": 22470426.15
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.6,
+    "IndicadorEducacaoApurado": 30.99,
+    "DespesaEducacaoApurado": 30269248.92
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.9,
+    "IndicadorEducacaoApurado": 25.54,
+    "DespesaEducacaoApurado": 127485933.92
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.2,
+    "IndicadorEducacaoApurado": 29.16,
+    "DespesaEducacaoApurado": 41466957.55
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 35.5,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.7,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.4,
+    "IndicadorEducacaoApurado": 26.46,
+    "DespesaEducacaoApurado": 22156063.19
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 36.4,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29,
+    "IndicadorEducacaoApurado": 26.89,
+    "DespesaEducacaoApurado": 13844855.32
+  },
+  {
+    "Ente": "CARMO",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.6,
+    "IndicadorEducacaoApurado": 28.94,
+    "DespesaEducacaoApurado": 19271465.74
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.9,
+    "IndicadorEducacaoApurado": 30.01,
+    "DespesaEducacaoApurado": 43038695.79
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.3,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30,
+    "IndicadorEducacaoApurado": 32.53,
+    "DespesaEducacaoApurado": 21514004.07
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.8,
+    "IndicadorEducacaoApurado": 30.01,
+    "DespesaEducacaoApurado": 21244137.07
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.4,
+    "IndicadorEducacaoApurado": 28.43,
+    "DespesaEducacaoApurado": 13855041.98
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.9,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.4,
+    "IndicadorEducacaoApurado": 29.14,
+    "DespesaEducacaoApurado": 16233606.04
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.9,
+    "IndicadorEducacaoApurado": 31.07,
+    "DespesaEducacaoApurado": 42470971.37
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.8,
+    "IndicadorEducacaoApurado": 26.61,
+    "DespesaEducacaoApurado": 26351142.28
+  },
+  {
+    "Ente": "ITABORAI",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.1,
+    "IndicadorEducacaoApurado": 27.16,
+    "DespesaEducacaoApurado": 100400369.23
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.4,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ITALVA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.2,
+    "IndicadorEducacaoApurado": 25.47,
+    "DespesaEducacaoApurado": 13432433.95
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 37.7,
+    "IndicadorEducacaoApurado": 24.59,
+    "DespesaEducacaoApurado": 15979162.52
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.4,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33,
+    "IndicadorEducacaoApurado": 30.88,
+    "DespesaEducacaoApurado": 76198009.65
+  },
+  {
+    "Ente": "JAPERI",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 39.6,
+    "IndicadorEducacaoApurado": 34.11,
+    "DespesaEducacaoApurado": 46846913.87
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 11.2,
+    "IndicadorEducacaoApurado": 34.5,
+    "DespesaEducacaoApurado": 12889899.81
+  },
+  {
+    "Ente": "MACAE",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.6,
+    "IndicadorEducacaoApurado": 30.5,
+    "DespesaEducacaoApurado": 492912924.14
+  },
+  {
+    "Ente": "MACUCO",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28,
+    "IndicadorEducacaoApurado": 27.59,
+    "DespesaEducacaoApurado": 11561281.1
+  },
+  {
+    "Ente": "MAGE",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 37.7,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.7,
+    "IndicadorEducacaoApurado": 25.67,
+    "DespesaEducacaoApurado": 67593060.22
+  },
+  {
+    "Ente": "MARICA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.3,
+    "IndicadorEducacaoApurado": 26.47,
+    "DespesaEducacaoApurado": 343934971.7
+  },
+  {
+    "Ente": "MENDES",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.1,
+    "IndicadorEducacaoApurado": 30.43,
+    "DespesaEducacaoApurado": 18768337.84
+  },
+  {
+    "Ente": "MESQUITA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.5,
+    "IndicadorEducacaoApurado": 31.69,
+    "DespesaEducacaoApurado": 74736302.36
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.8,
+    "IndicadorEducacaoApurado": 28.65,
+    "DespesaEducacaoApurado": 26154167.61
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.6,
+    "IndicadorEducacaoApurado": 24.89,
+    "DespesaEducacaoApurado": 18058867.71
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.8,
+    "IndicadorEducacaoApurado": 31.08,
+    "DespesaEducacaoApurado": 17080809.23
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.6,
+    "IndicadorEducacaoApurado": 26.99,
+    "DespesaEducacaoApurado": 62281215.07
+  },
+  {
+    "Ente": "NITEROI",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.5,
+    "IndicadorEducacaoApurado": 28.42,
+    "DespesaEducacaoApurado": 654183857.69
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.6,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.7,
+    "IndicadorEducacaoApurado": 25.19,
+    "DespesaEducacaoApurado": 203805823.6
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.3,
+    "IndicadorEducacaoApurado": 26.34,
+    "DespesaEducacaoApurado": 26922112.44
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34,
+    "IndicadorEducacaoApurado": 29.67,
+    "DespesaEducacaoApurado": 34238243.45
+  },
+  {
+    "Ente": "PARATY",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.1,
+    "IndicadorEducacaoApurado": 29.35,
+    "DespesaEducacaoApurado": 54779111.93
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.3,
+    "IndicadorEducacaoApurado": 27.29,
+    "DespesaEducacaoApurado": 21994764.84
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.5,
+    "IndicadorEducacaoApurado": 31.29,
+    "DespesaEducacaoApurado": 352456813.44
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.4,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PIRAI",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.4,
+    "IndicadorEducacaoApurado": 32.93,
+    "DespesaEducacaoApurado": 55748398.13
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.7,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.6,
+    "IndicadorEducacaoApurado": 26.14,
+    "DespesaEducacaoApurado": 40890374.61
+  },
+  {
+    "Ente": "QUATIS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.8,
+    "IndicadorEducacaoApurado": 39.01,
+    "DespesaEducacaoApurado": 22127050.28
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.9,
+    "IndicadorEducacaoApurado": 25.73,
+    "DespesaEducacaoApurado": 59954138.53
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 13.8,
+    "IndicadorEducacaoApurado": 27.95,
+    "DespesaEducacaoApurado": 47676521.05
+  },
+  {
+    "Ente": "RESENDE",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.5,
+    "IndicadorEducacaoApurado": 33.76,
+    "DespesaEducacaoApurado": 180714994.8
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.7,
+    "IndicadorEducacaoApurado": 25.96,
+    "DespesaEducacaoApurado": 39295330.47
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.6,
+    "IndicadorEducacaoApurado": 25.69,
+    "DespesaEducacaoApurado": 22098456.07
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 37.3,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.2,
+    "IndicadorEducacaoApurado": 25.39,
+    "DespesaEducacaoApurado": 124820510.89
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.4,
+    "IndicadorEducacaoApurado": 31.95,
+    "DespesaEducacaoApurado": 20461824.18
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.4,
+    "IndicadorEducacaoApurado": 25.37,
+    "DespesaEducacaoApurado": 26611905.66
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.2,
+    "IndicadorEducacaoApurado": 33.62,
+    "DespesaEducacaoApurado": 30434215.87
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.4,
+    "IndicadorEducacaoApurado": 25.42,
+    "DespesaEducacaoApurado": 26024079.99
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.7,
+    "IndicadorEducacaoApurado": 29.08,
+    "DespesaEducacaoApurado": 230515539.09
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.4,
+    "IndicadorEducacaoApurado": 29.44,
+    "DespesaEducacaoApurado": 100148115.94
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20,
+    "IndicadorEducacaoApurado": 10.71,
+    "DespesaEducacaoApurado": 43627126.69
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.1,
+    "IndicadorEducacaoApurado": 33.48,
+    "DespesaEducacaoApurado": 13411292.33
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.5,
+    "IndicadorEducacaoApurado": 29.42,
+    "DespesaEducacaoApurado": 20782658.95
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 37.4,
+    "IndicadorEducacaoApurado": 28.71,
+    "DespesaEducacaoApurado": 55837380.16
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25,
+    "IndicadorEducacaoApurado": 25.59,
+    "DespesaEducacaoApurado": 11881431.32
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.1,
+    "IndicadorEducacaoApurado": 29.27,
+    "DespesaEducacaoApurado": 24689350.84
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.9,
+    "IndicadorEducacaoApurado": 34.12,
+    "DespesaEducacaoApurado": 179381970.9
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.5,
+    "IndicadorEducacaoApurado": 25.63,
+    "DespesaEducacaoApurado": 51121900.32
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.2,
+    "IndicadorEducacaoApurado": 27.46,
+    "DespesaEducacaoApurado": 27601329.55
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.8,
+    "IndicadorEducacaoApurado": 32.63,
+    "DespesaEducacaoApurado": 20790524.65
+  },
+  {
+    "Ente": "TANGUA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.5,
+    "IndicadorEducacaoApurado": 25.67,
+    "DespesaEducacaoApurado": 19512829.55
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.3,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32,
+    "IndicadorEducacaoApurado": 32.07,
+    "DespesaEducacaoApurado": 18370626.35
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.1,
+    "IndicadorEducacaoApurado": 25.94,
+    "DespesaEducacaoApurado": 57843547.78
+  },
+  {
+    "Ente": "VALENCA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.9,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30,
+    "IndicadorEducacaoApurado": 29.59,
+    "DespesaEducacaoApurado": 13275814.81
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.3,
+    "IndicadorEducacaoApurado": 26.6,
+    "DespesaEducacaoApurado": 26603831.02
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Exercicio": 2023,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 14.5,
+    "IndicadorEducacaoApurado": 13.08,
+    "DespesaEducacaoApurado": 114878268.25
+  },
+  {
+    "Ente": "TANGUA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.35,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.32,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 36.63,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.18,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.47,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.77,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.75,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.21,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 35.82,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.36,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.37,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.98,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PIRAI",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.35,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.82,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.4,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.15,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "JAPERI",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.93,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.39,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.17,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "NITEROI",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.83,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.39,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.73,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.59,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.3,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.28,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.19,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MACAE",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.53,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.6,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.86,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 36.82,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.68,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.23,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.42,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.29,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.8,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.07,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.04,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.22,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.73,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.59,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.13,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.13,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MARICA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.04,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.67,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.64,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.91,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.78,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.8,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "QUATIS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.02,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.64,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.84,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.05,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.28,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.48,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.25,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "APERIBE",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.11,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ITALVA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.57,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.17,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.75,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MESQUITA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.84,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.48,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.19,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MAGE",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.79,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.56,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.89,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.24,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.89,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MACUCO",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.26,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.26,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.46,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ITABORAI",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.96,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.83,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "VALENCA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.11,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.8,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.87,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.84,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.35,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.14,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.51,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PARATY",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.5,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "AREAL",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.3,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CARMO",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.38,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.1,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MENDES",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.28,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.96,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "RESENDE",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.37,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.41,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.26,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.68,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Exercicio": 2024,
+    "Funcao": "Educação",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.64,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 26.84,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 24.19,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 32.02,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 26.04,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 26.07,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "QUATIS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 19.19,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 27.82,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 19.72,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 26.14,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 23.89,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 26.5,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MARICA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 24.02,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 26.85,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 23.89,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 25.77,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 22.64,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 29.3,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 18.51,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MESQUITA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 37.03,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 33.4,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ITALVA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 24.44,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 32.33,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 21.69,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "APERIBE",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 39.84,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 19.83,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 28.08,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 23.82,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 26.22,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 30.42,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MACAE",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 23.59,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 25.34,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 22.37,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 24.97,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 26,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 22.14,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 21.14,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 27.98,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 30.07,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 33.46,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 27.68,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 27.07,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 36.18,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 23.45,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 23.44,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 17.65,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 22.01,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 28.05,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 23.46,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 21.62,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 5.85,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 30.59,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 29.53,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "TANGUA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 25.74,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 24.81,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 31.52,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 27.57,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 28.52,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 24.3,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 35.26,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 26.42,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "NITEROI",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 22.41,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 25.86,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "JAPERI",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 20.61,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MENDES",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 32.15,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 25.29,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PIRAI",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 34.12,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 26.28,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 21.64,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 34.17,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 17.29,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 30.03,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 13.17,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 23.15,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "VALENCA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 18.07,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ITABORAI",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 22.4,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 24.58,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 22.86,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 23.4,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MACUCO",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 25.06,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 25.99,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 25.17,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "MAGE",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 19,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 31.15,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 23.48,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 12.84,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "RESENDE",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 27.69,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 23.08,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 25.83,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "AREAL",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 23.59,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "CARMO",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 29.91,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  },
+  {
+    "Ente": "PARATY",
+    "Exercicio": 2025,
+    "Funcao": "Educação",
+    "Referencia": null,
+    "PercentualLRF": 25.87,
+    "IndicadorEducacaoApurado": null,
+    "DespesaEducacaoApurado": null
+  }
+]

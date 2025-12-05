@@ -1,0 +1,4097 @@
+[
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.7,
+    "IndicadorSaudeApurado": 24.03,
+    "DespesaSaudeApurado": 230122926.45
+  },
+  {
+    "Ente": "APERIBE",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.3,
+    "IndicadorSaudeApurado": 19.24,
+    "DespesaSaudeApurado": 7430498.66
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.9,
+    "IndicadorSaudeApurado": 26.4,
+    "DespesaSaudeApurado": 63528999.84
+  },
+  {
+    "Ente": "AREAL",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.1,
+    "IndicadorSaudeApurado": 26,
+    "DespesaSaudeApurado": 13389705.53
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 37.3,
+    "IndicadorSaudeApurado": 37.55,
+    "DespesaSaudeApurado": 62755665.9
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.3,
+    "IndicadorSaudeApurado": 18.33,
+    "DespesaSaudeApurado": 18877505.21
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24,
+    "IndicadorSaudeApurado": 19.85,
+    "DespesaSaudeApurado": 25772197.61
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.3,
+    "IndicadorSaudeApurado": 16.04,
+    "DespesaSaudeApurado": 42395253.85
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.8,
+    "IndicadorSaudeApurado": 20.45,
+    "DespesaSaudeApurado": 74081962.2
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.3,
+    "IndicadorSaudeApurado": 20.86,
+    "DespesaSaudeApurado": 14068027.59
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.8,
+    "IndicadorSaudeApurado": 21.79,
+    "DespesaSaudeApurado": 16010353.28
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.6,
+    "IndicadorSaudeApurado": 16.45,
+    "DespesaSaudeApurado": 69301007.23
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.7,
+    "IndicadorSaudeApurado": 17.85,
+    "DespesaSaudeApurado": 20113567.19
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27,
+    "IndicadorSaudeApurado": 22.14,
+    "DespesaSaudeApurado": 10506988.99
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.2,
+    "IndicadorSaudeApurado": 23.43,
+    "DespesaSaudeApurado": 195332253.05
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.8,
+    "IndicadorSaudeApurado": 20.65,
+    "DespesaSaudeApurado": 14874146.32
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.5,
+    "IndicadorSaudeApurado": 35.79,
+    "DespesaSaudeApurado": 23345723.64
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.6,
+    "IndicadorSaudeApurado": 26.58,
+    "DespesaSaudeApurado": 12265783.38
+  },
+  {
+    "Ente": "CARMO",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.9,
+    "IndicadorSaudeApurado": 21.3,
+    "DespesaSaudeApurado": 12904743.91
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.9,
+    "IndicadorSaudeApurado": 19.24,
+    "DespesaSaudeApurado": 25030098
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.7,
+    "IndicadorSaudeApurado": 22.38,
+    "DespesaSaudeApurado": 9344701.58
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.9,
+    "IndicadorSaudeApurado": 25.85,
+    "DespesaSaudeApurado": 14474074.49
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.3,
+    "IndicadorSaudeApurado": 18.41,
+    "DespesaSaudeApurado": 10278894.75
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24,
+    "IndicadorSaudeApurado": 23.77,
+    "DespesaSaudeApurado": 10597060.4
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.5,
+    "IndicadorSaudeApurado": 22.19,
+    "DespesaSaudeApurado": 451962187.18
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.5,
+    "IndicadorSaudeApurado": 17.83,
+    "DespesaSaudeApurado": 8399731.19
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 40.4,
+    "IndicadorSaudeApurado": 40.4,
+    "DespesaSaudeApurado": 41963090.67
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.4,
+    "IndicadorSaudeApurado": 32.16,
+    "DespesaSaudeApurado": 23287458
+  },
+  {
+    "Ente": "ITABORAI",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.7,
+    "IndicadorSaudeApurado": 22.56,
+    "DespesaSaudeApurado": 68493848.39
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.7,
+    "IndicadorSaudeApurado": 31.52,
+    "DespesaSaudeApurado": 133069542.47
+  },
+  {
+    "Ente": "ITALVA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.2,
+    "IndicadorSaudeApurado": 26.79,
+    "DespesaSaudeApurado": 12101843.57
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.9,
+    "IndicadorSaudeApurado": 27.36,
+    "DespesaSaudeApurado": 15734450.39
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.6,
+    "IndicadorSaudeApurado": 27.22,
+    "DespesaSaudeApurado": 49216897.16
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.1,
+    "IndicadorSaudeApurado": 17.72,
+    "DespesaSaudeApurado": 41370694.29
+  },
+  {
+    "Ente": "JAPERI",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.1,
+    "IndicadorSaudeApurado": 30.06,
+    "DespesaSaudeApurado": 33803711.13
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.9,
+    "IndicadorSaudeApurado": 24.61,
+    "DespesaSaudeApurado": 8040195.47
+  },
+  {
+    "Ente": "MACAE",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 35.7,
+    "IndicadorSaudeApurado": 35.87,
+    "DespesaSaudeApurado": 482323114.8
+  },
+  {
+    "Ente": "MACUCO",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.6,
+    "IndicadorSaudeApurado": 18.33,
+    "DespesaSaudeApurado": 6929853.8
+  },
+  {
+    "Ente": "MAGE",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.1,
+    "IndicadorSaudeApurado": 25.78,
+    "DespesaSaudeApurado": 52621296.72
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.6,
+    "IndicadorSaudeApurado": 20.97,
+    "DespesaSaudeApurado": 50589305.07
+  },
+  {
+    "Ente": "MARICA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.8,
+    "IndicadorSaudeApurado": 24.78,
+    "DespesaSaudeApurado": 248143223.56
+  },
+  {
+    "Ente": "MENDES",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.5,
+    "IndicadorSaudeApurado": 18.24,
+    "DespesaSaudeApurado": 9214599.28
+  },
+  {
+    "Ente": "MESQUITA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.5,
+    "IndicadorSaudeApurado": 23.15,
+    "DespesaSaudeApurado": 41051814.52
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.8,
+    "IndicadorSaudeApurado": 18.77,
+    "DespesaSaudeApurado": 15184282.27
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.2,
+    "IndicadorSaudeApurado": 25.54,
+    "DespesaSaudeApurado": 16345613.4
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.1,
+    "IndicadorSaudeApurado": 15.28,
+    "DespesaSaudeApurado": 7265034.72
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.4,
+    "IndicadorSaudeApurado": 16.31,
+    "DespesaSaudeApurado": 30942409.9
+  },
+  {
+    "Ente": "NITEROI",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.8,
+    "IndicadorSaudeApurado": 16.39,
+    "DespesaSaudeApurado": 328399237.28
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.1,
+    "IndicadorSaudeApurado": 29.4,
+    "DespesaSaudeApurado": 99786544.24
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19,
+    "IndicadorSaudeApurado": 18.88,
+    "DespesaSaudeApurado": 126349584.93
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23,
+    "IndicadorSaudeApurado": 22.18,
+    "DespesaSaudeApurado": 19597966.8
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.6,
+    "IndicadorSaudeApurado": 26.97,
+    "DespesaSaudeApurado": 25047933.52
+  },
+  {
+    "Ente": "PARATY",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.8,
+    "IndicadorSaudeApurado": 22.73,
+    "DespesaSaudeApurado": 36627437.38
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.2,
+    "IndicadorSaudeApurado": 23.23,
+    "DespesaSaudeApurado": 16444087.81
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 15.4,
+    "IndicadorSaudeApurado": 15.14,
+    "DespesaSaudeApurado": 109399622.42
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.9,
+    "IndicadorSaudeApurado": 30.38,
+    "DespesaSaudeApurado": 17008228.94
+  },
+  {
+    "Ente": "PIRAI",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30,
+    "IndicadorSaudeApurado": 23.88,
+    "DespesaSaudeApurado": 37240127.14
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.2,
+    "IndicadorSaudeApurado": 20.56,
+    "DespesaSaudeApurado": 10258177.71
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28,
+    "IndicadorSaudeApurado": 27.02,
+    "DespesaSaudeApurado": 41542205.17
+  },
+  {
+    "Ente": "QUATIS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.8,
+    "IndicadorSaudeApurado": 18.27,
+    "DespesaSaudeApurado": 8182776.94
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.7,
+    "IndicadorSaudeApurado": 24.59,
+    "DespesaSaudeApurado": 47371718.62
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.2,
+    "IndicadorSaudeApurado": 17.96,
+    "DespesaSaudeApurado": 26507541.11
+  },
+  {
+    "Ente": "RESENDE",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.7,
+    "IndicadorSaudeApurado": 27.39,
+    "DespesaSaudeApurado": 132888005.68
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27,
+    "IndicadorSaudeApurado": 26.39,
+    "DespesaSaudeApurado": 30266858.69
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.1,
+    "IndicadorSaudeApurado": 29.75,
+    "DespesaSaudeApurado": 22481254.84
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.8,
+    "IndicadorSaudeApurado": 21.63,
+    "DespesaSaudeApurado": 8723540.96
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.6,
+    "IndicadorSaudeApurado": 34.45,
+    "DespesaSaudeApurado": 135377325.69
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.4,
+    "IndicadorSaudeApurado": 18.38,
+    "DespesaSaudeApurado": 10647938.86
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.8,
+    "IndicadorSaudeApurado": 16.72,
+    "DespesaSaudeApurado": 14844015.73
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.2,
+    "IndicadorSaudeApurado": 24.47,
+    "DespesaSaudeApurado": 18524656.91
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.8,
+    "IndicadorSaudeApurado": 24.41,
+    "DespesaSaudeApurado": 21858064.73
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.7,
+    "IndicadorSaudeApurado": 15.67,
+    "DespesaSaudeApurado": 99999851.11
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.8,
+    "IndicadorSaudeApurado": 27.27,
+    "DespesaSaudeApurado": 76963536.57
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33,
+    "IndicadorSaudeApurado": 33.76,
+    "DespesaSaudeApurado": 117966635.92
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29,
+    "IndicadorSaudeApurado": 29.08,
+    "DespesaSaudeApurado": 10537455.11
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.5,
+    "IndicadorSaudeApurado": 47.51,
+    "DespesaSaudeApurado": 23176745.34
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.4,
+    "IndicadorSaudeApurado": 24.85,
+    "DespesaSaudeApurado": 38899386.43
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.5,
+    "IndicadorSaudeApurado": 16.4,
+    "DespesaSaudeApurado": 7368499.87
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.7,
+    "IndicadorSaudeApurado": 17.57,
+    "DespesaSaudeApurado": 12793806.78
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 15,
+    "IndicadorSaudeApurado": 15.03,
+    "DespesaSaudeApurado": 38884938.82
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.6,
+    "IndicadorSaudeApurado": 28.43,
+    "DespesaSaudeApurado": 61111090.25
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 35.3,
+    "IndicadorSaudeApurado": 32.98,
+    "DespesaSaudeApurado": 26942824.65
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.2,
+    "IndicadorSaudeApurado": 32.12,
+    "DespesaSaudeApurado": 17586401.79
+  },
+  {
+    "Ente": "TANGUA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.1,
+    "IndicadorSaudeApurado": 27.97,
+    "DespesaSaudeApurado": 17643100.07
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.9,
+    "IndicadorSaudeApurado": 20.26,
+    "DespesaSaudeApurado": 70726737.87
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.6,
+    "IndicadorSaudeApurado": 15.89,
+    "DespesaSaudeApurado": 7768524.31
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.9,
+    "IndicadorSaudeApurado": 17.05,
+    "DespesaSaudeApurado": 31918192.39
+  },
+  {
+    "Ente": "VALENCA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.9,
+    "IndicadorSaudeApurado": 26.01,
+    "DespesaSaudeApurado": 32766150.53
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.1,
+    "IndicadorSaudeApurado": 26.36,
+    "DespesaSaudeApurado": 9986083.08
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.1,
+    "IndicadorSaudeApurado": 16.59,
+    "DespesaSaudeApurado": 13934816.36
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Exercicio": 2021,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.5,
+    "IndicadorSaudeApurado": 8.7,
+    "DespesaSaudeApurado": 55321472.21
+  },
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.8,
+    "IndicadorSaudeApurado": 20.03,
+    "DespesaSaudeApurado": 262382286.05
+  },
+  {
+    "Ente": "APERIBE",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.1,
+    "IndicadorSaudeApurado": 22.68,
+    "DespesaSaudeApurado": 9371863.57
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.3,
+    "IndicadorSaudeApurado": 26.48,
+    "DespesaSaudeApurado": 69049257.92
+  },
+  {
+    "Ente": "AREAL",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.8,
+    "IndicadorSaudeApurado": 21.62,
+    "DespesaSaudeApurado": 12224410.68
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.9,
+    "IndicadorSaudeApurado": 39.49,
+    "DespesaSaudeApurado": 75447626.94
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38,
+    "IndicadorSaudeApurado": 37.44,
+    "DespesaSaudeApurado": 45588221.36
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.1,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.3,
+    "IndicadorSaudeApurado": 16.1,
+    "DespesaSaudeApurado": 47842454.57
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 40,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.8,
+    "IndicadorSaudeApurado": 20.76,
+    "DespesaSaudeApurado": 15389996.43
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.7,
+    "IndicadorSaudeApurado": 24.13,
+    "DespesaSaudeApurado": 20727862.11
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.3,
+    "IndicadorSaudeApurado": 25.41,
+    "DespesaSaudeApurado": 118569663.58
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.5,
+    "IndicadorSaudeApurado": 20.76,
+    "DespesaSaudeApurado": 26362499.93
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.5,
+    "IndicadorSaudeApurado": 22.62,
+    "DespesaSaudeApurado": 11624665.86
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 41.7,
+    "IndicadorSaudeApurado": 42.13,
+    "DespesaSaudeApurado": 351363418.66
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.7,
+    "IndicadorSaudeApurado": 22.11,
+    "DespesaSaudeApurado": 17017715.98
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.8,
+    "IndicadorSaudeApurado": 31.28,
+    "DespesaSaudeApurado": 20238263.53
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30,
+    "IndicadorSaudeApurado": 30.12,
+    "DespesaSaudeApurado": 14750130.18
+  },
+  {
+    "Ente": "CARMO",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.7,
+    "IndicadorSaudeApurado": 21.9,
+    "DespesaSaudeApurado": 14108404.21
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.3,
+    "IndicadorSaudeApurado": 20.67,
+    "DespesaSaudeApurado": 27348640.55
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.9,
+    "IndicadorSaudeApurado": 22.03,
+    "DespesaSaudeApurado": 9467012.72
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.6,
+    "IndicadorSaudeApurado": 29.84,
+    "DespesaSaudeApurado": 17764576.16
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.3,
+    "IndicadorSaudeApurado": 21.95,
+    "DespesaSaudeApurado": 13834258.79
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.7,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.7,
+    "IndicadorSaudeApurado": 24.19,
+    "DespesaSaudeApurado": 466859060.08
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.6,
+    "IndicadorSaudeApurado": 19.51,
+    "DespesaSaudeApurado": 9897395.54
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.7,
+    "IndicadorSaudeApurado": 20.87,
+    "DespesaSaudeApurado": 24708989.85
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.7,
+    "IndicadorSaudeApurado": 24.8,
+    "DespesaSaudeApurado": 21633685.32
+  },
+  {
+    "Ente": "ITABORAI",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.8,
+    "IndicadorSaudeApurado": 19.45,
+    "DespesaSaudeApurado": 66770449.58
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.7,
+    "IndicadorSaudeApurado": 31.43,
+    "DespesaSaudeApurado": 154079391.72
+  },
+  {
+    "Ente": "ITALVA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.7,
+    "IndicadorSaudeApurado": 28.65,
+    "DespesaSaudeApurado": 13691542.92
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.3,
+    "IndicadorSaudeApurado": 32.12,
+    "DespesaSaudeApurado": 19831611.8
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.9,
+    "IndicadorSaudeApurado": 24.24,
+    "DespesaSaudeApurado": 47545757.57
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.2,
+    "IndicadorSaudeApurado": 26.16,
+    "DespesaSaudeApurado": 57755467.75
+  },
+  {
+    "Ente": "JAPERI",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.4,
+    "IndicadorSaudeApurado": 27.34,
+    "DespesaSaudeApurado": 34478359.14
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.8,
+    "IndicadorSaudeApurado": 28.09,
+    "DespesaSaudeApurado": 9623078.49
+  },
+  {
+    "Ente": "MACAE",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 37.6,
+    "IndicadorSaudeApurado": 37.85,
+    "DespesaSaudeApurado": 530502340.68
+  },
+  {
+    "Ente": "MACUCO",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.6,
+    "IndicadorSaudeApurado": 24.32,
+    "DespesaSaudeApurado": 9378267.76
+  },
+  {
+    "Ente": "MAGE",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.1,
+    "IndicadorSaudeApurado": 17.47,
+    "DespesaSaudeApurado": 42750139.79
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.6,
+    "IndicadorSaudeApurado": 17.54,
+    "DespesaSaudeApurado": 46418007.91
+  },
+  {
+    "Ente": "MARICA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.6,
+    "IndicadorSaudeApurado": 20.51,
+    "DespesaSaudeApurado": 220472589.2
+  },
+  {
+    "Ente": "MENDES",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.9,
+    "IndicadorSaudeApurado": 20.39,
+    "DespesaSaudeApurado": 11312547.19
+  },
+  {
+    "Ente": "MESQUITA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25,
+    "IndicadorSaudeApurado": 25.1,
+    "DespesaSaudeApurado": 51023827.13
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.3,
+    "IndicadorSaudeApurado": 19.97,
+    "DespesaSaudeApurado": 16413554.43
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.7,
+    "IndicadorSaudeApurado": 24.57,
+    "DespesaSaudeApurado": 16529988.48
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.7,
+    "IndicadorSaudeApurado": 18.06,
+    "DespesaSaudeApurado": 8991198.19
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.1,
+    "IndicadorSaudeApurado": 17.18,
+    "DespesaSaudeApurado": 35990431.38
+  },
+  {
+    "Ente": "NITEROI",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17,
+    "IndicadorSaudeApurado": 15.99,
+    "DespesaSaudeApurado": 333488009.82
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.3,
+    "IndicadorSaudeApurado": 35.25,
+    "DespesaSaudeApurado": 135171042.92
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.1,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 15.5,
+    "IndicadorSaudeApurado": 15.4,
+    "DespesaSaudeApurado": 15189053.81
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.1,
+    "IndicadorSaudeApurado": 24.66,
+    "DespesaSaudeApurado": 25764768.08
+  },
+  {
+    "Ente": "PARATY",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.1,
+    "IndicadorSaudeApurado": 29.3,
+    "DespesaSaudeApurado": 50817274.08
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.1,
+    "IndicadorSaudeApurado": 23.48,
+    "DespesaSaudeApurado": 16807567.15
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 15.4,
+    "IndicadorSaudeApurado": 15.32,
+    "DespesaSaudeApurado": 123715707.18
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 35.2,
+    "IndicadorSaudeApurado": 34.66,
+    "DespesaSaudeApurado": 21200518.84
+  },
+  {
+    "Ente": "PIRAI",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.8,
+    "IndicadorSaudeApurado": 36.88,
+    "DespesaSaudeApurado": 61697952.21
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.6,
+    "IndicadorSaudeApurado": 20.6,
+    "DespesaSaudeApurado": 11306549.22
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.4,
+    "IndicadorSaudeApurado": 25.81,
+    "DespesaSaudeApurado": 35378091.94
+  },
+  {
+    "Ente": "QUATIS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.5,
+    "IndicadorSaudeApurado": 21.3,
+    "DespesaSaudeApurado": 10291180.79
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.1,
+    "IndicadorSaudeApurado": 19.53,
+    "DespesaSaudeApurado": 41473590.12
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.1,
+    "IndicadorSaudeApurado": 18.92,
+    "DespesaSaudeApurado": 28483727.5
+  },
+  {
+    "Ente": "RESENDE",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 39.2,
+    "IndicadorSaudeApurado": 38.6,
+    "DespesaSaudeApurado": 189945998.56
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32,
+    "IndicadorSaudeApurado": 30.49,
+    "DespesaSaudeApurado": 39482853.06
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 36.6,
+    "IndicadorSaudeApurado": 36.52,
+    "DespesaSaudeApurado": 29652935.56
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.3,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.4,
+    "IndicadorSaudeApurado": 34.48,
+    "DespesaSaudeApurado": 146406247.02
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.1,
+    "IndicadorSaudeApurado": 22.4,
+    "DespesaSaudeApurado": 13069762.99
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.5,
+    "IndicadorSaudeApurado": 17.59,
+    "DespesaSaudeApurado": 17241751.07
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.1,
+    "IndicadorSaudeApurado": 23.76,
+    "DespesaSaudeApurado": 19708888.51
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.9,
+    "IndicadorSaudeApurado": 27.85,
+    "DespesaSaudeApurado": 26315576.37
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.6,
+    "IndicadorSaudeApurado": 19.5,
+    "DespesaSaudeApurado": 138101304.8
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 35.8,
+    "IndicadorSaudeApurado": 33.75,
+    "DespesaSaudeApurado": 95653451.48
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.6,
+    "IndicadorSaudeApurado": 27.92,
+    "DespesaSaudeApurado": 107803840.79
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.8,
+    "IndicadorSaudeApurado": 25.77,
+    "DespesaSaudeApurado": 9549206.54
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 37.1,
+    "IndicadorSaudeApurado": 37.21,
+    "DespesaSaudeApurado": 23811896.31
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.2,
+    "IndicadorSaudeApurado": 25.34,
+    "DespesaSaudeApurado": 44783013.51
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.3,
+    "IndicadorSaudeApurado": 19.9,
+    "DespesaSaudeApurado": 9159671.69
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.8,
+    "IndicadorSaudeApurado": 16.8,
+    "DespesaSaudeApurado": 13025930.03
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.9,
+    "IndicadorSaudeApurado": 18.78,
+    "DespesaSaudeApurado": 75986017.58
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 37.3,
+    "IndicadorSaudeApurado": 37.15,
+    "DespesaSaudeApurado": 75328012.84
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.1,
+    "IndicadorSaudeApurado": 29.66,
+    "DespesaSaudeApurado": 26157983.48
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.7,
+    "IndicadorSaudeApurado": 34.69,
+    "DespesaSaudeApurado": 20574147.77
+  },
+  {
+    "Ente": "TANGUA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 39,
+    "IndicadorSaudeApurado": 38.68,
+    "DespesaSaudeApurado": 27827049.72
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.3,
+    "IndicadorSaudeApurado": 18.76,
+    "DespesaSaudeApurado": 71452305.88
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18,
+    "IndicadorSaudeApurado": 17.93,
+    "DespesaSaudeApurado": 9568855.77
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.6,
+    "IndicadorSaudeApurado": 18.59,
+    "DespesaSaudeApurado": 38358843.3
+  },
+  {
+    "Ente": "VALENCA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.2,
+    "IndicadorSaudeApurado": 26.53,
+    "DespesaSaudeApurado": 37365618.17
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.9,
+    "IndicadorSaudeApurado": 25.92,
+    "DespesaSaudeApurado": 10418426.21
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.6,
+    "IndicadorSaudeApurado": 20.33,
+    "DespesaSaudeApurado": 18749369.38
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Exercicio": 2022,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 12.8,
+    "IndicadorSaudeApurado": 5.78,
+    "DespesaSaudeApurado": 39932031.61
+  },
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.6,
+    "IndicadorSaudeApurado": 21.59,
+    "DespesaSaudeApurado": 299881509.75
+  },
+  {
+    "Ente": "APERIBE",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.5,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.6,
+    "IndicadorSaudeApurado": 28.33,
+    "DespesaSaudeApurado": 79846174.43
+  },
+  {
+    "Ente": "AREAL",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.2,
+    "IndicadorSaudeApurado": 23.28,
+    "DespesaSaudeApurado": 14402781.77
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.4,
+    "IndicadorSaudeApurado": 31.39,
+    "DespesaSaudeApurado": 65699026.29
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 44.2,
+    "IndicadorSaudeApurado": 44.05,
+    "DespesaSaudeApurado": 58971399.12
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.3,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 15.3,
+    "IndicadorSaudeApurado": 15.17,
+    "DespesaSaudeApurado": 51031702.45
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.9,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.7,
+    "IndicadorSaudeApurado": 21.37,
+    "DespesaSaudeApurado": 16813679.54
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.4,
+    "IndicadorSaudeApurado": 23.22,
+    "DespesaSaudeApurado": 21934701.29
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 39.8,
+    "IndicadorSaudeApurado": 41.75,
+    "DespesaSaudeApurado": 204097410.79
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.4,
+    "IndicadorSaudeApurado": 17.28,
+    "DespesaSaudeApurado": 23806237.84
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.8,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 54.9,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.6,
+    "IndicadorSaudeApurado": 22.52,
+    "DespesaSaudeApurado": 18315522.78
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 40.7,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.5,
+    "IndicadorSaudeApurado": 30,
+    "DespesaSaudeApurado": 14969974.59
+  },
+  {
+    "Ente": "CARMO",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.6,
+    "IndicadorSaudeApurado": 22.2,
+    "DespesaSaudeApurado": 14248989.7
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.2,
+    "IndicadorSaudeApurado": 20.7,
+    "DespesaSaudeApurado": 28863860.62
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.3,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.8,
+    "IndicadorSaudeApurado": 29.46,
+    "DespesaSaudeApurado": 18772886.13
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.9,
+    "IndicadorSaudeApurado": 22.41,
+    "DespesaSaudeApurado": 15325589.37
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.2,
+    "IndicadorSaudeApurado": 26.24,
+    "DespesaSaudeApurado": 12367932.81
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.1,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.4,
+    "IndicadorSaudeApurado": 13.54,
+    "DespesaSaudeApurado": 7272964.93
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31,
+    "IndicadorSaudeApurado": 34.55,
+    "DespesaSaudeApurado": 45562278.52
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.9,
+    "IndicadorSaudeApurado": 28.85,
+    "DespesaSaudeApurado": 27761123.67
+  },
+  {
+    "Ente": "ITABORAI",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.2,
+    "IndicadorSaudeApurado": 20.97,
+    "DespesaSaudeApurado": 75334930.74
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 39.5,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ITALVA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.8,
+    "IndicadorSaudeApurado": 29.56,
+    "DespesaSaudeApurado": 14993454.47
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.5,
+    "IndicadorSaudeApurado": 38.08,
+    "DespesaSaudeApurado": 25659760.17
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.2,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.6,
+    "IndicadorSaudeApurado": 27.71,
+    "DespesaSaudeApurado": 67473528.35
+  },
+  {
+    "Ente": "JAPERI",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 56.8,
+    "IndicadorSaudeApurado": 29.38,
+    "DespesaSaudeApurado": 38469593.25
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26,
+    "IndicadorSaudeApurado": 28.21,
+    "DespesaSaudeApurado": 10199882.08
+  },
+  {
+    "Ente": "MACAE",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.9,
+    "IndicadorSaudeApurado": 35.27,
+    "DespesaSaudeApurado": 566223659.77
+  },
+  {
+    "Ente": "MACUCO",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21,
+    "IndicadorSaudeApurado": 21.77,
+    "DespesaSaudeApurado": 8861746.89
+  },
+  {
+    "Ente": "MAGE",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.2,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.9,
+    "IndicadorSaudeApurado": 23.41,
+    "DespesaSaudeApurado": 60717278.21
+  },
+  {
+    "Ente": "MARICA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 14.9,
+    "IndicadorSaudeApurado": 19.69,
+    "DespesaSaudeApurado": 253878187.11
+  },
+  {
+    "Ente": "MENDES",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.6,
+    "IndicadorSaudeApurado": 18.59,
+    "DespesaSaudeApurado": 11018504.72
+  },
+  {
+    "Ente": "MESQUITA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.5,
+    "IndicadorSaudeApurado": 17.88,
+    "DespesaSaudeApurado": 40301511.23
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.6,
+    "IndicadorSaudeApurado": 16.5,
+    "DespesaSaudeApurado": 14601151.88
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.2,
+    "IndicadorSaudeApurado": 26.99,
+    "DespesaSaudeApurado": 18823977.86
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.1,
+    "IndicadorSaudeApurado": 16.98,
+    "DespesaSaudeApurado": 8989000.4
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.4,
+    "IndicadorSaudeApurado": 16.41,
+    "DespesaSaudeApurado": 36167957.41
+  },
+  {
+    "Ente": "NITEROI",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 15.8,
+    "IndicadorSaudeApurado": 16.41,
+    "DespesaSaudeApurado": 375904897.42
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 36.5,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.7,
+    "IndicadorSaudeApurado": 19.66,
+    "DespesaSaudeApurado": 157011270.24
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16,
+    "IndicadorSaudeApurado": 15.6,
+    "DespesaSaudeApurado": 15253580.27
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.9,
+    "IndicadorSaudeApurado": 27.34,
+    "DespesaSaudeApurado": 30461408.79
+  },
+  {
+    "Ente": "PARATY",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.1,
+    "IndicadorSaudeApurado": 31.53,
+    "DespesaSaudeApurado": 57579349.93
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.1,
+    "IndicadorSaudeApurado": 24.6,
+    "DespesaSaudeApurado": 19139801.68
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.6,
+    "IndicadorSaudeApurado": 21.71,
+    "DespesaSaudeApurado": 242295127.9
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.5,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PIRAI",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 37,
+    "IndicadorSaudeApurado": 36.75,
+    "DespesaSaudeApurado": 61192466.63
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.3,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.8,
+    "IndicadorSaudeApurado": 25.4,
+    "DespesaSaudeApurado": 39125582.2
+  },
+  {
+    "Ente": "QUATIS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.9,
+    "IndicadorSaudeApurado": 22.04,
+    "DespesaSaudeApurado": 12061768.87
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22,
+    "IndicadorSaudeApurado": 20.51,
+    "DespesaSaudeApurado": 45735636.79
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.5,
+    "IndicadorSaudeApurado": 21.65,
+    "DespesaSaudeApurado": 36328942.13
+  },
+  {
+    "Ente": "RESENDE",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 36.1,
+    "IndicadorSaudeApurado": 40.42,
+    "DespesaSaudeApurado": 213433696.48
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.8,
+    "IndicadorSaudeApurado": 22.24,
+    "DespesaSaudeApurado": 32686614.58
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.9,
+    "IndicadorSaudeApurado": 32.1,
+    "DespesaSaudeApurado": 26833880.77
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 14.7,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.2,
+    "IndicadorSaudeApurado": 38.09,
+    "DespesaSaudeApurado": 183322573.92
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.4,
+    "IndicadorSaudeApurado": 26.92,
+    "DespesaSaudeApurado": 16810010.51
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.9,
+    "IndicadorSaudeApurado": 19.41,
+    "DespesaSaudeApurado": 19654025.33
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.5,
+    "IndicadorSaudeApurado": 23.81,
+    "DespesaSaudeApurado": 20696705.8
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.2,
+    "IndicadorSaudeApurado": 16.19,
+    "DespesaSaudeApurado": 15925924.3
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.7,
+    "IndicadorSaudeApurado": 16.93,
+    "DespesaSaudeApurado": 132471132.34
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.6,
+    "IndicadorSaudeApurado": 38.78,
+    "DespesaSaudeApurado": 130681009.8
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 15.6,
+    "IndicadorSaudeApurado": 20.53,
+    "DespesaSaudeApurado": 81453098.04
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.1,
+    "IndicadorSaudeApurado": 31.07,
+    "DespesaSaudeApurado": 12075277.43
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 37.6,
+    "IndicadorSaudeApurado": 37.07,
+    "DespesaSaudeApurado": 25292240.08
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29,
+    "IndicadorSaudeApurado": 27.39,
+    "DespesaSaudeApurado": 51515494.88
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.3,
+    "IndicadorSaudeApurado": 17.39,
+    "DespesaSaudeApurado": 7868312.81
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.9,
+    "IndicadorSaudeApurado": 21.94,
+    "DespesaSaudeApurado": 17970768.38
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 15.1,
+    "IndicadorSaudeApurado": 15.95,
+    "DespesaSaudeApurado": 82903756.15
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.2,
+    "IndicadorSaudeApurado": 31.8,
+    "DespesaSaudeApurado": 61657244.87
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.7,
+    "IndicadorSaudeApurado": 28.49,
+    "DespesaSaudeApurado": 27960823.79
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 35.6,
+    "IndicadorSaudeApurado": 36.47,
+    "DespesaSaudeApurado": 22505404.58
+  },
+  {
+    "Ente": "TANGUA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.6,
+    "IndicadorSaudeApurado": 31.13,
+    "DespesaSaudeApurado": 22662813.09
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.1,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.8,
+    "IndicadorSaudeApurado": 19.33,
+    "DespesaSaudeApurado": 10762728.56
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.5,
+    "IndicadorSaudeApurado": 16.49,
+    "DespesaSaudeApurado": 35850413.7
+  },
+  {
+    "Ente": "VALENCA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.9,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29,
+    "IndicadorSaudeApurado": 29.36,
+    "DespesaSaudeApurado": 12705684.16
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.6,
+    "IndicadorSaudeApurado": 17.38,
+    "DespesaSaudeApurado": 16827631.55
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Exercicio": 2023,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.9,
+    "IndicadorSaudeApurado": 16.82,
+    "DespesaSaudeApurado": 146073834.56
+  },
+  {
+    "Ente": "TANGUA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.13,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.77,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.77,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 15.75,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.62,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.12,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.79,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.23,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.92,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 27.16,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.75,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.36,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PIRAI",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.28,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.25,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 15.65,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.54,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "JAPERI",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.01,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.55,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.81,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "NITEROI",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 14.66,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.8,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 35.7,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.8,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.26,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.89,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.15,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MACAE",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 33.68,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.75,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 58.65,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 9.77,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 15.53,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.97,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 13.61,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 15.95,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.6,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.63,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 17.39,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 36.37,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.33,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.11,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.38,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.57,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MARICA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.21,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 34.18,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.26,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.07,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.26,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.97,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "QUATIS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.67,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.89,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.68,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.39,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 38.27,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.52,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.62,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "APERIBE",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.51,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ITALVA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.33,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.91,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MESQUITA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 15.61,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 16.36,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.58,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MAGE",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 14.37,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 15.34,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.2,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.26,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MACUCO",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.02,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.2,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 30.02,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 28.47,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ITABORAI",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 21.29,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.13,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "VALENCA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.11,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 19.86,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.5,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.63,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.96,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 36.21,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.8,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PARATY",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 24.54,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "AREAL",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.84,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CARMO",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 25.7,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 23.85,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MENDES",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.17,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 26.3,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "RESENDE",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 31.92,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 20.57,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 22.64,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 32.52,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 18.06,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Exercicio": 2024,
+    "Funcao": "Saúde",
+    "Referencia": "6º Bimestre",
+    "PercentualLRF": 29.89,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PORTO REAL",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 30.56,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "BARRA MANSA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 13.94,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MIGUEL PEREIRA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 18.58,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SANTA MARIA MADALENA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 21.23,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "DUAS BARRAS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 25.03,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "QUATIS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 20.58,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PORCIUNCULA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 19.13,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "TERESOPOLIS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 20.54,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ARRAIAL DO CABO",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 20.01,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CARAPEBUS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 19.1,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MARICA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 22.14,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO JOSE DO VALE DO RIO PRETO",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 33.25,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PETROPOLIS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 20.66,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO SEBASTIAO DO ALTO",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 15.28,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ITAPERUNA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 30.87,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "RIO DAS OSTRAS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 35.81,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ITATIAIA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 24.98,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MESQUITA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 11.68,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO FIDELIS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 21.98,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "NOVA IGUACU",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 14.38,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ITALVA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 28.35,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CAMBUCI",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 24.39,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "COMENDADOR LEVY GASPARIAN",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 19.66,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAQUAREMA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 11.9,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "APERIBE",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 21.86,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "TRES RIOS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 18.57,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "RIO BONITO",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 20.15,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SEROPEDICA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 25.1,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CASIMIRO DE ABREU",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 19.72,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MACAE",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 32.57,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CANTAGALO",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 19.31,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PARAIBA DO SUL",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 19.31,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO JOAO DA BARRA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 0,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "VARRE-SAI",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 22.73,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ITAGUAI",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 27.08,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PARACAMBI",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 9,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "BOM JESUS DO ITABAPOANA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 31.35,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "VASSOURAS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 20.71,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "NATIVIDADE",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 15.56,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO JOSE DE UBA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 25.75,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ARARUAMA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 20.9,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SUMIDOURO",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 30.79,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CAMPOS DOS GOYTACAZES",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 46.55,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PATY DO ALFERES",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 25.69,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ENGENHEIRO PAULO DE FRONTIN",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 21.36,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MANGARATIBA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 21.93,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PINHEIRAL",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 33.53,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO PEDRO DA ALDEIA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 20.89,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "NOVA FRIBURGO",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 38.26,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "BELFORD ROXO",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 13.55,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ITAOCARA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 23.88,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "TANGUA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 29.76,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CACHOEIRAS DE MACACU",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 16.85,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SANTO ANTONIO DE PADUA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 19.07,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "TRAJANO DE MORAIS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 20.12,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "QUEIMADOS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 19.8,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "BARRA DO PIRAI",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 22.64,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO FRANCISCO DE ITABAPOANA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 22.4,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "RIO DAS FLORES",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 14.11,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "DUQUE DE CAXIAS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 16.23,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "NITEROI",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 11.87,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAPUCAIA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 21.89,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "JAPERI",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 23.6,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MENDES",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 26.76,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CORDEIRO",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 25.73,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PIRAI",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 30.61,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO GONCALO",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 16.49,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ARMACAO DOS BUZIOS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 30.07,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "QUISSAMA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 20.21,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CABO FRIO",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 20.23,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "LAJE DO MURIAE",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 24.17,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "VOLTA REDONDA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 22.37,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "NILOPOLIS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 17.46,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "VALENCA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 13.84,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ITABORAI",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 25.33,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "BOM JARDIM",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 21.82,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "RIO CLARO",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 21.71,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MIRACEMA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 25.22,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "GUAPIMIRIM",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 26.85,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SILVA JARDIM",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 23.81,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MACUCO",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 17.2,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "ANGRA DOS REIS",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 26.69,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CONCEICAO DE MACABU",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 25.9,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "MAGE",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 32.23,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "SAO JOAO DE MERITI",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 18.87,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "RESENDE",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 36.73,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "IGUABA GRANDE",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 35.23,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CARDOSO MOREIRA",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 26.09,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "AREAL",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 24.13,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "CARMO",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 23.02,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  },
+  {
+    "Ente": "PARATY",
+    "Exercicio": 2025,
+    "Funcao": "Saúde",
+    "Referencia": null,
+    "PercentualLRF": 1.17,
+    "IndicadorSaudeApurado": null,
+    "DespesaSaudeApurado": null
+  }
+]
