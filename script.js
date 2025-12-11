@@ -51,6 +51,32 @@
         // ===============================================
         // FUNÇÕES DE TRANSFORMAÇÃO
         // ===============================================
+
+        /*Normaliza os dados de Esgoto (IES0001).*/
+
+        function transformEsgoto(data, municipioMap, nextId) {
+            const fatoEsgoto = [];
+
+            data.forEach(item => {
+                // Ignora a linha de total 'Rio de Janeiro'
+                if (item.Ente.trim().toUpperCase() === 'RIO DE JANEIRO') return;
+
+                const { id, nome_padrao } = getOrCreateMunicipoId(item.Ente, municipioMap, nextId);
+                
+                // IES0001 é o indicador de atendimento com rede coletora de esgoto (%)
+                fatoEsgoto.push({
+                    id_municipio: id,
+                    ente: nome_padrao,
+                    exercicio: parseInt(item.EXERCICIO),
+                    referencia: 'SNIS/Ministério das Cidades',
+                    tipo_indicador: 'Saneamento',
+                    nome_indicador: 'Atendimento_Esgoto_Percentual',
+                    valor: cleanNumber(item.IES0001), // É uma porcentagem
+                });
+            });
+
+            return fatoEsgoto;
+        }
         
         function transformPrestacaoContas(data, municipioMap, nextId) {
             const fatoData = [];
@@ -239,9 +265,12 @@
             const fatoSaude = transformIndicadoresGerais(loadedData.dadosSaude, 'Saúde', municipioMap, nextId);
             const fatoMorteInfantil = transformMorteInfantil(loadedData.dadosMorteInfantil, municipioMap, nextId);
             
-            // 3. Processar CRP (NOVA CHAMADA AQUI)
+            // 3. Processar CRP
             const { fatoCRP, newNextId: newNextIdCRP } = transformCRP(loadedData.dadosCRP, municipioMap, nextId);
-            nextId = newNextIdCRP; // Atualiza o nextId com o último valor
+            nextId = newNextIdCRP;
+            
+            // NOVO: Esgoto
+            const fatoEsgoto = transformEsgoto(loadedData.dadosEsgoto, municipioMap, nextId);
 
             // 4. Consolidar Fatos
             const FATO_INDICADORES = [
@@ -250,7 +279,8 @@
                 ...fatoEducacao,
                 ...fatoSaude,
                 ...fatoMorteInfantil,
-                ...fatoCRP // ADICIONA OS FATOS DO CRP AQUI
+                ...fatoCRP,
+                ...fatoEsgoto // ADICIONA OS FATOS DE ESGOTO AQUI
             ].filter(f => f.ente !== 'RIO DE JANEIRO'); // Remove o total do estado, se existir
 
             // 5. Assegura que o DIM_MUNICIPIO inclua todos os municípios mapeados
@@ -279,17 +309,18 @@
          */
         async function loadData() {
             try {
-                const [resEducacao, resSaude, resIDH, resPrestacao, resMorteInfantil, resCRP] = await Promise.all([
+                const [resEducacao, resSaude, resIDH, resPrestacao, resMorteInfantil, resCRP, resEsgoto] = await Promise.all([
                     fetch('./educacao/indicadores_educacao.json'),
                     fetch('./saude/indicadores_saude.json'),
                     fetch('./idh_2010/idh_2010.json'),
                     fetch('./prestacao_contas/prestacao_contas.json'),
                     fetch('./saude/morte_infantil.json'),
-                    fetch('./rpps_rgps/crp.json'), // NOVO ARQUIVO CRP.JSON
+                    fetch('./rpps_rgps/crp.json'),
+                    fetch('./sinisa/esgoto.json'), // NOVO ARQUIVO ESGOTO.JSON
                 ]);
 
                 // Verifica se o status HTTP é OK antes de tentar o .json()
-                if (!resEducacao.ok || !resSaude.ok || !resIDH.ok || !resPrestacao.ok || !resMorteInfantil.ok || !resCRP.ok) {
+                if (!resEducacao.ok || !resSaude.ok || !resIDH.ok || !resPrestacao.ok || !resMorteInfantil.ok || !resCRP.ok || !resEsgoto.ok) {
                     throw new Error("Pelo menos um arquivo não pôde ser carregado (HTTP status não OK).");
                 }
 
@@ -299,20 +330,20 @@
                 const dadosIDH = await resIDH.json();
                 const dadosPrestacao = await resPrestacao.json();
                 const dadosMorteInfantil = await resMorteInfantil.json(); 
-                const dadosCRP = await resCRP.json(); // NOVO DADO
+                const dadosCRP = await resCRP.json();
+                const dadosEsgoto = await resEsgoto.json(); // NOVO DADO
 
-                return { dadosEducacao, dadosSaude, dadosIDH, dadosPrestacao, dadosMorteInfantil, dadosCRP };
+                return { dadosEducacao, dadosSaude, dadosIDH, dadosPrestacao, dadosMorteInfantil, dadosCRP, dadosEsgoto };
             } catch (error) {
                 console.error("Erro ao carregar dados. Verifique os caminhos e o CORS.", error);
                 throw new Error("Falha no carregamento dos dados. Verifique o Console para detalhes.");
             }
         }
-
         // ===============================================
         // FUNÇÕES DE RENDERIZAÇÃO DO DASHBOARD
         // ===============================================
 
-        function renderFilters() {
+      function renderFilters() {
             const { DIM_MUNICIPIO, FATO_INDICADORES } = consolidatedData;
             const selectMunicipio = document.getElementById('select-municipio');
             const selectExercicio = document.getElementById('select-exercicio');
@@ -350,182 +381,266 @@
         }
 
         function renderKPIs() {
-            const { FATO_INDICADORES } = consolidatedData;
-            const { selectedEnte, selectedExercicio } = appState;
+                const { FATO_INDICADORES } = consolidatedData;
+                const { selectedEnte, selectedExercicio } = appState;
 
-            // Filtra os fatos para o Município e Exercício selecionados
-            const filteredFacts = FATO_INDICADORES.filter(f => 
-                f.ente === selectedEnte && f.exercicio === selectedExercicio
-            );
-            const enteFacts = FATO_INDICADORES.filter(f => f.ente === selectedEnte);
-            // IDH (só existe em 2010, então busca em todos os exercícios)
-            const allIdhFacts = FATO_INDICADORES.find(f => 
-                f.ente === selectedEnte && f.nome_indicador === 'IDH'
-            );
-            const idhText = allIdhFacts && cleanNumber(allIdhFacts.valor) ? cleanNumber(allIdhFacts.valor).toFixed(3) : 'N/D';
-            document.getElementById('kpi-idh').textContent = idhText;
-
-            // Julgamento de Contas
-            const contasFact = filteredFacts.find(f => f.nome_indicador === 'Julgamento_Prestacao_Contas');
-            const julgamentoText = contasFact ? contasFact.valor.toUpperCase() : 'N/D';
-            document.getElementById('kpi-julgamento').textContent = julgamentoText;
-            const contasCard = document.getElementById('kpi-contas');
-            contasCard.className = `kpi-card kpi-result-${julgamentoText.replace(/ /g, '').toUpperCase()}`;
-
-            // Morte Infantil
-            const miFact = filteredFacts.find(f => f.nome_indicador === 'Morte_Infantil_Absoluta');
-            const miText = miFact && miFact.valor !== null ? miFact.valor.toLocaleString('pt-BR') : 'N/D';
-
-            // Novo Título: Atualiza o ano no título do KPI
-            const kpiMorteTitle = document.getElementById('kpi-morte-title');
-            if (kpiMorteTitle) { 
-                kpiMorteTitle.textContent = `Morte Infantil (Ex. ${selectedExercicio})`;
-            }
-
-            document.getElementById('kpi-morte-infantil').textContent = miText;
-            
-            // LRF Saúde
-            const lrfSaudeFact = filteredFacts.find(f => f.nome_indicador === 'Percentual_LRF_Saude');
-            const lrfSaudeText = lrfSaudeFact && lrfSaudeFact.valor !== null ? `${lrfSaudeFact.valor.toFixed(2)}%` : 'N/D';
-            document.getElementById('kpi-lrf-saude').textContent = lrfSaudeText;
-            
-            // LRF Educação
-            const lrfEducacaoFact = filteredFacts.find(f => f.nome_indicador === 'Percentual_LRF_Educacao');
-            const lrfEducacaoText = lrfEducacaoFact && lrfEducacaoFact.valor !== null ? `${lrfEducacaoFact.valor.toFixed(2)}%` : 'N/D';
-            document.getElementById('kpi-lrf-educacao').textContent = lrfEducacaoText;
-
-             // CRP
-           const crpFact = enteFacts.find(f => f.nome_indicador === 'Situacao_CRP');
-    const crpStatus = crpFact && crpFact.valor !== null ? crpFact.valor.toUpperCase() : 'N/D';
-    
-    document.getElementById('kpi-lrf-crp').textContent = crpStatus;
-
-            // Lógica para cor do card do CRP
-            const crpCard = document.getElementById('kpi-crp');
-            if (crpCard) {
-                let statusClass = 'N/D';
-                if (crpStatus === 'VALIDO') statusClass = 'success';
-                if (crpStatus === 'VENCIDO') statusClass = 'failure';
+                // Filtra os fatos para o Município e Exercício selecionados
+                const filteredFacts = FATO_INDICADORES.filter(f => 
+                    f.ente === selectedEnte && f.exercicio === selectedExercicio
+                );
                 
-                crpCard.className = `kpi-card kpi-result-${statusClass.toUpperCase()}`;
-            }
-                 // CRP Judicial (SIM/NAO) - NOVO KPI
-    const JudicialcrpFact = enteFacts.find(f => f.nome_indicador === 'CRP_Judicial');
-    const JudicialcrpStatus = JudicialcrpFact && JudicialcrpFact.valor !== null ? JudicialcrpFact.valor.toUpperCase() : 'N/D';
-    
-    // 1. Inserir o status na tela
-    const judicialTextElement = document.getElementById('kpi-lrf-crp-judicial');
-    if(judicialTextElement) judicialTextElement.textContent = JudicialcrpStatus;
+                // Todos os fatos do Ente (necessário para IDH e CRP, que não têm ano dinâmico)
+                const enteFacts = FATO_INDICADORES.filter(f => f.ente === selectedEnte);
 
-    // 2. Lógica para cor do card do CRP Judicial (SIM/NÃO)
-    const judicialcrpCard = document.getElementById('kpi-crp-judicial');
-    if (judicialcrpCard) {
-        let statusClass = 'ND';
-        // CRP Judicial é "bom" se for NAO, e "alerta" se for SIM
-        if (JudicialcrpStatus === 'NÃO' || JudicialcrpStatus === 'NAO') statusClass = 'SUCCESS';
-        if (JudicialcrpStatus === 'SIM') statusClass = 'ANALYSIS'; // Usamos ANALYSIS (amarelo) para alerta
-        
-        judicialcrpCard.className = `kpi-card kpi-result-${statusClass}`;
+                if (enteFacts.length === 0) {
+                    // Lógica para limpar os KPIs (importante se nenhum dado for encontrado)
+                    document.getElementById('kpi-idh').textContent = 'N/D';
+                    document.getElementById('kpi-julgamento').textContent = 'N/D';
+                    document.getElementById('kpi-morte-infantil').textContent = 'N/D';
+                    document.getElementById('kpi-lrf-saude').textContent = 'N/D';
+                    document.getElementById('kpi-lrf-educacao').textContent = 'N/D';
+                    
+                    // Elementos do CRP
+                    const crpCard = document.getElementById('kpi-crp');
+                    const crpJudicialCard = document.getElementById('kpi-crp-judicial');
+                    if (document.getElementById('kpi-lrf-crp')) document.getElementById('kpi-lrf-crp').textContent = 'N/D';
+                    if (document.getElementById('kpi-lrf-crp-judicial')) document.getElementById('kpi-lrf-crp-judicial').textContent = 'N/D';
+                    if (crpCard) crpCard.className = 'kpi-card kpi-result-ND';
+                    if (crpJudicialCard) crpJudicialCard.className = 'kpi-card kpi-result-ND';
+
+                    // Elementos do Esgoto - NOVO
+                    const esgotoCard = document.getElementById('kpi-esgoto');
+                    if (document.getElementById('kpi-lrf-esgoto')) document.getElementById('kpi-lrf-esgoto').textContent = 'N/D';
+                    if (esgotoCard) esgotoCard.className = 'kpi-card kpi-result-ND';
+
+                    return;
+                }
+                
+                // IDH
+                const allIdhFacts = enteFacts.find(f => f.nome_indicador === 'IDH');
+                const idhText = allIdhFacts && allIdhFacts.valor !== null ? cleanNumber(allIdhFacts.valor).toFixed(3) : 'N/D';
+                document.getElementById('kpi-idh').textContent = idhText.replace('.', ',');
+
+                // Julgamento de Contas
+                const contasFact = filteredFacts.find(f => f.nome_indicador === 'Julgamento_Prestacao_Contas');
+                const julgamentoText = contasFact ? contasFact.valor.toUpperCase().replace(/ /g, '') : 'N/D';
+                document.getElementById('kpi-julgamento').textContent = julgamentoText.replace(/NAOFAVORAVEL/g, 'NÃO FAVORÁVEL');
+                const contasCard = document.getElementById('kpi-contas');
+                if (contasCard) contasCard.className = `kpi-card kpi-result-${julgamentoText}`;
+
+                // Morte Infantil
+                const miFact = filteredFacts.find(f => f.nome_indicador === 'Morte_Infantil_Absoluta');
+                const miText = miFact && miFact.valor !== null ? miFact.valor.toLocaleString('pt-BR') : 'N/D';
+                const kpiMorteTitle = document.getElementById('kpi-morte-title');
+                if (kpiMorteTitle) { 
+                    kpiMorteTitle.textContent = `Morte Infantil (Ex. ${selectedExercicio})`;
+                }
+                document.getElementById('kpi-morte-infantil').textContent = miText;
+                
+                // LRF Saúde
+                const lrfSaudeFact = filteredFacts.find(f => f.nome_indicador === 'Percentual_LRF_Saude');
+                const lrfSaudeText = lrfSaudeFact && lrfSaudeFact.valor !== null ? `${lrfSaudeFact.valor.toFixed(2).replace('.', ',')}%` : 'N/D';
+                document.getElementById('kpi-lrf-saude').textContent = lrfSaudeText;
+                
+                // LRF Educação
+                const lrfEducacaoFact = filteredFacts.find(f => f.nome_indicador === 'Percentual_LRF_Educacao');
+                const lrfEducacaoText = lrfEducacaoFact && lrfEducacaoFact.valor !== null ? `${lrfEducacaoFact.valor.toFixed(2).replace('.', ',')}%` : 'N/D';
+                document.getElementById('kpi-lrf-educacao').textContent = lrfEducacaoText;
+
+                // ===================================
+                // CRP (Certificado de Regularidade Previdenciária)
+                // ===================================
+                
+                // Situação CRP (VALIDO/VENCIDO)
+                const crpSituacaoFact = enteFacts.find(f => f.nome_indicador === 'Situacao_CRP');
+                const crpSituacaoStatus = crpSituacaoFact && crpSituacaoFact.valor !== null ? crpSituacaoFact.valor.toUpperCase() : 'N/D';
+                
+                const kpiCrpElement = document.getElementById('kpi-lrf-crp');
+                if(kpiCrpElement) kpiCrpElement.textContent = crpSituacaoStatus;
+
+                // Lógica para cor do card do CRP Situação
+                const crpCard = document.getElementById('kpi-crp');
+                if (crpCard) {
+                    let statusClass = crpSituacaoStatus === 'VALIDO' ? 'SUCCESS' : 
+                                    crpSituacaoStatus === 'VENCIDO' ? 'FAILURE' : 
+                                    'ND';
+                    
+                    crpCard.className = `kpi-card kpi-result-${statusClass}`;
+                }
+
+                // CRP Judicial (SIM/NAO)
+                const JudicialcrpFact = enteFacts.find(f => f.nome_indicador === 'CRP_Judicial');
+                const JudicialcrpStatus = JudicialcrpFact && JudicialcrpFact.valor !== null ? JudicialcrpFact.valor.toUpperCase() : 'N/D';
+                
+                // 1. Inserir o status na tela
+                const judicialTextElement = document.getElementById('kpi-lrf-crp-judicial');
+                if(judicialTextElement) judicialTextElement.textContent = JudicialcrpStatus;
+
+                // 2. Lógica para cor do card do CRP Judicial (SIM/NÃO)
+                const judicialcrpCard = document.getElementById('kpi-crp-judicial');
+                if (judicialcrpCard) {
+                    let statusClass = 'ND';
+                    if (JudicialcrpStatus === 'NÃO' || JudicialcrpStatus === 'NAO') statusClass = 'SUCCESS';
+                    if (JudicialcrpStatus === 'SIM') statusClass = 'ANALYSIS'; 
+                    
+                    judicialcrpCard.className = `kpi-card kpi-result-${statusClass}`;
+                }
+                
+                // ===================================
+                // NOVO: ESGOTO (Atendimento com rede coletora)
+                // ===================================
+                const esgotoFact = filteredFacts.find(f => f.nome_indicador === 'Atendimento_Esgoto_Percentual');
+                const esgotoText = esgotoFact && esgotoFact.valor !== null ? `${esgotoFact.valor.toFixed(2).replace('.', ',')}%` : 'N/D';
+                
+                const kpiEsgotoElement = document.getElementById('kpi-lrf-esgoto');
+                if(kpiEsgotoElement) kpiEsgotoElement.textContent = esgotoText;
+
+                const esgotoCard = document.getElementById('kpi-esgoto');
+                if (esgotoCard && esgotoFact && esgotoFact.valor !== null) {
+                    let statusClass = 'ND';
+                    // Meta: > 80% é bom (SUCCESS), > 50% é alerta (ANALYSIS), < 50% é ruim (FAILURE)
+                    if (esgotoFact.valor >= 80) statusClass = 'SUCCESS';
+                    else if (esgotoFact.valor >= 50) statusClass = 'ANALYSIS';
+                    else statusClass = 'FAILURE';
+
+                    esgotoCard.className = `kpi-card kpi-result-${statusClass}`;
+                } else if (esgotoCard) {
+                    esgotoCard.className = 'kpi-card kpi-result-ND';
+                }
+            }
+
+       function renderFatoTable() {
+    const { FATO_INDICADORES } = consolidatedData;
+    const { selectedEnte, selectedExercicio } = appState;
+    
+    const tableBody = document.getElementById('fato-table-body');
+    document.getElementById('current-exercicio').textContent = selectedExercicio;
+    tableBody.innerHTML = '';
+
+    // Filtra fatos por ENTE
+    const enteFacts = FATO_INDICADORES.filter(f => f.ente === selectedEnte);
+
+    if (enteFacts.length === 0) {
+        tableBody.innerHTML = `<tr><td colspan="5">Nenhum dado encontrado para ${selectedEnte}.</td></tr>`;
+        return;
     }
 
-}
+    // FUNÇÃO AUXILIAR PARA COR
+    const getStatusClass = (status) => {
+        if (status === 'FAVORAVEL' || status === 'VALIDO') return 'success';
+        if (status === 'EM ANALISE') return 'analysis';
+        if (status === 'NAO FAVORAVEL' || status === 'VENCIDO') return 'failure';
+        if (status === 'SIM') return 'analysis'; 
+        if (status === 'NAO') return 'success'; 
+        return 'N/D';
+    };
 
-        function renderFatoTable() {
-            const { FATO_INDICADORES } = consolidatedData;
-            const { selectedEnte, selectedExercicio } = appState;
-            
-            const tableBody = document.getElementById('fato-table-body');
-            document.getElementById('current-exercicio').textContent = selectedExercicio;
-            tableBody.innerHTML = '';
+    // FUNÇÃO AUXILIAR PARA FONTE (Com links)
+    const getSourceLink = (indicatorName) => {
+        const urlSINISA = 'https://indicadores-sinisa-2025.cidades.gov.br/dashboard?modulo=esgoto';
+        const urlPNUD = 'http://www.atlasbrasil.org.br/consulta/planilha';
+        const urlCONTAS = 'https://dados.tcerj.tc.br/api/v1/prestacao_contas_municipio';
+        const urlCRP = 'https://www.gov.br/previdencia/pt-br/assuntos/rpps/estatisticas-e-informacoes-dos-rpps-1/estatisticas-informacoes-dos-rpps';
+        const urlSAUDE = 'https://dados.tcerj.tc.br/api/v1/docs#/Municipios/indicadores_saude_api_v1_indicadores_saude_get';
+        const urlEDUCACAO = 'https://dados.tcerj.tc.br/api/v1/docs#/Municipios/indicadores_educacao_api_v1_indicadores_educacao_get';
+        const urlMORTEIFANTIL = 'https://svs.aids.gov.br/daent/centrais-de-conteudos/paineis-de-monitoramento/mortalidade/infantil-e-fetal/';
 
-            // Filtra fatos por ENTE
-            const enteFacts = FATO_INDICADORES.filter(f => f.ente === selectedEnte);
-
-            if (enteFacts.length === 0) {
-                tableBody.innerHTML = `<tr><td colspan="4">Nenhum dado encontrado para ${selectedEnte}.</td></tr>`;
-                return;
-            }
-
-            // FUNÇÃO AUXILIAR PARA COR
-            const getStatusClass = (status) => {
-                if (status === 'FAVORAVEL' || status === 'VALIDO') return 'success';
-                if (status === 'EM ANALISE') return 'analysis';
-                if (status === 'NAO FAVORAVEL' || status === 'VENCIDO') return 'failure';
-
-                if (status === 'SIM') return 'analysis'; // SIM (Judicial) é um alerta/análise
-                if (status === 'NAO') return 'success'; // NAO (Não Judicial) é positivo
-                return 'N/D';
-            };
-
-            // ======================================
-            // 1. INDICADORES DE STATUS (Contas e CRP)
-            // ======================================
-            
-            // Prestação de Contas (Filtrado pelo Exercício selecionado)
-            const contasFact = enteFacts.find(f => f.nome_indicador === 'Julgamento_Prestacao_Contas' && f.exercicio === selectedExercicio);
-            const contasStatus = contasFact ? contasFact.valor.toUpperCase() : 'N/D';
-            
-            // Situação CRP (Não filtrado por Exercício, pois só possui 'N/A')
-            const crpFact = enteFacts.find(f => f.nome_indicador === 'Situacao_CRP');
-            const crpStatus = crpFact ? crpFact.valor.toUpperCase() : 'N/D';
-
-            const crpJudicialFact = enteFacts.find(f => f.nome_indicador === 'CRP_Judicial');
-            const crpJudicialStatus = crpJudicialFact ? crpJudicialFact.valor.toUpperCase() : 'N/D';
-            
-            let fatoTableHTML = `
-                <tr>
-                    <td>Julgamento de Contas (${contasFact ? contasFact.exercicio : selectedExercicio})</td>
-                    <td>Contas</td>
-                    <td class="status-cell ${getStatusClass(contasStatus)}">${contasStatus}</td>
-                    <td>${contasFact ? contasFact.referencia : 'N/D'}</td>
-                </tr>
-                <tr>
-                    <td>Situação CRP</td>
-                    <td>Previdência</td>
-                    <td class="status-cell ${getStatusClass(crpStatus)}">${crpStatus}</td>
-                    <td>${crpFact ? crpFact.referencia : 'N/D'}</td>
-                </tr>
-                <tr>
-                    <td>CRP Judicial</td>
-                    <td>Previdência</td>
-                    <td class="status-cell ${getStatusClass(crpJudicialStatus)}">${crpJudicialStatus}</td>
-                    <td>${crpJudicialFact ? crpJudicialFact.referencia : 'N/D'}</td>
-        </tr>
-            
-            `
-            ;
-            
-            // ======================================
-            // 2. INDICADORES NUMÉRICOS (Filtrado pelo Exercício selecionado)
-            // ======================================
-            
-            const numericFacts = enteFacts.filter(f => 
-                f.valor !== null && 
-                f.exercicio === selectedExercicio &&
-                f.nome_indicador !== 'Julgamento_Prestacao_Contas' && 
-                f.nome_indicador !== 'Situacao_CRP' &&
-                f.nome_indicador !== 'CRP_Judicial' // Excluir o novo indicador de status
-            );
-            
-            // Adiciona os fatos numéricos (LRF Saúde/Educação, Morte Infantil, IDH)
-            numericFacts.forEach(f => {
-                const valorFormatado = (f.valor.toFixed(f.nome_indicador === 'IDH' ? 3 : 2))
-                                        .replace('.', ',');
-
-                const indicadorNome = f.nome_indicador.replace(/_/g, ' ');
-
-                fatoTableHTML += `
-                    <tr>
-                        <td>${indicadorNome} (${f.exercicio})</td>
-                        <td>${f.tipo_indicador}</td>
-                        <td>${valorFormatado}</td>
-                        <td>${f.referencia}</td>
-                    </tr>
-                `;
-            });
-
-            tableBody.innerHTML = fatoTableHTML;
+        if (indicatorName === 'Atendimento_Esgoto_Percentual') {
+            return `<a href="${urlSINISA}" target="_blank">SINISA</a>`;
         }
+        if (indicatorName === 'IDH') {
+            return `<a href="${urlPNUD}" target="_blank">Atlas Brasil</a>`;
+        }
+        if (indicatorName === 'Julgamento_Prestacao_Contas') {
+            return `<a href="${urlCONTAS}" target="_blank">TCE-RJ</a>`;
+        }
+        if (indicatorName === 'Situacao_CRP' || indicatorName === 'CRP_Judicial') {
+             return `<a href="${urlCRP}" target="_blank">Ministério da Previdência</a>`; 
+        }
+        if (indicatorName === 'Percentual_LRF_Saude' || indicatorName === 'Despesa_Saude_Apurado' || indicatorName === 'Indicador_Saude_Apurado') {
+             return `<a href="${urlSAUDE}" target="_blank">TCE-RJ</a>`;
+        }
+        if (indicatorName === 'Percentual_LRF_Educacao' || indicatorName === 'Despesa_Educacao_Apurado' || indicatorName === 'Indicador_Educacao_Apurado') {
+             return `<a href="${urlEDUCACAO}" target="_blank">TCE-RJ</a>`;
+        }
+        if (indicatorName === 'Morte_Infantil_Absoluta') {
+             return `<a href="${urlMORTEIFANTIL}" target="_blank">DATASUS</a>`; 
+        }
+        return 'N/D';
+    };
+
+    // ======================================
+    // 1. INDICADORES DE STATUS (Contas, CRP Situação e CRP Judicial)
+    // ======================================
+    
+    // Prestação de Contas
+    const contasFact = enteFacts.find(f => f.nome_indicador === 'Julgamento_Prestacao_Contas' && f.exercicio === selectedExercicio);
+    const contasStatus = contasFact ? contasFact.valor.toUpperCase() : 'N/D';
+    
+    // Situação CRP (VALIDO/VENCIDO)
+    const crpSituacaoFact = enteFacts.find(f => f.nome_indicador === 'Situacao_CRP');
+    const crpSituacaoStatus = crpSituacaoFact ? crpSituacaoFact.valor.toUpperCase() : 'N/D';
+
+    // CRP Judicial (SIM/NAO)
+    const crpJudicialFact = enteFacts.find(f => f.nome_indicador === 'CRP_Judicial');
+    const crpJudicialStatus = crpJudicialFact ? crpJudicialFact.valor.toUpperCase() : 'N/D';
+    
+    let fatoTableHTML = `
+        <tr>
+            <td>Julgamento de Contas (${contasFact ? contasFact.exercicio : selectedExercicio})</td>
+            <td>Contas</td>
+            <td class="status-cell ${getStatusClass(contasStatus)}">${contasStatus}</td>
+            <td>${contasFact ? contasFact.referencia : selectedExercicio}</td>
+            <td>${getSourceLink('Julgamento_Prestacao_Contas')}</td> 
+        </tr>
+        <tr>
+            <td>Situação CRP</td>
+            <td>Previdência</td>
+            <td class="status-cell ${getStatusClass(crpSituacaoStatus)}">${crpSituacaoStatus}</td>
+            <td>${crpSituacaoFact ? crpSituacaoFact.referencia : 'N/D'}</td>
+            <td>${getSourceLink('Situacao_CRP')}</td> 
+        </tr>
+        <tr>
+            <td>CRP Judicial</td>
+            <td>Previdência</td>
+            <td class="status-cell ${getStatusClass(crpJudicialStatus)}">${crpJudicialStatus}</td>
+            <td>${crpJudicialFact ? crpJudicialFact.referencia : 'N/D'}</td>
+            <td>${getSourceLink('CRP_Judicial')}</td> 
+        </tr>
+    `;
+    
+    // ======================================
+    // 2. INDICADORES NUMÉRICOS
+    // ======================================
+    
+    const numericFacts = enteFacts.filter(f => 
+        f.valor !== null && 
+        (f.exercicio === selectedExercicio || f.nome_indicador === 'IDH') && // IDH não precisa de filtro por ano
+        f.nome_indicador !== 'Julgamento_Prestacao_Contas' && 
+        f.nome_indicador !== 'Situacao_CRP' &&
+        f.nome_indicador !== 'CRP_Judicial' 
+    );
+    
+    // Adiciona os fatos numéricos
+    numericFacts.forEach(f => {
+        const valorFormatado = (f.valor.toFixed(f.nome_indicador === 'IDH' ? 3 : 2))
+                                .replace('.', ',');
+
+        const indicadorNome = f.nome_indicador.replace(/_/g, ' ');
+
+        fatoTableHTML += `
+            <tr>
+                <td>${indicadorNome} (${f.exercicio})</td>
+                <td>${f.tipo_indicador}</td>
+                <td>${valorFormatado}</td>
+                <td>${f.exercicio}</td>
+                <td>${getSourceLink(f.nome_indicador)}</td>
+            </tr>
+        `;
+    });
+
+    tableBody.innerHTML = fatoTableHTML;
+}
 
         // ===============================================
         // FUNÇÕES DE GRÁFICOS (CHART.JS)

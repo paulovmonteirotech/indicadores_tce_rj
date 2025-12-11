@@ -1,0 +1,410 @@
+[
+  {
+    "Cod_IBGE": 33,
+    "Ente": "Rio de Janeiro",
+    "IES0001": "59,76",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3300100,
+    "Ente": "Angra dos Reis",
+    "IES0001": "28,76",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3300159,
+    "Ente": "AperibE",
+    "IES0001": "45,81",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3300209,
+    "Ente": "Araruama",
+    "IES0001": "74,34",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3300233,
+    "Ente": "ArmaCAo dos BUzios",
+    "IES0001": 90,
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3300258,
+    "Ente": "Arraial do Cabo",
+    "IES0001": 90,
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3300308,
+    "Ente": "Barra do PiraI",
+    "IES0001": "73,25",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3300407,
+    "Ente": "Barra Mansa",
+    "IES0001": "70,33",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3300456,
+    "Ente": "Belford Roxo",
+    "IES0001": "6,59",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3300704,
+    "Ente": "Cabo Frio",
+    "IES0001": 90,
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3300936,
+    "Ente": "Carapebus",
+    "IES0001": "6,08",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3300951,
+    "Ente": "Comendador Levy Gasparian",
+    "IES0001": 100,
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3301009,
+    "Ente": "Campos dos Goytacazes",
+    "IES0001": "90,98",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3301108,
+    "Ente": "Cantagalo",
+    "IES0001": "70,09",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3301306,
+    "Ente": "Casimiro de Abreu",
+    "IES0001": "49,34",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3301405,
+    "Ente": "ConceiCAo de Macabu",
+    "IES0001": "13,55",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3301504,
+    "Ente": "Cordeiro",
+    "IES0001": "11,5",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3301702,
+    "Ente": "Duque de Caxias",
+    "IES0001": "14,17",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3301801,
+    "Ente": "Engenheiro Paulo de Frontin",
+    "IES0001": 100,
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3301876,
+    "Ente": "Iguaba Grande",
+    "IES0001": 90,
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3301900,
+    "Ente": "ItaboraI",
+    "IES0001": "1,06",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3302056,
+    "Ente": "Italva",
+    "IES0001": 100,
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3302106,
+    "Ente": "Itaocara",
+    "IES0001": 84,
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3302205,
+    "Ente": "Itaperuna",
+    "IES0001": "96,52",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3302254,
+    "Ente": "Itatiaia",
+    "IES0001": "32,03",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3302304,
+    "Ente": "Laje do MuriaE",
+    "IES0001": "87,7",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3302403,
+    "Ente": "MacaE",
+    "IES0001": "32,4",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3302452,
+    "Ente": "Macuco",
+    "IES0001": "9,43",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3302502,
+    "Ente": "MagE",
+    "IES0001": "5,86",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3302700,
+    "Ente": "MaricA",
+    "IES0001": "5,38",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3302809,
+    "Ente": "Mendes",
+    "IES0001": "91,62",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3302858,
+    "Ente": "Mesquita",
+    "IES0001": "17,04",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3302908,
+    "Ente": "Miguel Pereira",
+    "IES0001": "10,1",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3303104,
+    "Ente": "Natividade",
+    "IES0001": "79,87",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3303302,
+    "Ente": "NiterOi",
+    "IES0001": "95,6",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3303401,
+    "Ente": "Nova Friburgo",
+    "IES0001": "84,73",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3303500,
+    "Ente": "Nova IguaCu",
+    "IES0001": "30,05",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3303609,
+    "Ente": "Paracambi",
+    "IES0001": "84,01",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3303708,
+    "Ente": "ParaIba do Sul",
+    "IES0001": "83,06",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3303807,
+    "Ente": "Paraty",
+    "IES0001": "4,1",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3303856,
+    "Ente": "Paty do Alferes",
+    "IES0001": "1,97",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3303906,
+    "Ente": "PetrOpolis",
+    "IES0001": "82,41",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3304003,
+    "Ente": "PiraI",
+    "IES0001": "6,88",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3304110,
+    "Ente": "Porto Real",
+    "IES0001": "98,5",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3304128,
+    "Ente": "Quatis",
+    "IES0001": "96,1",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3304151,
+    "Ente": "QuissamA",
+    "IES0001": "76,98",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3304201,
+    "Ente": "Resende",
+    "IES0001": "93,7",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3304409,
+    "Ente": "Rio Claro",
+    "IES0001": "85,36",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3304508,
+    "Ente": "Rio das Flores",
+    "IES0001": "72,63",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3304524,
+    "Ente": "Rio das Ostras",
+    "IES0001": "2,55",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3304557,
+    "Ente": "Rio de Janeiro",
+    "IES0001": "87,06",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3304607,
+    "Ente": "Santa Maria Madalena",
+    "IES0001": "45,62",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3304706,
+    "Ente": "Santo AntOnio de PAdua",
+    "IES0001": "80,26",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3304805,
+    "Ente": "SAo FidElis",
+    "IES0001": "3,48",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3304904,
+    "Ente": "SAo GonCalo",
+    "IES0001": "11,07",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3305000,
+    "Ente": "SAo JoAo da Barra",
+    "IES0001": 100,
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3305109,
+    "Ente": "SAo JoAo de Meriti",
+    "IES0001": "64,11",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3305158,
+    "Ente": "SAo JosE do Vale do Rio Preto",
+    "IES0001": "72,19",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3305208,
+    "Ente": "SAo Pedro da Aldeia",
+    "IES0001": 90,
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3305406,
+    "Ente": "Sapucaia",
+    "IES0001": "58,64",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3305505,
+    "Ente": "Saquarema",
+    "IES0001": "67,33",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3305554,
+    "Ente": "SeropEdica",
+    "IES0001": "0,45",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3305604,
+    "Ente": "Silva Jardim",
+    "IES0001": "49,8",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3305752,
+    "Ente": "TanguA",
+    "IES0001": "66,75",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3306008,
+    "Ente": "TrEs Rios",
+    "IES0001": "89,62",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3306107,
+    "Ente": "ValenCa",
+    "IES0001": "76,01",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3306206,
+    "Ente": "Vassouras",
+    "IES0001": "1,53",
+    "EXERCICIO": 2023
+  },
+  {
+    "Cod_IBGE": 3306305,
+    "Ente": "Volta Redonda",
+    "IES0001": "98,97",
+    "EXERCICIO": 2023
+  }
+]

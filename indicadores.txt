@@ -1,0 +1,29 @@
+iegm
+seguranca publica
+saúde https://dados.tcerj.tc.br/api
+educação https://dados.tcerj.tc.br/api
+contas https://dados.tcerj.tc.br/api
+IDH http://www.atlasbrasil.org.br/consulta/planilha
+
+
+
+
+{ 
+
+RPPS https://serprodrive.serpro.gov.br/s/eBL9i5k6c4FxZtS
+https://www.gov.br/previdencia/pt-br/assuntos/rpps/estatisticas-e-informacoes-dos-rpps-1/estatisticas-informacoes-dos-rpps
+
+}
+
+
+
+
+
+
+{ mortalidade infantil https://svs.aids.gov.br/daent/centrais-de-conteudos/paineis-de-monitoramento/mortalidade/infantil-e-fetal/
+óbtos totais
+Notificação de óbtos infantis e fetais
+Infantil
+óbtos por ocorrência
+}
+
