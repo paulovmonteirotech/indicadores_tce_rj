@@ -9,25 +9,31 @@
 </head>
 <body>
 
-    <header>
-        <h1>Indicadores Juridicionados - TCE-RJ</h1>
-        <p>Análise de Municípios do Estado do Rio de Janeiro</p>
-    </header>
+<header>
+    <h1>Indicadores Juridicionados - TCE-RJ</h1>
+    <p>Análise de Municípios do Estado do Rio de Janeiro</p>
+</header>
 
-    <div class="container">
-        
-        <div class="filters-panel" id="filters-panel">
-            <div class="filter-group">
-                <label for="select-municipio">Município Selecionado:</label>
-                <select id="select-municipio"></select>
-            </div>
-            <div class="filter-group">
-                <label for="select-exercicio">Exercício:</label>
-                <select id="select-exercicio"></select>
-            </div>
+<div class="container layout">
+
+    <!-- SIDEBAR FILTROS -->
+    <aside class="filters-panel" id="filters-panel">
+        <div class="filter-group">
+            <label for="select-municipio">Município Selecionado:</label>
+            <select id="select-municipio"></select>
         </div>
 
+        <div class="filter-group">
+            <label for="select-exercicio">Exercício:</label>
+            <select id="select-exercicio"></select>
+        </div>
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="main-content">
+
         <h2>Detalhes e Comparação</h2>
+
         <div class="kpi-grid" id="kpi-grid">
             <div class="kpi-card kpi-result-N/D"><h4 class="kpi-title">IDH (2010)</h4><p id="kpi-idh">...</p></div>
             <div class="kpi-card kpi-result-N/D" id="kpi-contas"><h4 class="kpi-title">Julgamento de Contas</h4><p id="kpi-julgamento">...</p></div>
@@ -35,53 +41,53 @@
             <div class="kpi-card kpi-result-N/D"><h4 class="kpi-title">Saúde LRF (%)</h4><p id="kpi-lrf-saude">...</p></div>
             <div class="kpi-card kpi-result-N/D"><h4 class="kpi-title">Educação LRF (%)</h4><p id="kpi-lrf-educacao">...</p></div>
             <div class="kpi-card" id="kpi-crp"><h4 class="kpi-title">Situação CRP Hoje</h4><p id="kpi-lrf-crp">N/D</p></div>
-            <div class="kpi-card" id="kpi-crp-judicial">
-    <h4 class="kpi-title">CRP Judicial</h4>
-    <p id="kpi-lrf-crp-judicial">N/D</p>
-</div>
+            <div class="kpi-card" id="kpi-crp-judicial"><h4 class="kpi-title">CRP Judicial</h4><p id="kpi-lrf-crp-judicial">N/D</p></div>
             <div class="kpi-card" id="kpi-esgoto"><h4 class="kpi-title">Atendimento Esgoto (%)</h4><p id="kpi-lrf-esgoto">N/D</p></div>
         </div>
-      
 
-       <div class="charts-grid">
-   
-    <div class="chart-card">
-        <h3>Série Histórica (LRF Educação e Saúde)</h3>
-        <canvas id="trendChart" height="300px"></canvas>
-    </div>
+        <div class="charts-grid">
+            <div class="chart-card">
+                <h3>Série Histórica (LRF Educação e Saúde)</h3>
+                <canvas id="trendChart"></canvas>
+            </div>
 
-    <div class="chart-card">
-            <h3>Série Histórica: Morte Infantil (Absoluta)</h3>
-            <canvas id="mortalityTrendChart" height="300px"></canvas>
-        </div>
-    </div>
-        <br>
-    <div class="charts-grid">
-        <div class="chart-card">
-            <h3>Ranking: Percentual LRF Saúde (Exercício Selecionado)</h3>
-            <canvas id="rankingChart" height="300px"></canvas> 
+            <div class="chart-card">
+                <h3>Série Histórica: Morte Infantil (Absoluta)</h3>
+                <canvas id="mortalityTrendChart" height="300px"></canvas>
+            </div>
         </div>
 
-    </div>
+        <div class="charts-grid">
+            <div class="chart-card">
+                <h3>Ranking: Percentual LRF Saúde (Exercício Selecionado)</h3>
+                <canvas id="rankingChart" height="300px"></canvas>
+            </div>
+        </div>
+
         <h2>Dados Detalhados (Fatos)</h2>
+
         <div class="chart-card">
             <h3>Registros de Indicadores (Exercício: <span id="current-exercicio">...</span>)</h3>
+
             <table class="data-table">
                 <thead>
-                    <tr>
-                        <th>Indicador</th>
-                        <th>Tipo</th>
-                        <th>Valor</th>
-                        <th>Referência</th>
-                        <th>Fonte</th>
-                    </tr>
+                <tr>
+                    <th>Indicador</th>
+                    <th>Tipo</th>
+                    <th>Valor</th>
+                    <th>Referência</th>
+                    <th>Fonte</th>
+                </tr>
                 </thead>
                 <tbody id="fato-table-body">
-                    <tr><td colspan="4">Carregando dados...</td></tr>
+                <tr><td colspan="5">Carregando dados...</td></tr>
                 </tbody>
             </table>
         </div>
-    </div>
 
-<script src="./script.js"></script></body>
+    </main>
+</div>
+
+<script src="./script.js"></script>
+</body>
 </html>
